@@ -1,0 +1,39 @@
+---
+description: Resume the RELENT session when the user says Go_Time_Relent
+alwaysApply: false
+---
+
+# Go_Time_Relent
+
+When the user says `Go_Time_Relent`, resume the saved session. Do not ask what to open. Do not redesign the posters.
+
+Project: `C:\Users\LJ Chirombo\Development\RELENT Senior Showcase`
+
+Also follow `C:\Users\LJ Chirombo\.cursor\skills\go-time-relent\SKILL.md`.
+
+## Servers
+
+Start each in the background only if that port is free.
+
+1. `python -m http.server 8765` in the project folder.
+2. `python -m http.server 8770` in the project folder.
+3. `python -m http.server 8766` in `C:\Users\LJ Chirombo\.cursor\projects\c-Users-LJ-Chirombo-Development-Built-Different-Senior-Showcase\assets`.
+
+## Open
+
+Editor file: `C:\Users\LJ Chirombo\.cursor\projects\c-Users-LJ-Chirombo-Development-Built-Different-Senior-Showcase\assets\Relent-type-poster-negative.png`
+
+Side display, both kinetic loops:
+
+- `http://127.0.0.1:8770/kinetic.html`
+- `http://127.0.0.1:8770/kinetic-white.html`
+
+Last exhibition pages:
+
+- `http://127.0.0.1:8765/access.html?v=emails`
+- `http://127.0.0.1:8765/gallery.html`
+- `http://127.0.0.1:8765/artwork.html?id=01`
+
+Also available: `http://127.0.0.1:8765/display.html` and `http://127.0.0.1:8766/examples.html`.
+
+Saved pieces: `kinetic.html`, `kinetic-white.html`, `images/relent-type-poster.png`, `images/Relent-type-poster-negative.png`, `display.html`, `images/face-silhouette.png`.
