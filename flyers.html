@@ -45,7 +45,7 @@
     function show(id) {
       const index = Math.max(0, posters.findIndex((row) => row[0] === id));
       const item = posters[index];
-      img.src = item[2] + "?v=fist-wall-qq2";
+      img.src = item[2] + "?v=wall-orig";
       img.alt = item[1];
       document.title = "RELENT — " + item[1];
       if (location.hash !== "#" + item[0]) {

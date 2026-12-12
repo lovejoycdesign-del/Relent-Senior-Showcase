@@ -106,14 +106,9 @@ def main():
     fist.save(os.path.join(LINKS, "_dbg_fist.png"))
     print("qq", qq.size, "fist", fist.size)
 
-    # Cover-safe: right edge under ~0.94 after side crop.
-    wall_out = wall.convert("RGBA")
-    paste_scaled(wall_out, qq, 0.78, 0.36, 0.175)
-    wall_rgb = wall_out.convert("RGB")
+    # Wall stays the original plate — no ¿? overlay.
+    wall_rgb = wall.convert("RGB")
     wall_rgb.save(os.path.join(LINKS, "graffiti-wall.jpg"), "JPEG", quality=95)
-    wall_rgb.crop((int(0.70 * w), int(0.28 * h), int(0.98 * w), int(0.60 * h))).save(
-        os.path.join(LINKS, "_wall_right.jpg"), quality=92
-    )
 
     fist_out = wall.convert("RGBA")
     paste_scaled(fist_out, qq, 0.78, 0.36, 0.175)

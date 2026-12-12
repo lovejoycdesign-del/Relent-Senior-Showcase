@@ -1196,7 +1196,6 @@ def poster_graffiti_wall(marks, scale: float) -> Board:
     """Wall tag with the Serenity Prayer and exhibition line."""
     b = Board(scale, BLACK)
     b.cover(marks["graffiti_wall"])
-    _paste_graffiti_qq(b, marks)
     b.veil(24.6, 12.0, top_alpha=10, bottom_alpha=240, reverse=True)
     y = 25.15
     y = b.lines(y, PRAYER, B700I, 30, BONE, align="center", gap=0.12, left=2.2, width=19.6)

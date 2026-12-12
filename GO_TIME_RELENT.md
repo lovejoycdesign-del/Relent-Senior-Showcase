@@ -1,8 +1,8 @@
 # Go_Time_Relent
 
-Saved Thursday, Dec 10, 2026, 9:40 PM. Lovejoy asked for more posters from a graffiti RELENT? example. Resume with `Go_Time_Relent`.
+Saved Friday, Dec 11, 2026, 2:01 AM. Lovejoy is stopping. The Page 4 Senior Showcase review is not approved. Resume with `Go_Time_Relent`. Preview servers on 8765, 8766, 8768, and 8770 are stopped.
 
-The work on display is the new graffiti set. After `python -m http.server 8765` in the project folder, open `http://127.0.0.1:8765/posters-24x36.html?v=graffiti#13` on the right-side display. Chat list hashes: `#13` `#14` `#15` `#16`. Also on `flyers.html`: `#g13` `#g14` `#g15` `#g16`.
+The file on display is the Page 4 Senior Showcase review. Lovejoy said it is not good and will continue later to make fixes. Do not rebuild the magazine. Do not replace THE COLLECTION until Lovejoy approves a revised review.
 
 ## Promotional flyers, where this pass stopped
 
@@ -80,15 +80,21 @@ His warehouse note stopped at “the warehouse must feel like a large.” Next s
 
 ## Magazine, where it stopped
 
-Lovejoy approved the direction of the new Page 6 and Page 7. Both stay as separate reviews. Next time, refine those two, then review every page and make updates. A new magazine is created only after that pass and only after Lovejoy approves it. Until then, leave `RELENT_Magazine.indd` and both PDFs as they are.
+Active pass is the Page 4 Senior Showcase review, intended later to replace THE COLLECTION. Lovejoy rejected the current draft and will fix it next session. Leave `RELENT_Magazine.indd` and both PDFs as they are. Do not replace page 04 until Lovejoy approves.
 
 Folder: `C:\Users\LJ Chirombo\Development\RELENT Senior Showcase\RELENT Magazine — Final`
 
 Live issue: `RELENT_Magazine.indd`, `RELENT_Magazine_Digital.pdf`, `RELENT_Magazine_Print.pdf`, and `pages\page-01.jpg` through `page-08.jpg`.
 
-Page 7 review, saved and closed: `Page 7 Review\Page7_The_Creator_Review.indd`. Preview: `Page 7 Review\page7-review.html`. Script: `Page 7 Review\Build_Page7_Review.jsx`. Portrait Lovejoy supplied, do not generate a replacement: `Page 7 Review\lovejoy-portrait.jpg`.
+Page 4 review, needs fixes: `Page 4 Review\Page4_Senior_Showcase_Review.indd`. Preview: `Page 4 Review\page4-review.html`. Script: `Page 4 Review\Build_Page4_Review.jsx`. Background builder: `Page 4 Review\build_background.py`. Assets: `showcase-background.jpg` (reinterpreted graffiti atmosphere), `showcase-graffiti-primary.jpg` (primary design reference), `showcase-figure.png` (secondary visual only).
 
-When resuming, serve that magazine folder with `python -m http.server 8768` and open `http://127.0.0.1:8768/Page%207%20Review/page7-review.html` on the right-side display.
+Primary image rule Lovejoy set: the graffiti piece is the creative foundation for the background. Reinterpret its visual language. Do not paste it behind the type. The figure is supporting content only and must not set the background.
+
+Exhibition facts to keep: Spring 2027, 5:00 PM, 14000 Jericho Park Rd, Bowie, MD 20715, Bowie State University, Created by: Lovejoy Visuals. Title: Senior Showcase. Page label 04.
+
+Page 6 and Page 7 reviews stay saved and were approved in direction. A new magazine is created only after the page-by-page pass and only after Lovejoy approves it.
+
+When resuming, serve that magazine folder with `python -m http.server 8768` and open `http://127.0.0.1:8768/Page%204%20Review/page4-review.html` on the right-side display. Wait for Lovejoy’s fix notes before redesigning.
 
 Page 7 copy as saved:
 
@@ -138,7 +144,7 @@ Serve the project folder with `python -m http.server 8770` if that port is down.
 
 ## Where they left off
 
-Latest: Graffiti Fist now matches Graffiti Wall layout/type (prayer, red rule, DATE/TIME/LOCATION, Lovejoy Visuals footer) on the same wall background. Fist stays under RELENT. Double ¿? sit past the T on both Fist and Wall. Rebuild: `Source\_compose_graffiti.py` then `python build_posters.py final Graffiti_Fist` / `Graffiti_Wall`. Side display: `http://127.0.0.1:8765/flyers.html?v=fist-wall-qq2#g14` and `#g15`.
+Latest: Graffiti Wall kept as the original plate (no ¿?). Fist still matches Wall layout/type with fist + ¿? under/past RELENT. Rebuild Wall: restore `graffiti-wall-orig.jpg` → `graffiti-wall.jpg`, then `python build_posters.py final Graffiti_Wall`. Side display: `http://127.0.0.1:8765/flyers.html?v=wall-orig#g15` (Fist `#g14`).
 
 Earlier work includes two recolors of the same painted portrait. The drawing, crop, and brushstrokes stay. Only the pigments change. Do not redraw the face.
 
