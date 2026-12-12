@@ -1,8 +1,10 @@
 # Go_Time_Relent
 
-Saved Friday, Dec 11, 2026, 2:01 AM. Lovejoy is stopping. The Page 4 Senior Showcase review is not approved. Resume with `Go_Time_Relent`. Preview servers on 8765, 8766, 8768, and 8770 are stopped.
+Saved Friday, Dec 11, 2026, 7:27 PM (America/New_York). Lovejoy is stopping. Resume with `Go_Time_Relent`. Preview servers on 8765, 8766, 8768, and 8770 are stopped.
 
-The file on display is the Page 4 Senior Showcase review. Lovejoy said it is not good and will continue later to make fixes. Do not rebuild the magazine. Do not replace THE COLLECTION until Lovejoy approves a revised review.
+Active pass is still the Page 4 Senior Showcase magazine review. Lovejoy said it is not good and will continue later with fix notes. Do not rebuild the magazine. Do not replace THE COLLECTION until Lovejoy approves a revised review.
+
+This stop also locked Graffiti Wall as the original plate (no ¿?). Fist keeps Wall layout with fist + ¿?.
 
 ## Promotional flyers, where this pass stopped
 
@@ -144,7 +146,9 @@ Serve the project folder with `python -m http.server 8770` if that port is down.
 
 ## Where they left off
 
-Latest: Graffiti Wall kept as the original plate (no ¿?). Fist still matches Wall layout/type with fist + ¿? under/past RELENT. Rebuild Wall: restore `graffiti-wall-orig.jpg` → `graffiti-wall.jpg`, then `python build_posters.py final Graffiti_Wall`. Side display: `http://127.0.0.1:8765/flyers.html?v=wall-orig#g15` (Fist `#g14`).
+Stopped Dec 11 evening. Next open: Page 4 Senior Showcase review on 8768 and wait for Lovejoy’s fix notes.
+
+Graffiti Wall stays the original plate (no ¿?). Fist still matches Wall layout/type with fist + ¿? under/past RELENT. Wall rebuild path if needed: `graffiti-wall-orig.jpg` → `graffiti-wall.jpg`, then `python build_posters.py final Graffiti_Wall`. Viewer: `http://127.0.0.1:8765/flyers.html?v=wall-orig#g15` (Fist `#g14`). Leave 8765 off until asked.
 
 Earlier work includes two recolors of the same painted portrait. The drawing, crop, and brushstrokes stay. Only the pigments change. Do not redraw the face.
 
