@@ -5,13 +5,13 @@ function mountLayout() {
   header.className = "site-header";
   header.innerHTML = `
     <div class="header-inner">
-      <a class="brand" href="index.html" aria-label="Built Different home">
+      <a class="brand" href="shop-home.html" aria-label="Built Different home">
         <img src="images/logo.jpg" alt="" class="brand-mark" />
         <span>Built Different</span>
       </a>
       <button class="nav-toggle" type="button" aria-label="Open menu">☰</button>
       <nav class="site-nav" aria-label="Primary">
-        <a href="index.html" class="${page === "home" ? "is-active" : ""}">Home</a>
+        <a href="shop-home.html" class="${page === "home" ? "is-active" : ""}">Home</a>
         <div class="nav-drop">
           <a href="men.html" class="${page.startsWith("men") ? "is-active" : ""}">Men</a>
           <div class="drop-panel">
@@ -78,7 +78,7 @@ function mountLayout() {
       </div>
       <div>
         <p class="kicker">The Standard</p>
-        <p class="muted">Forever searching. Never settling. Heavyweight pieces, limited runs, shipped when the bag is paid.</p>
+        <p class="muted">Forever searching. Never settling. Heavyweight pieces.</p>
       </div>
     </div>
     <p class="copyright">© ${new Date().getFullYear()} Built Different · Chirombo Inc. All rights reserved.</p>

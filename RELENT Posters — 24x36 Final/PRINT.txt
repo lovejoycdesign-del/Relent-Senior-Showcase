@@ -1,0 +1,36 @@
+RELENT Senior Thesis Exhibition
+24 × 36 inch portrait posters
+
+Trim size: 24 × 36 inches
+Bleed: 0.125 inches on all sides
+Page size: 24.25 × 36.25 inches
+Resolution: 300 pixels per inch
+Pixel size, including bleed: 7275 × 10875
+Color: CMYK
+Each PDF has a TrimBox at the 24 × 36 inch cut line.
+
+Print/
+  The files to send to the printer. Do not resize them.
+
+Previews/
+  Smaller JPEGs for review on screen.
+
+Source/build_posters.py
+  Rebuilds the set from the original poster art. The original files are only read.
+
+Source/Fonts
+  Libre Bodoni, used for the Century posters.
+
+Source/Links
+  The marks lifted from the existing posters.
+
+Every poster carries this line, and nothing beyond it:
+  Created by: Lovejoy Visuals
+  Bowie State University · Spring 2027
+
+No day, time, or room is printed. Those details have not been confirmed.
+
+The prayer, where it appears, is set as:
+  God, grant me the serenity to accept the things I cannot change, courage to change the things I can, and wisdom to know the difference.
+
+The Baltimore waterfront poster was not rebuilt. Its only file is an 864 × 1152 comp, and the photograph in it is too small to hold a 24 × 36 inch print.
