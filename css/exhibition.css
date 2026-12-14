@@ -1727,12 +1727,12 @@ html.has-chamber body:has(.philo) main {
   padding-top: 0.85rem;
 }
 .ack-grid h2 {
-  margin: 0 0 1rem;
+  margin: 0;
   display: block;
 }
 .ack-grid article > p:not(.kicker) {
   display: block;
-  margin: 1.15rem 0 0;
+  margin: 1.35rem 0 0;
   clear: both;
 }
 .triad h2, .phases h2 {
