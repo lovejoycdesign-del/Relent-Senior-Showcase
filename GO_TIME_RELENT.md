@@ -165,6 +165,22 @@ Three more loops use the finished posters. Do not redraw their type. Each is abo
 
 Serve the project folder with `python -m http.server 8770` if that port is down. The first frame is empty on purpose.
 
+## Exhibition website (seven pages), where this pass stopped
+
+Static exhibition in the project root. Preview: `python -m http.server 8765` → `http://127.0.0.1:8765/`. Servers stopped with this save.
+
+Nav order, exact: Welcome (`index.html`), About (`about-exhibition.html` — never overwrite shop `about.html`), Philosophy, Artist, Gallery, Experience, Contact (`access.html`). Old routes: `entrance.html` → Welcome; `process.html` and `exhibition.html` → Experience.
+
+Last site change this stop: Experience installation visual is Lovejoy’s graffiti crown mark at `images/works/relent-graffiti-crown.jpg` (replaced the room-plan SVG), framed in red.
+
+Also live on About this stop:
+- Professor Gina Lewis and Professor Kevin Holder acknowledgments in first person; Kevin closes with “Discipline, Consistency, and Dedication are all pieces of RELENT.”
+- Google Maps and Apple Maps QR codes + links open Bowie State University at 14000 Jericho Park Road, Bowie, MD 20715 (`images/qr/bowie-google.svg`, `bowie-apple.svg`, plus `bowie-web.svg`).
+
+Identity still in force: title RELENT¿? (one ¿ then one ?); dripping wordmark `images/brand/relent-wordmark.svg`; reduced mouse/scroll motion (chamber turns only on intentional drag); palette black / cream / deep red `#8E2929` / white; clothing is one gallery work; unfinished film/app stay empty; do not invent media.
+
+Branch tip when Experience graffiti was pushed: `9b6587d` on `cursor/update-logo-year-2026`. PR #1: https://github.com/lovejoycdesign-del/Relent-Senior-Showcase/pull/1 — do not overwrite a human-edited PR title/body.
+
 ## Where they left off
 
 Stopped Tuesday, Dec 15, 2026, 2:32 AM (America/New_York). Resume with `Relent_Go_Time`. Remind him to copy the resume reply and send it to ChatGPT.
@@ -173,6 +189,9 @@ Stopped Tuesday, Dec 15, 2026, 2:32 AM (America/New_York). Resume with `Relent_G
 
 **Film/storyboard resume (if he asks that track):**  
 `python -m http.server 8765` in project root → `http://127.0.0.1:8765/film/storyboard-redesign/display.html?v=1`. Leave 8766, 8768, 8769, and 8770 off unless he asks. Shot 06 still is next only after storyboard notes (or if he asks for it first).
+
+**Exhibition website resume (if he asks that track):**  
+Same 8765 server → `http://127.0.0.1:8765/experience.html` (graffiti crown mark) or `http://127.0.0.1:8765/about-exhibition.html` (Gina/Kevin acknowledgments + Bowie map QRs). Nav: Welcome, About, Philosophy, Artist, Gallery, Experience, Contact. Do not overwrite shop `about.html`. Last site push tip included Experience graffiti (`9b6587d`); leave uncommitted local churn alone unless he asks to sync it.
 
 Graffiti Wall stays the original plate (no ¿?). Fist still matches Wall layout/type with fist + ¿? under/past RELENT.
 
