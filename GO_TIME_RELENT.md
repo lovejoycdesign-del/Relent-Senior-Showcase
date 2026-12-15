@@ -100,12 +100,16 @@ Identity lock: `film/concepts/B-graphic-novel.jpg` / `film/production/01-charact
 
 Built under authorization. Original `RELENT Magazine — Final` left untouched.
 
-- 12 pages, US Letter, 0.125 in bleed, saddle-stitch
+Folder: `C:\Users\LJ Chirombo\Development\RELENT Senior Showcase\Magazine_2.0`
+
+- Files: `Magazine_2.0.pdf`, `Magazine_2.0_Print.pdf`, `RELENT_Magazine_2.0.indd`, `.idml`, `Pages/*_2.0.jpg`, `Package/RELENT_Magazine_2.0/`, `PRODUCTION_REPORT.md`, `Source/Build_Magazine_2.jsx`
+- Sequence (12, saddle-stitch): Cover → Contents → Meaning → Philosophy → Collection → Artwork → Visual Language → Creator → Senior Showcase → Colophon → Inside Back → Back Cover (Page 09 design label)
 - Palette: black / cream `#E8DDC5` / deep red `#8E2929` / warm ivory / muted sand / near black
 - Type: Bebas Neue, Franklin Gothic Demi, Georgia / Georgia Italic
 - Meaning: Merriam-Webster–aligned defs; Philosophy: exact Serenity Prayer (no Amen) + cautious history (Yale/Shapiro, AA SMF-129)
 - Back cover: barcode area only — no invented ISBN
 - QC: `OVERFLOWS 0` in `Magazine_2.0/build-log.txt`
+- Display: GitHub raw `.../Magazine_2.0/Pages/<file>_2.0.jpg` (not 127.0.0.1)
 - Next: Lovejoy visual review / revision notes, then printer handoff if approved
 
 ### Original magazine (preserved)
@@ -163,8 +167,10 @@ Serve the project folder with `python -m http.server 8770` if that port is down.
 
 Stopped Tuesday, Dec 15, 2026, 2:32 AM (America/New_York). Resume with `Relent_Go_Time`. Remind him to copy the resume reply and send it to ChatGPT.
 
-Next open: the finished storyboard redesign for his notes.  
-`python -m http.server 8765` in the project root, then `http://127.0.0.1:8765/film/storyboard-redesign/display.html?v=1` on the right display. Leave 8766, 8768, and 8770 off unless he asks for magazine or kinetic work. Shot 06 still is next only after storyboard notes (or if he asks for it first).
+**Magazine worker resume:** Mag 2.0 review via GitHub raw `Magazine_2.0/Pages/*_2.0.jpg` (display side). Do not restart 8769 unless he wants local-only machine viewing. Wait for page notes before rebuilding InDesign.
+
+**Film/storyboard resume (if he asks that track):**  
+`python -m http.server 8765` in project root → `http://127.0.0.1:8765/film/storyboard-redesign/display.html?v=1`. Leave 8766, 8768, 8769, and 8770 off unless he asks. Shot 06 still is next only after storyboard notes (or if he asks for it first).
 
 Graffiti Wall stays the original plate (no ¿?). Fist still matches Wall layout/type with fist + ¿? under/past RELENT.
 
