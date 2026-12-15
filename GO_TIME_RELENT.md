@@ -4,11 +4,13 @@ Saved Tuesday, Dec 15, 2026, 2:32 AM (America/New_York). Lovejoy is stopping. Re
 
 **On every resume:** remind Lovejoy to copy the resume response and send it to ChatGPT.
 
-Two ready review tracks (do not mix unless he asks):
+Review tracks (do not mix unless he asks):
 
 1. **Magazine 2.0 — built and pushed** under `Magazine_2.0/` (INDD, PDFs, `Pages/*_2.0.jpg`). Original `RELENT Magazine — Final` untouched. For Cursor display side use GitHub raw URLs on branch `cursor/update-logo-year-2026` (localhost 8769 will not open in the display pane). PR: https://github.com/lovejoycdesign-del/Relent-Senior-Showcase/pull/1 — wait for his page notes before rebuilding InDesign.
 
 2. **30-panel storyboard redesign** (animation_hero stencil lock), awaiting notes. Storyboard image only — do not start film animation from that pass. Local viewer: `http://127.0.0.1:8765/film/storyboard-redesign/display.html?v=1` after `python -m http.server 8765` in project root. Deliverable: `film/storyboard-redesign/output/RELENT_STORYBOARD_REDESIGN.png`.
+
+3. **Exhibition website (seven pages)** — last site change this stop: Experience uses graffiti crown mark `images/works/relent-graffiti-crown.jpg` instead of the room-plan SVG. About map QRs open Bowie State at 14000 Jericho Park Road. Acknowledgments for Gina Lewis and Kevin Holder are first person. Open `http://127.0.0.1:8765/experience.html` or `about-exhibition.html` after starting 8765. Do not overwrite shop `about.html`.
 
 Shot 06 Corktree Rd static still waits separately: `http://127.0.0.1:8765/film/production/05-stills/shot-06/index.html` — do not animate until he approves that still.
 
