@@ -1,17 +1,18 @@
 # Relent_Go_Time / Go_Time_Relent
 
-Saved Tuesday, Dec 15, 2026, 2:32 AM (America/New_York). Lovejoy is stopping. Resume with `Relent_Go_Time` (or `Go_Time_Relent`). Preview servers on 8765, 8766, 8768, and 8770 are stopped.
+Saved Tuesday, Dec 15, 2026, 2:32 AM (America/New_York). Lovejoy is stopping. Resume with `Relent_Go_Time` (or `Go_Time_Relent`). Preview servers on 8765, 8766, 8768, 8769, and 8770 are stopped.
 
 **On every resume:** remind Lovejoy to copy the resume response and send it to ChatGPT.
 
-Active pass is the **complete 30-panel storyboard redesign** (animation_hero stencil lock), awaiting Lovejoy’s review notes. Storyboard image only — do not start film animation from this pass.
+Two ready review tracks (do not mix unless he asks):
 
-Open first on the right display: `http://127.0.0.1:8765/film/storyboard-redesign/display.html?v=1`  
-(Full deliverable: `film/storyboard-redesign/output/RELENT_STORYBOARD_REDESIGN.png`)
+1. **Magazine 2.0 — built and pushed** under `Magazine_2.0/` (INDD, PDFs, `Pages/*_2.0.jpg`). Original `RELENT Magazine — Final` untouched. For Cursor display side use GitHub raw URLs on branch `cursor/update-logo-year-2026` (localhost 8769 will not open in the display pane). PR: https://github.com/lovejoycdesign-del/Relent-Senior-Showcase/pull/1 — wait for his page notes before rebuilding InDesign.
 
-After storyboard notes, film production still has Shot 06 Corktree Rd static artwork waiting separately: `http://127.0.0.1:8765/film/production/05-stills/shot-06/index.html` — do not animate Shot 06 until he approves that still.
+2. **30-panel storyboard redesign** (animation_hero stencil lock), awaiting notes. Storyboard image only — do not start film animation from that pass. Local viewer: `http://127.0.0.1:8765/film/storyboard-redesign/display.html?v=1` after `python -m http.server 8765` in project root. Deliverable: `film/storyboard-redesign/output/RELENT_STORYBOARD_REDESIGN.png`.
 
-Magazine Page 4 review remains rejected and waiting for separate fix notes. Do not rebuild the magazine. Do not replace THE COLLECTION until Lovejoy approves a revised review. Graffiti Wall stays the original plate (no ¿?). Fist keeps Wall layout with fist + ¿?.
+Shot 06 Corktree Rd static still waits separately: `http://127.0.0.1:8765/film/production/05-stills/shot-06/index.html` — do not animate until he approves that still.
+
+Original magazine Page 4 review remains rejected — do not edit original INDD/PDFs until he asks. Graffiti Wall stays the original plate (no ¿?). Fist keeps Wall layout with fist + ¿?.
 
 ## Promotional flyers, where this pass stopped
 
@@ -95,32 +96,33 @@ Identity lock: `film/concepts/B-graphic-novel.jpg` / `film/production/01-charact
 
 ## Magazine, where it stopped
 
-Active pass is the Page 4 Senior Showcase review, intended later to replace THE COLLECTION. Lovejoy rejected the current draft and will fix it next session. Leave `RELENT_Magazine.indd` and both PDFs as they are. Do not replace page 04 until Lovejoy approves.
+### Magazine 2.0 (new issue — primary)
+
+Built under authorization. Original `RELENT Magazine — Final` left untouched.
+
+- 12 pages, US Letter, 0.125 in bleed, saddle-stitch
+- Palette: black / cream `#E8DDC5` / deep red `#8E2929` / warm ivory / muted sand / near black
+- Type: Bebas Neue, Franklin Gothic Demi, Georgia / Georgia Italic
+- Meaning: Merriam-Webster–aligned defs; Philosophy: exact Serenity Prayer (no Amen) + cautious history (Yale/Shapiro, AA SMF-129)
+- Back cover: barcode area only — no invented ISBN
+- QC: `OVERFLOWS 0` in `Magazine_2.0/build-log.txt`
+- Next: Lovejoy visual review / revision notes, then printer handoff if approved
+
+### Original magazine (preserved)
 
 Folder: `C:\Users\LJ Chirombo\Development\RELENT Senior Showcase\RELENT Magazine — Final`
 
 Live issue: `RELENT_Magazine.indd`, `RELENT_Magazine_Digital.pdf`, `RELENT_Magazine_Print.pdf`, and `pages\page-01.jpg` through `page-08.jpg`.
 
-Page 4 review, needs fixes: `Page 4 Review\Page4_Senior_Showcase_Review.indd`. Preview: `Page 4 Review\page4-review.html`. Script: `Page 4 Review\Build_Page4_Review.jsx`. Background builder: `Page 4 Review\build_background.py`. Assets: `showcase-background.jpg` (reinterpreted graffiti atmosphere), `showcase-graffiti-primary.jpg` (primary design reference), `showcase-figure.png` (secondary visual only).
+Page 4 Senior Showcase review remains rejected. Do not rebuild original INDD/PDFs until he asks. Page 6 and Page 7 reviews stay approved in direction.
 
-Primary image rule Lovejoy set: the graffiti piece is the creative foundation for the background. Reinterpret its visual language. Do not paste it behind the type. The figure is supporting content only and must not set the background.
+Exhibition facts: Spring 2027, 5:00 PM, 14000 Jericho Park Rd, Bowie, MD 20715, Bowie State University, Created by: Lovejoy Visuals.
 
-Exhibition facts to keep: Spring 2027, 5:00 PM, 14000 Jericho Park Rd, Bowie, MD 20715, Bowie State University, Created by: Lovejoy Visuals. Title: Senior Showcase. Page label 04.
+Page 7 copy lock (also used in Mag 2.0 Creator page with VCDMA concentration line from bowiestate.edu):
 
-Page 6 and Page 7 reviews stay saved and were approved in direction. A new magazine is created only after the page-by-page pass and only after Lovejoy approves it.
-
-When resuming, serve that magazine folder with `python -m http.server 8768` and open `http://127.0.0.1:8768/Page%204%20Review/page4-review.html` on the right-side display. Wait for Lovejoy’s fix notes before redesigning.
-
-Page 7 copy as saved:
-
-- LOVEJOY CHIROMBO on the left. Portrait upper right, full painting, cream hairline.
-- “Baltimore-based Zimbabwean UI/UX design specialist, digital creative, and Founder of Lovejoy Visuals.”
-- Education: Kenwood High School, Baltimore, Maryland. Bowie State University, B.S. in Visual Communication and Digital Media Arts. No “Graduate,” no concentration line, no expected-graduation line.
-- Lovejoy Visuals, Founder & CEO, the company paragraph, and LOVEJOYVISUALS.COM.
-- Artist statement kept in their words, opening on Baltimore and Zimbabwe.
+- LOVEJOY CHIROMBO; Baltimore-based Zimbabwean UI/UX design specialist, digital creative, Founder of Lovejoy Visuals
+- Education: Kenwood High School; Bowie State University, B.S. Visual Communication and Digital Media Arts
 - Closing, exact: “I came into higher education challenging many of the beliefs I arrived with. At first, I was relentless. Then I had to learn when to be relentless and when it was time to relent. This gallery is the visual reality of that realization.”
-
-Page 6 review is still separate: `Page 6 Review\page6-review.html`. Keep black `#000000`, cream `#E8DDC5`, deep red `#8E2929`, warm ivory `#F5F2EA`, muted sand `#C8B99B`, near black `#080808`. Type: Bebas Neue Regular, Franklin Gothic Demi, Georgia Regular, Georgia Italic.
 
 ## Who and what
 
