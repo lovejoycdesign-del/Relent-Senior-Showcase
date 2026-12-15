@@ -34,9 +34,15 @@
 - Environment: subtle multi-speed parallax on wide plate / wires / ground; sign nearly locked
 - Secondary: head sway, lean, bob, pocketed-arm breath, dreadlock head hinge
 
+## Review export (MP4)
+
+- `RELENT_Shot_06_Corktree_Rd_Review.mp4` — 1920×1080 · 24 fps · 6.0 s · H.264 · no UI/labels
+- Captured from the current HTML preview (character walk + parallax); intermediate frames in `export/frames/`
+
 ## After Effects / Premiere
 
 - Import: `ae/Import_Shot06_Layers.jsx` → comp `RELENT_Shot06_CorktreeRd` (6s / 24fps / 1920×1080)
+- **Status:** script prepared for future use only — not yet executed or tested inside Adobe After Effects
 - Parent limbs with `layers/character/joints.json` (same as movement demo)
 - Final edit / audio in Premiere; HTML is review only
 
