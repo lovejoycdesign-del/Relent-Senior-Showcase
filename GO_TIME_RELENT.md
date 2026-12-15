@@ -12,7 +12,7 @@ Review tracks (do not mix unless he asks):
 
 3. **Exhibition website (seven pages)** — last site change this stop: Experience uses graffiti crown mark `images/works/relent-graffiti-crown.jpg` instead of the room-plan SVG. About map QRs open Bowie State at 14000 Jericho Park Road. Acknowledgments for Gina Lewis and Kevin Holder are first person. Open `http://127.0.0.1:8765/experience.html` or `about-exhibition.html` after starting 8765. Do not overwrite shop `about.html`.
 
-Shot 06 Corktree Rd static still waits separately: `http://127.0.0.1:8765/film/production/05-stills/shot-06/index.html` — do not animate until he approves that still.
+Shot 06: static still is the approved artistic benchmark. Animated 6s pass is up for review at `http://127.0.0.1:8765/film/production/06-shot-06/preview/index.html?v=5` — do not start the other 29 shots until he approves the animated Shot 06.
 
 Original magazine Page 4 review remains rejected — do not edit original INDD/PDFs until he asks. Graffiti Wall stays the original plate (no ¿?). Fist keeps Wall layout with fist + ¿?.
 
@@ -84,13 +84,13 @@ Awaiting Lovejoy’s notes on the full sheet. Do not regenerate all 30 unless he
 `film/production/04-scenes/storyboard/reference/RELENT-Storyboard-2.0.jpg`  
 (also panels 06/13/19/23 and `animation_hero.png` in that reference folder). Storyboard 1.0 archived under `04-scenes/storyboard/archive/`. Do not regenerate or edit Storyboard 2.0 artwork unless Lovejoy asks.
 
-**Shot 06 status — waiting on Lovejoy’s approval of the static frame:**
+**Shot 06 status — static APPROVED; animated 6s awaiting Lovejoy’s review:**
 
-- Static 1920×1080: `film/production/05-stills/shot-06/shot-06-corktree-static.jpg`
-- Clean preview: `film/production/05-stills/shot-06/index.html` → `http://127.0.0.1:8765/film/production/05-stills/shot-06/index.html`
-- Prior HTML/canvas sample backed up in `04-scenes/storyboard/backup-v7/`
-- Production sequence after approval: layer the still → animate character → animate environment → approve animated Shot 6 → only then carry the standard to other shots
-- Do not claim the artistic benchmark until he approves the still. No full film. No MP4. No Premiere yet.
+- Permanent static benchmark: `film/production/05-stills/shot-06/approved/shot-06-corktree-static-APPROVED.jpg` (+ `.png`)
+- Animated review: `film/production/06-shot-06/preview/index.html` → `http://127.0.0.1:8765/film/production/06-shot-06/preview/index.html?v=5`
+- Package notes: `film/production/06-shot-06/PRODUCTION.md` · AE import: `ae/Import_Shot06_Layers.jsx`
+- Character: `animation_hero` side cutout rig · hands-in-pockets walk · env parallax plates under `layers/environment/`
+- Do not animate or rebuild shots 01–05 or 07–30 until animated Shot 06 is approved. Mag 2.0 / storyboard redesign stay parked.
 
 Street names for the film (exact spelling): Corktree Rd, Middle River Rd, Pulaski Hwy, Philadelphia Rd, Stemmers Run Rd, Hawthorne Rd, Bird River Rd, Compass Rd. Shot 6 primary: Corktree Rd.
 
