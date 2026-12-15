@@ -1,10 +1,17 @@
-# Go_Time_Relent
+# Relent_Go_Time / Go_Time_Relent
 
-Saved Friday, Dec 11, 2026, 7:27 PM (America/New_York). Lovejoy is stopping. Resume with `Go_Time_Relent`. Preview servers on 8765, 8766, 8768, and 8770 are stopped.
+Saved Tuesday, Dec 15, 2026, 2:32 AM (America/New_York). Lovejoy is stopping. Resume with `Relent_Go_Time` (or `Go_Time_Relent`). Preview servers on 8765, 8766, 8768, and 8770 are stopped.
 
-Active pass is still the Page 4 Senior Showcase magazine review. Lovejoy said it is not good and will continue later with fix notes. Do not rebuild the magazine. Do not replace THE COLLECTION until Lovejoy approves a revised review.
+**On every resume:** remind Lovejoy to copy the resume response and send it to ChatGPT.
 
-This stop also locked Graffiti Wall as the original plate (no ¿?). Fist keeps Wall layout with fist + ¿?.
+Active pass is the **complete 30-panel storyboard redesign** (animation_hero stencil lock), awaiting Lovejoy’s review notes. Storyboard image only — do not start film animation from this pass.
+
+Open first on the right display: `http://127.0.0.1:8765/film/storyboard-redesign/display.html?v=1`  
+(Full deliverable: `film/storyboard-redesign/output/RELENT_STORYBOARD_REDESIGN.png`)
+
+After storyboard notes, film production still has Shot 06 Corktree Rd static artwork waiting separately: `http://127.0.0.1:8765/film/production/05-stills/shot-06/index.html` — do not animate Shot 06 until he approves that still.
+
+Magazine Page 4 review remains rejected and waiting for separate fix notes. Do not rebuild the magazine. Do not replace THE COLLECTION until Lovejoy approves a revised review. Graffiti Wall stays the original plate (no ¿?). Fist keeps Wall layout with fist + ¿?.
 
 ## Promotional flyers, where this pass stopped
 
@@ -60,25 +67,31 @@ Eclipse, the file on display: RELENT is set in Algerian, larger, directly above 
 
 ## Film, where it stopped
 
-Story stays the warehouse-to-college journey, about 3:00, 24 fps, 16:9. Concept B is the only protagonist. Do not go back to the realistic sheets in `film/character/01` through `07`. Concepts A and C are retired. Do not put poster art behind him. Do not redesign the face, locs, red bars, plain black hoodie, pants, or sneakers.
+Story stays the warehouse-to-college journey, about 3:00, 24 fps, 16:9. Deeper themes: growth, acceptance, self-discovery, responsibility, sacrifice, perseverance, and the Serenity Prayer — not a generic “never give up” reel. Concept B / `animation_hero` is the only protagonist. Do not redesign him.
 
-Identity lock: `film/concepts/B-graphic-novel.jpg`, copied to `film/production/01-character/reference/B-graphic-novel.jpg`.
+**Storyboard redesign (this stop):** complete 30-panel sheet under `film/storyboard-redesign/`  
+- Deliverable: `output/RELENT_STORYBOARD_REDESIGN.png` (+ `.jpg`, `_preview.jpg`)  
+- Viewer: `display.html` → `http://127.0.0.1:8765/film/storyboard-redesign/display.html?v=1`  
+- Also mirrored at root `display.html`  
+- Rebuild: `python film/storyboard-redesign/compose_storyboard.py`  
+- Character lock: `refs/animation_hero.png`  
+Awaiting Lovejoy’s notes on the full sheet. Do not regenerate all 30 unless he asks.
 
-Foundation saved in `film/production/`:
+**Primary cinematic storyboard reference (production):** RELENT Storyboard 2.0  
+`film/production/04-scenes/storyboard/reference/RELENT-Storyboard-2.0.jpg`  
+(also panels 06/13/19/23 and `animation_hero.png` in that reference folder). Storyboard 1.0 archived under `04-scenes/storyboard/archive/`. Do not regenerate or edit Storyboard 2.0 artwork unless Lovejoy asks.
 
-- Turnaround, front / three-quarter / side / back: `01-character/turnaround/turnaround-sheet.jpg`
-- Jointed front and side layers, rebuilt with `01-character/build_layers.py`
-- Movement test: `02-animation/demo/index.html` — idle, walk toward camera, turn through the drawn views, side walk, lift and carry
-- Warehouse test: `03-environments/warehouse/index.html`
-- 12-scene animatic, timed to 3:00: `04-scenes/animatic/index.html`. The separate 12-panel image was not in the project folder. The animatic follows the written scene list.
-- Review links: `film/production/review.html`
-- After Effects script, not run yet: `01-character/rig/Build_Character_Rig.jsx`. It parents the front layers and saves `RELENT_Character_Rig.aep` beside itself. No MP4. No Premiere edit yet.
+**Shot 06 status — waiting on Lovejoy’s approval of the static frame:**
 
-Hand-to-sleeve connection is in the side rig. Movement test, if needed: `02-animation/demo/index.html?v=16`. Keys 1–5. The live review is no longer that black-background test.
+- Static 1920×1080: `film/production/05-stills/shot-06/shot-06-corktree-static.jpg`
+- Clean preview: `film/production/05-stills/shot-06/index.html` → `http://127.0.0.1:8765/film/production/05-stills/shot-06/index.html`
+- Prior HTML/canvas sample backed up in `04-scenes/storyboard/backup-v7/`
+- Production sequence after approval: layer the still → animate character → animate environment → approve animated Shot 6 → only then carry the standard to other shots
+- Do not claim the artistic benchmark until he approves the still. No full film. No MP4. No Premiere yet.
 
-City and warehouse art is in `03-environments/world.js` and `03-environments/city/index.html?v=4`. Shots: 1 block, 2 street, 3 doorway, 4 avenue, 5 crossing, 6 dock, 7 warehouse. The doorway is the scale check: the door is taller than he is, and his feet stay on the sidewalk. Warehouse page `03-environments/warehouse/index.html` uses the same drawing.
+Street names for the film (exact spelling): Corktree Rd, Middle River Rd, Pulaski Hwy, Philadelphia Rd, Stemmers Run Rd, Hawthorne Rd, Bird River Rd, Compass Rd. Shot 6 primary: Corktree Rd.
 
-His warehouse note stopped at “the warehouse must feel like a large.” Next session continues that interior and the city detail. Do not start the full film until he accepts this pass.
+Identity lock: `film/concepts/B-graphic-novel.jpg` / `film/production/01-character/reference/B-graphic-novel.jpg` / `film/storyboard-redesign/refs/animation_hero.png`. Review hub: `film/production/review.html`.
 
 ## Magazine, where it stopped
 
@@ -121,7 +134,7 @@ Brand is RELENT. Related line: Built Different. Palette is near-black ground, bo
 
 “God, grant me the serenity to accept the things I cannot change, courage to change the things I can, and wisdom to know the difference.”
 
-`Go_Time_Relent` means reopen this file and continue from the file on display.
+`Relent_Go_Time` (and `Go_Time_Relent`) means reopen this file and continue from the file on display. On resume, remind Lovejoy to copy that reply and send it to ChatGPT.
 
 ## How to edit
 
@@ -146,9 +159,12 @@ Serve the project folder with `python -m http.server 8770` if that port is down.
 
 ## Where they left off
 
-Stopped Dec 11 evening. Next open: Page 4 Senior Showcase review on 8768 and wait for Lovejoy’s fix notes.
+Stopped Tuesday, Dec 15, 2026, 2:32 AM (America/New_York). Resume with `Relent_Go_Time`. Remind him to copy the resume reply and send it to ChatGPT.
 
-Graffiti Wall stays the original plate (no ¿?). Fist still matches Wall layout/type with fist + ¿? under/past RELENT. Wall rebuild path if needed: `graffiti-wall-orig.jpg` → `graffiti-wall.jpg`, then `python build_posters.py final Graffiti_Wall`. Viewer: `http://127.0.0.1:8765/flyers.html?v=wall-orig#g15` (Fist `#g14`). Leave 8765 off until asked.
+Next open: the finished storyboard redesign for his notes.  
+`python -m http.server 8765` in the project root, then `http://127.0.0.1:8765/film/storyboard-redesign/display.html?v=1` on the right display. Leave 8766, 8768, and 8770 off unless he asks for magazine or kinetic work. Shot 06 still is next only after storyboard notes (or if he asks for it first).
+
+Graffiti Wall stays the original plate (no ¿?). Fist still matches Wall layout/type with fist + ¿? under/past RELENT.
 
 Earlier work includes two recolors of the same painted portrait. The drawing, crop, and brushstrokes stay. Only the pigments change. Do not redraw the face.
 
