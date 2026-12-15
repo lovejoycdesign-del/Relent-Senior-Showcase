@@ -998,7 +998,30 @@ audio.player { width: 100%; }
   background: var(--charcoal);
   padding: 0.8rem;
 }
-.plan svg { width: 100%; height: auto; display: block; }
+.plan svg,
+.plan img {
+  width: 100%;
+  max-width: 58rem;
+  height: auto;
+  display: block;
+  margin-inline: auto;
+}
+.plan-art {
+  border: 2px solid var(--red);
+  background: #000;
+  padding: 0;
+  overflow: hidden;
+}
+.plan-art img {
+  max-width: none;
+  aspect-ratio: 1024 / 682;
+  object-fit: cover;
+  object-position: center;
+}
+.plan-art .caption {
+  padding: 0.75rem 0.9rem 0.85rem;
+  border-top: 1px solid var(--line);
+}
 .caption { display: block; padding-top: 0.7rem; }
 
 .archive, .influence { list-style: none; margin: 0; padding: 0; }
