@@ -1,6 +1,6 @@
 # Relent_Go_Time / Go_Time_Relent
 
-Saved Tuesday, Dec 15, 2026, 2:32 AM (America/New_York). Lovejoy is stopping. Resume with `Relent_Go_Time` (or `Go_Time_Relent`). Preview servers on 8765, 8766, 8768, 8769, and 8770 are stopped.
+Saved Wednesday, Dec 16, 2026, 1:21 AM (America/New_York). Lovejoy is stopping. Resume with `Relent_Go_Time` (or `Go_Time_Relent`). Preview servers on 8765, 8766, 8768, 8769, and 8770 are stopped.
 
 **On every resume:** remind Lovejoy to copy the resume response and send it to ChatGPT.
 
@@ -84,13 +84,19 @@ Awaiting Lovejoy’s notes on the full sheet. Do not regenerate all 30 unless he
 `film/production/04-scenes/storyboard/reference/RELENT-Storyboard-2.0.jpg`  
 (also panels 06/13/19/23 and `animation_hero.png` in that reference folder). Storyboard 1.0 archived under `04-scenes/storyboard/archive/`. Do not regenerate or edit Storyboard 2.0 artwork unless Lovejoy asks.
 
-**Shot 06 status — static APPROVED; animated 6s awaiting Lovejoy’s review:**
+**Shot 06 status — STOPPED at Checkpoint I19–I21 (method validation). Awaiting Lovejoy visual review:**
 
-- Permanent static benchmark: `film/production/05-stills/shot-06/approved/shot-06-corktree-static-APPROVED.jpg` (+ `.png`)
-- Animated review: `film/production/06-shot-06/preview/index.html` → `http://127.0.0.1:8765/film/production/06-shot-06/preview/index.html?v=5`
-- Package notes: `film/production/06-shot-06/PRODUCTION.md` · AE import: `ae/Import_Shot06_Layers.jsx`
-- Character: `animation_hero` side cutout rig · hands-in-pockets walk · env parallax plates under `layers/environment/`
-- Do not animate or rebuild shots 01–05 or 07–30 until animated Shot 06 is approved. Mag 2.0 / storyboard redesign stay parked.
+- Preserve: `animation_hero`, I6 master (`review/checkpoint_I_backup/CHECKPOINT_I6_APPROVED_MASTER.jpg`), Checkpoint A env, B3 stationary camera, Corktree Rd
+- I12 equal-height comparison: **approved**
+- I13 / I17 / I18: **rejected** (cutout/black-pad method stopped — do not resume that approach)
+- I14 / I16: need correction after method is approved · I15: static comparison only
+- Latest proofs to review (open Explorer to this folder):
+  - `film/production/06-shot-06/review/CHECKPOINT_I19_arm_construction.png`
+  - `film/production/06-shot-06/review/CHECKPOINT_I20_leg_construction.png`
+  - `film/production/06-shot-06/review/CHECKPOINT_I21_articulation_proof.png`
+  - Index: `film/production/06-shot-06/review/CHECKPOINT_I19_I21_INDEX.md`
+- Do **not** proceed to J / K / L / M, 6s MP4, or other shots until I19–I21 are approved and he authorizes a full-body rebuild
+- Mag 2.0 / storyboard redesign / magazine / posters / flyers / website stay parked unless he asks
 
 Street names for the film (exact spelling): Corktree Rd, Middle River Rd, Pulaski Hwy, Philadelphia Rd, Stemmers Run Rd, Hawthorne Rd, Bird River Rd, Compass Rd. Shot 6 primary: Corktree Rd.
 
