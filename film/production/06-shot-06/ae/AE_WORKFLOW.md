@@ -1,30 +1,36 @@
-# After Effects workflow — Shot 06
+# RELENT Shot 06 — After Effects workflow
 
-## What was verified on this machine
+## Project
+- `RELENT_Shot06_CorktreeRd.aep` — rebuilt by `Build_Shot06_Animated_Comp.jsx` (Rig v4)
 
-- Adobe After Effects **2026** and **2027** are installed:
-  - `C:\Program Files\Adobe\Adobe After Effects 2026\Support Files\AfterFX.exe`
-  - `C:\Program Files\Adobe\Adobe After Effects 2027\Support Files\AfterFX.exe`
-- Script executed (headless `-noui -r`): `Build_Shot06_Animated_Comp.jsx`
-- Project file written: `RELENT_Shot06_CorktreeRd.aep` (created by that run)
+## Rig v4 (critical)
+Previous builds exploded the character because child `Position` was overwritten with joint deltas after parenting. In AE, parenting already converts to parent space while keeping world transform.
 
-## What you should verify manually in AE
+v4 does this instead:
+1. Import side cutouts into `CHAR_side_rig` (180×690) at 100% scale, identical stack transform.
+2. Set each layer’s anchor to its joint **before** parenting, preserving visuals.
+3. Parent leaf→root and **do not** rewrite `Position`.
+4. Scale/place the precomp in the shot comp (and in `CHAR_rig_PROOF`).
 
-Open `RELENT_Shot06_CorktreeRd.aep` in After Effects and confirm:
+## Comps
+| Comp | Purpose |
+|------|---------|
+| `CHAR_side_rig` | Native cutout hierarchy + walk rotations |
+| `CHAR_rig_PROOF` | Cream-bg assembly proof (Checkpoints C–E) |
+| `RELENT_Shot06_CorktreeRd_Animated` | Env + scaled character |
 
-1. Comp `RELENT_Shot06_CorktreeRd_Animated` — 1920×1080 · 24 fps · 6s
-2. Env layer drift keyframes
-3. Character layer parenting (hips → thighs → shins → feet; shoulder → arm → hand; head)
-4. Rotation keyframes + `loopOut('cycle')` on limbs
-5. Torso position travel across the 6 seconds
-6. Visual quality of the walk (adjust keys as needed)
+Markers: `C_NEUTRAL` @0s · `D_CONTACT` @0.5s · `D_DOWN` @1.0s · `D_PASSING` @1.5s · `D_UP` @2.0s
 
-The HTML preview is for review only. Final film animation/compositing should live in this AE project (then Premiere).
-
-## Re-run the builder
-
+## Rebuild
 ```
-"C:\Program Files\Adobe\Adobe After Effects 2026\Support Files\AfterFX.exe" -r "C:\Users\LJ Chirombo\Development\RELENT Senior Showcase\film\production\06-shot-06\ae\Build_Shot06_Animated_Comp.jsx"
+AfterFX.exe -noui -r "...\ae\Build_Shot06_Animated_Comp.jsx"
 ```
 
-Or: File → Scripts → Run Script File… → `Build_Shot06_Animated_Comp.jsx`
+## Render proofs (no full 6s MP4 until Lovejoy approves A–F)
+```
+aerender -project RELENT_Shot06_CorktreeRd.aep -comp CHAR_rig_PROOF -s 0 -e 48 -OMtemplate Photoshop -output review\ae-poses\proof_[#####].psd
+```
+
+## Assets
+- Env: `layers/environment/00-env-clean.png` (1920) · `00-env-wide.png` (3200)
+- Character: `layers/character/*.png` + `joints.json`
