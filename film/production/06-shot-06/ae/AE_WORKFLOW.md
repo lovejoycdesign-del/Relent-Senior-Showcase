@@ -1,16 +1,17 @@
 # RELENT Shot 06 — After Effects workflow
 
 ## Project
-- `RELENT_Shot06_CorktreeRd.aep` — rebuilt by `Build_Shot06_Animated_Comp.jsx` (Rig v4)
+- `RELENT_Shot06_CorktreeRd.aep` — rebuilt by `Build_Shot06_Animated_Comp.jsx` (**Rig v5**)
+- v4 backup: `ae/backup/RELENT_Shot06_CorktreeRd_RIG_v4.aep`
 
-## Rig v4 (critical)
-Previous builds exploded the character because child `Position` was overwritten with joint deltas after parenting. In AE, parenting already converts to parent space while keeping world transform.
+## Rig v5
+Builds on v4 keep-world parenting (do **not** rewrite child Position after parent).
 
-v4 does this instead:
-1. Import side cutouts into `CHAR_side_rig` (180×690) at 100% scale, identical stack transform.
-2. Set each layer’s anchor to its joint **before** parenting, preserving visuals.
-3. Parent leaf→root and **do not** rewrite `Position`.
-4. Scale/place the precomp in the shot comp (and in `CHAR_rig_PROOF`).
+v5 changes:
+1. Hi-res padded cutouts in `layers/character_v5/` (780×2310, 3× + padding).
+2. Ground to **foot bottom** (not hip / not ankle) — v4 placed hip at groundY and clipped legs.
+3. `CHAR_rig_PROOF` is 1080×1800 with ground reference line for full-body review.
+4. Approved Checkpoint A env locked at `approved/shot-06-env-clean-APPROVED.png`.
 
 ## Comps
 | Comp | Purpose |

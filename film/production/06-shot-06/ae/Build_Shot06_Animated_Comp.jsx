@@ -1,17 +1,16 @@
-// RELENT Shot 06 — Rig v4
-// Precomp character at native 180x690 / 100% scale.
-// CRITICAL FIX: set anchors (preserving visuals), then parent with
-// keep-world — do NOT overwrite Position with joint deltas (that
-// exploded the rig in v1–v3 when parent space ≠ assumed canvas space).
+// RELENT Shot 06 — Rig v5
+// - Hi-res padded cutouts (layers/character_v5, 780x2310)
+// - Keep-world parenting (preserve v4 fix; do NOT rewrite Position after parent)
+// - Foot-grounded placement (v4 bug: hip placed at groundY clipped legs)
 // ES3 only.
 
 (function () {
-  app.beginUndoGroup("RELENT Shot 06 Rig v4");
+  app.beginUndoGroup("RELENT Shot 06 Rig v5");
 
   var scriptFile = File($.fileName);
   var shotRoot = scriptFile.parent.parent;
   var envFolder = new Folder(shotRoot.fsName + "/layers/environment");
-  var charFolder = new Folder(shotRoot.fsName + "/layers/character");
+  var charFolder = new Folder(shotRoot.fsName + "/layers/character_v5");
   var jointsFile = new File(charFolder.fsName + "/joints.json");
 
   function importFootage(file) {
@@ -38,7 +37,6 @@
 
   function deg(r) { return r * 180 / Math.PI; }
 
-  // Move anchor without shifting the layer visually (comp space, unparented).
   function setAnchorKeepVisual(layer, jt) {
     var pos = layer.property("Position").value;
     var oldA = layer.property("Anchor Point").value;
@@ -53,13 +51,15 @@
   app.newProject();
 
   var J = readJoints();
-  var CW = 180;
-  var CH = 690;
+  // v5 canvas
+  var CW = 780;
+  var CH = 2310;
   var CX = CW / 2;
   var CY = CH / 2;
 
   var charComp = app.project.items.addComp("CHAR_side_rig", CW, CH, 1, 6, 24);
-  charComp.bgColor = [0, 0, 0];
+  // Viewer color only — nested alpha must stay transparent (no fill solid)
+  charComp.bgColor = [48 / 255, 46 / 255, 42 / 255];
 
   var order = [
     "thigh-far", "shin-far", "foot-far",
@@ -80,7 +80,6 @@
     L[order[i]] = lyr;
   }
 
-  // 1) Set every joint anchor while layers are still unparented (keeps stack).
   var anchorMap = {
     "torso": "hip-near",
     "thigh-near": "hip-near",
@@ -100,8 +99,6 @@
     }
   }
 
-  // 2) Parent leaf→root. Default parenting KEEDS world transform.
-  //    Do not write Position afterwards.
   function parentKeepWorld(childName, parentName) {
     if (!L[childName] || !L[parentName]) return;
     L[childName].parent = L[parentName];
@@ -134,13 +131,13 @@
     setRot("head", t, deg(p[8]));
   }
 
-  // Neutral first (t=0) — all zeros so Checkpoint C is a clean assembly proof.
+  // Hands-in-pocket walk (arms mostly locked)
   var poses = {
     neutral: [0, 0, 0, 0, 0, 0, 0, 0, 0],
-    contact: [0.32, -0.08, 0.05, -0.05, -0.55, 0.18, -0.16, 0.78, 0],
-    down: [0.18, -0.42, -0.12, -0.28, -0.2, 0.28, -0.12, 0.82, -0.03],
-    passing: [-0.05, -0.55, 0.18, 0.32, -0.08, 0.05, -0.16, 0.78, 0],
-    up: [-0.28, -0.2, 0.28, 0.18, -0.42, -0.12, -0.2, 0.74, 0.03]
+    contact: [0.32, -0.08, 0.05, -0.05, -0.55, 0.18, -0.02, 0.05, 0],
+    down: [0.18, -0.42, -0.12, -0.28, -0.2, 0.28, 0, 0.08, -0.02],
+    passing: [-0.05, -0.55, 0.18, 0.32, -0.08, 0.05, -0.02, 0.05, 0],
+    up: [-0.28, -0.2, 0.28, 0.18, -0.42, -0.12, -0.04, 0.02, 0.02]
   };
   applyPose(0.0, poses.neutral);
   applyPose(0.5, poses.contact);
@@ -156,20 +153,37 @@
   applyPose(5.5, poses.passing);
   applyPose(6.0, poses.up);
 
-  // Solo character proof comp — mid charcoal so cream skin/highlights read
-  // (cream-on-cream made hands/edges look "missing" / exploded in review)
-  var proof = app.project.items.addComp("CHAR_rig_PROOF", 960, 1080, 1, 6, 24);
+  var hip = J["hip-near"] || [CX, CY];
+  var ankle = J["ankle-near"] || [CX, CH - 40];
+  // Sole sits below ankle joint — ground to FOOT BOTTOM not ankle
+  // Original foot art bottom ~688 @1x → padded v5 y = 688*3+120 = 2184
+  var footBottom = 2184;
+  var headTop = 168; // padded head top approx
+  var contentH = footBottom - headTop;
+  if (contentH < 1) contentH = CH * 0.8;
+
+  // Proof comp — tall enough for full body + margin
+  var proof = app.project.items.addComp("CHAR_rig_PROOF", 1080, 1800, 1, 6, 24);
   proof.bgColor = [48 / 255, 46 / 255, 42 / 255];
   var proofChar = proof.layers.add(charComp);
   proofChar.name = "CHAR_side_rig";
-  proofChar.property("Scale").setValue([140, 140]);
-  proofChar.property("Anchor Point").setValue(J["hip-near"] || [CX, CY]);
-  proofChar.property("Position").setValue([480, 1000]);
-  proof.markerProperty.setValueAtTime(0.0, new MarkerValue("C_NEUTRAL"));
-  proof.markerProperty.setValueAtTime(0.5, new MarkerValue("D_CONTACT"));
-  proof.markerProperty.setValueAtTime(1.0, new MarkerValue("D_DOWN"));
-  proof.markerProperty.setValueAtTime(1.5, new MarkerValue("D_PASSING"));
-  proof.markerProperty.setValueAtTime(2.0, new MarkerValue("D_UP"));
+  var proofScale = (1100 / contentH) * 100; // ~1100px tall body
+  proofChar.property("Scale").setValue([proofScale, proofScale]);
+  proofChar.property("Anchor Point").setValue(hip);
+  // Feet (soles) on visible ground line with margin below
+  var proofGround = 1650;
+  var proofPosY = proofGround - (footBottom - hip[1]) * (proofScale / 100);
+  proofChar.property("Position").setValue([540, proofPosY]);
+  // Ground reference line
+  var solid = proof.layers.addSolid([232 / 255, 221 / 255, 197 / 255], "GROUND_REF", 1080, 4, 1);
+  solid.property("Position").setValue([540, proofGround]);
+  solid.moveToEnd();
+
+  proof.markerProperty.setValueAtTime(0.0, new MarkerValue("C2_NEUTRAL"));
+  proof.markerProperty.setValueAtTime(0.5, new MarkerValue("D2_CONTACT"));
+  proof.markerProperty.setValueAtTime(1.0, new MarkerValue("D2_DOWN"));
+  proof.markerProperty.setValueAtTime(1.5, new MarkerValue("D2_PASSING"));
+  proof.markerProperty.setValueAtTime(2.0, new MarkerValue("D2_UP"));
 
   // Shot comp
   var shot = app.project.items.addComp("RELENT_Shot06_CorktreeRd_Animated", 1920, 1080, 1, 6, 24);
@@ -184,16 +198,21 @@
 
   var charL = shot.layers.add(charComp);
   charL.name = "CHAR_side_rig";
-  var scalePct = (940 / 662) * 100;
-  charL.property("Scale").setValue([scalePct, scalePct]);
-  charL.property("Anchor Point").setValue(J["hip-near"] || [CX, CY]);
-  charL.property("Position").setValue([820, 1040]);
+  // Do not collapse transformations — breaks nested anchor/position for this rig
+  // Match approved still prominence (~900px tall head-to-sole)
+  var shotScale = (900 / contentH) * 100;
+  charL.property("Scale").setValue([shotScale, shotScale]);
+  charL.property("Anchor Point").setValue(hip);
+  // Leave street visible under soles (not flush to frame bottom)
+  var groundY = 1000;
+  var shotPosY = groundY - (footBottom - hip[1]) * (shotScale / 100);
+  charL.property("Position").setValue([900, shotPosY]);
 
-  shot.markerProperty.setValueAtTime(0.0, new MarkerValue("C_NEUTRAL"));
-  shot.markerProperty.setValueAtTime(0.5, new MarkerValue("D_CONTACT"));
-  shot.markerProperty.setValueAtTime(1.0, new MarkerValue("D_DOWN"));
-  shot.markerProperty.setValueAtTime(1.5, new MarkerValue("D_PASSING"));
-  shot.markerProperty.setValueAtTime(2.0, new MarkerValue("D_UP"));
+  shot.markerProperty.setValueAtTime(0.0, new MarkerValue("C2_NEUTRAL"));
+  shot.markerProperty.setValueAtTime(0.5, new MarkerValue("D2_CONTACT"));
+  shot.markerProperty.setValueAtTime(1.0, new MarkerValue("D2_DOWN"));
+  shot.markerProperty.setValueAtTime(1.5, new MarkerValue("D2_PASSING"));
+  shot.markerProperty.setValueAtTime(2.0, new MarkerValue("D2_UP"));
 
   var projFile = new File(shotRoot.fsName + "/ae/RELENT_Shot06_CorktreeRd.aep");
   app.project.save(projFile);
@@ -201,6 +220,12 @@
 
   var logFile = new File(shotRoot.fsName + "/ae/build_animated.log");
   logFile.open("w");
-  logFile.write("Rig v4 OK — parent keep-world, no Position overwrite\n" + projFile.fsName + "\n");
+  logFile.write(
+    "Rig v5 OK\n" +
+    "precomp " + CW + "x" + CH + "\n" +
+    "proofScale=" + proofScale + " proofPosY=" + proofPosY + "\n" +
+    "shotScale=" + shotScale + " shotPosY=" + shotPosY + " groundY=" + groundY + "\n" +
+    projFile.fsName + "\n"
+  );
   logFile.close();
 })();
