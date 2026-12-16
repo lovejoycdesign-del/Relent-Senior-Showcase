@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8" />
@@ -12,13 +12,16 @@
 <body>
   <canvas id="stage" width="1920" height="1080"></canvas>
   <script type="module">
-    import { loadRig, drawSide } from "../../02-animation/demo/rig.js?v=21";
+    import { loadRig, drawSide } from "../../02-animation/demo/rig.js?v=22";
 
     const canvas = document.getElementById("stage");
     const ctx = canvas.getContext("2d");
     const BODY = 662;
     const DURATION = 6;
     const FPS = 24;
+    // Match approved static prominence (~2/3–3/4 frame height)
+    const PERSON = 940;
+    const GROUND_Y = 1040;
 
     const rig = await loadRig();
 
@@ -31,43 +34,101 @@
       });
     }
 
-      const ROOT = new URL("../layers/environment/", import.meta.url);
-    const [wide, fg, ground, ink, sky] = await Promise.all([
-      load(new URL("00-env-wide.png?v=5", ROOT).href),
-      load(new URL("03-foreground.png?v=5", ROOT).href),
-      load(new URL("04-ground.png?v=5", ROOT).href),
-      load(new URL("05-ink-texture.png?v=5", ROOT).href),
-      load(new URL("01-sky-far.png?v=5", ROOT).href)
+    const ROOT = new URL("../layers/environment/", import.meta.url);
+    const [wide, ink] = await Promise.all([
+      load(new URL("00-env-wide.png?v=10", ROOT).href),
+      load(new URL("05-ink-texture.png?v=5", ROOT).href)
     ]);
+    // Corktree sign lives on the clean env plate — do not double-draw FG strip
 
     /**
-     * Hands-in-pockets walk cycle.
-     * Legs: weight transfer, pass-through knee bend, heel-toe.
-     * Arms: stay tucked; only shoulder/elbow breathe with stride.
-     * Secondary: head sway, torso lean, vertical bob.
+     * Professional 2D walk — contact / down / passing / up
+     * Hands stay in kangaroo pocket; shoulders breathe with stride.
+     * phase: 0–1 full cycle (two steps).
      */
     function pocketWalk(phase) {
-      const s = Math.sin(phase * Math.PI * 2);
-      const c = Math.cos(phase * Math.PI * 2);
-      const passNear = Math.max(0, -s);
-      const passFar = Math.max(0, s);
-      // contact flatten near foot plant
-      const plantNear = Math.max(0, Math.cos((phase - 0.0) * Math.PI * 2));
-      const plantFar = Math.max(0, Math.cos((phase - 0.5) * Math.PI * 2));
+      // Normalize to one step (0–0.5) mirrored
+      const p = ((phase % 1) + 1) % 1;
+      const step = p < 0.5 ? p * 2 : (p - 0.5) * 2;
+      const flip = p >= 0.5 ? 1 : -1;
+
+      // Key pose blend within a step: contact(0) → down(0.25) → passing(0.5) → up(0.75) → contact(1)
+      const keys = [
+        // contact
+        { thigh: 0.32, knee: -0.08, foot: 0.05, bob: 0, lean: 0.04 },
+        // down (weight absorb)
+        { thigh: 0.18, knee: -0.42, foot: -0.12, bob: 14, lean: 0.06 },
+        // passing
+        { thigh: -0.05, knee: -0.55, foot: 0.18, bob: 4, lean: 0.05 },
+        // up (push)
+        { thigh: -0.28, knee: -0.2, foot: 0.28, bob: -2, lean: 0.035 },
+        // contact
+        { thigh: 0.32, knee: -0.08, foot: 0.05, bob: 0, lean: 0.04 }
+      ];
+      const seg = Math.min(3, Math.floor(step * 4));
+      const local = step * 4 - seg;
+      // smoothstep
+      const u = local * local * (3 - 2 * local);
+      const a = keys[seg];
+      const b = keys[seg + 1];
+      const lerp = (x, y) => x + (y - x) * u;
+
+      const thighLead = lerp(a.thigh, b.thigh);
+      const kneeLead = lerp(a.knee, b.knee);
+      const footLead = lerp(a.foot, b.foot);
+      const bob = lerp(a.bob, b.bob);
+      const lean = lerp(a.lean, b.lean);
+
+      // Opposite leg phase-shifted half cycle
+      const step2 = (step + 0.5) % 1;
+      const seg2 = Math.min(3, Math.floor(step2 * 4));
+      const local2 = step2 * 4 - seg2;
+      const u2 = local2 * local2 * (3 - 2 * local2);
+      const a2 = keys[seg2];
+      const b2 = keys[seg2 + 1];
+      const lerp2 = (x, y) => x + (y - x) * u2;
+      const thighTrail = lerp2(a2.thigh, b2.thigh);
+      const kneeTrail = lerp2(a2.knee, b2.knee);
+      const footTrail = lerp2(a2.foot, b2.foot);
+
+      // Near/far assignment based on which half-cycle
+      const nearLead = flip < 0;
       return {
-        thighNear: -s * 0.42,
-        thighFar: s * 0.42,
-        kneeNear: -passNear * 0.58 - plantNear * 0.04,
-        kneeFar: -passFar * 0.58 - plantFar * 0.04,
-        footNear: passNear * 0.28 - plantNear * 0.08,
-        footFar: passFar * 0.28 - plantFar * 0.08,
-        arm: -0.14 + s * 0.045,
-        elbow: 0.74 + Math.abs(s) * 0.05,
-        hand: 0.12,
-        head: -s * 0.035,
-        bob: -Math.pow(c, 2) * 11,
-        lean: 0.055 + s * 0.018
+        thighNear: nearLead ? thighLead : thighTrail,
+        thighFar: nearLead ? thighTrail : thighLead,
+        kneeNear: nearLead ? kneeLead : kneeTrail,
+        kneeFar: nearLead ? kneeTrail : kneeLead,
+        footNear: nearLead ? footLead : footTrail,
+        footFar: nearLead ? footTrail : footLead,
+        // pocketed arms — tucked, subtle shoulder breath
+        arm: -0.16 + Math.sin(phase * Math.PI * 2) * 0.04,
+        elbow: 0.78 + Math.abs(Math.sin(phase * Math.PI * 2)) * 0.04,
+        hand: 0.1,
+        head: -Math.sin(phase * Math.PI * 2) * 0.04,
+        bob: -bob,
+        lean: lean + Math.sin(phase * Math.PI * 2) * 0.012
       };
+    }
+
+    /** Contact shadow shaped to stance — follows feet, not a floating oval. */
+    function drawContactShadow(x, groundY, pose, scale) {
+      const spread = 110 * scale * (PERSON / 560);
+      const squash = 0.55 + Math.max(0, -pose.bob) * 0.01;
+      ctx.save();
+      ctx.translate(x + 40 * scale, groundY - 2);
+      ctx.scale(1, squash);
+      ctx.globalAlpha = 0.38;
+      ctx.fillStyle = "#080808";
+      ctx.beginPath();
+      // elongated blot tied to both feet
+      const footSep = (pose.thighNear - pose.thighFar) * 35 * scale;
+      ctx.moveTo(-spread + footSep, 0);
+      ctx.quadraticCurveTo(-spread * 0.2, 18, footSep * 0.5, 16);
+      ctx.quadraticCurveTo(spread * 0.3, 18, spread + footSep * 0.3, 0);
+      ctx.quadraticCurveTo(spread * 0.2, -10, 0, -8);
+      ctx.quadraticCurveTo(-spread * 0.3, -10, -spread + footSep, 0);
+      ctx.fill();
+      ctx.restore();
     }
 
     let time = 0;
@@ -76,65 +137,33 @@
 
     function frame(t) {
       const local = ((t % DURATION) + DURATION) % DURATION;
-      // subtle camera drift — no wrap/tile seams; keep Corktree sign readable
-      const drift = local * 18;
-      const phase = local * 1.08;
+      const scale = PERSON / BODY;
+      // Stride-matched travel: ~1.15 cycles/sec × stride width in px
+      const walkHz = 1.05;
+      const phase = local * walkHz;
+      const stridePx = 150 * scale;
+      // Distance traveled ≈ cycles * stride (two steps per cycle)
+      const traveled = phase * stridePx;
+      // Camera follows: env scrolls opposite to travel; hero drifts slightly in frame
+      const follow = traveled * 0.92;
+      const heroScreenX = 720 + Math.min(220, traveled * 0.08);
 
       ctx.fillStyle = "#E8DDC5";
       ctx.fillRect(0, 0, 1920, 1080);
 
-      // Wide clean plate: scroll within padded width (200px pad each side)
-      const envX = 200 + drift * 0.45;
+      // Environment — intentional follow, not runaway parallax
+      const envX = 200 + follow * 0.55;
       ctx.drawImage(wide, envX, 0, 1920, 1080, 0, 0, 1920, 1080);
 
-      // far wires drift slower
-      ctx.save();
-      ctx.globalAlpha = 0.85;
-      ctx.translate(-drift * 0.15, 0);
-      ctx.drawImage(sky, 0, 0);
-      ctx.restore();
-
-      // ground accent / curb lines
-      ctx.save();
-      ctx.translate(-drift * 0.7, 0);
-      ctx.drawImage(ground, 0, 0);
-      ctx.restore();
-
-      // character — animation_hero side cutout rig
-      const person = 560;
-      const groundY = 1005;
-      const scale = person / BODY;
       const pose = pocketWalk(phase);
-      const heroX = 780 + Math.sin(local * 0.35) * 4;
       const w = rig.side.images.torso.width;
+      const heroDrawX = heroScreenX - (w * scale) / 2;
+
+      drawContactShadow(heroScreenX, GROUND_Y + (pose.bob || 0) * 0.02, pose, scale);
+      drawSide(ctx, rig, heroDrawX, GROUND_Y, scale, pose);
 
       ctx.save();
       ctx.globalAlpha = 0.3;
-      ctx.fillStyle = "#080808";
-      ctx.beginPath();
-      ctx.ellipse(
-        heroX + 28,
-        groundY - 3 + (pose.bob || 0) * 0.04,
-        person * 0.24,
-        10,
-        0,
-        0,
-        Math.PI * 2
-      );
-      ctx.fill();
-      ctx.restore();
-
-      drawSide(ctx, rig, heroX - (w * scale) / 2, groundY, scale, pose);
-
-      // Corktree Rd sign stays nearly locked (readable identity) with tiny FG push
-      ctx.save();
-      ctx.translate(-drift * 0.12, 0);
-      ctx.drawImage(fg, 0, 0);
-      ctx.restore();
-
-      // screen-print / distressed ink speckles
-      ctx.save();
-      ctx.globalAlpha = 0.45;
       ctx.drawImage(ink, 0, 0);
       ctx.restore();
     }
