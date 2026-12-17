@@ -84,18 +84,14 @@ Awaiting Lovejoy’s notes on the full sheet. Do not regenerate all 30 unless he
 `film/production/04-scenes/storyboard/reference/RELENT-Storyboard-2.0.jpg`  
 (also panels 06/13/19/23 and `animation_hero.png` in that reference folder). Storyboard 1.0 archived under `04-scenes/storyboard/archive/`. Do not regenerate or edit Storyboard 2.0 artwork unless Lovejoy asks.
 
-**Shot 06 status — STOPPED at Checkpoint I19–I21 (method validation). Awaiting Lovejoy visual review:**
+**Shot 06 status — PRODUCTION SUSPENDED at Checkpoint I22–I24 (AE crash). Awaiting Lovejoy recovery approval:**
 
-- Preserve: `animation_hero`, I6 master (`review/checkpoint_I_backup/CHECKPOINT_I6_APPROVED_MASTER.jpg`), Checkpoint A env, B3 stationary camera, Corktree Rd
-- I12 equal-height comparison: **approved**
-- I13 / I17 / I18: **rejected** (cutout/black-pad method stopped — do not resume that approach)
-- I14 / I16: need correction after method is approved · I15: static comparison only
-- Latest proofs to review (open Explorer to this folder):
-  - `film/production/06-shot-06/review/CHECKPOINT_I19_arm_construction.png`
-  - `film/production/06-shot-06/review/CHECKPOINT_I20_leg_construction.png`
-  - `film/production/06-shot-06/review/CHECKPOINT_I21_articulation_proof.png`
-  - Index: `film/production/06-shot-06/review/CHECKPOINT_I19_I21_INDEX.md`
-- Do **not** proceed to J / K / L / M, 6s MP4, or other shots until I19–I21 are approved and he authorizes a full-body rebuild
+- Crash window (America/New_York): Tue Dec 16, 2026 ~9:19:14–9:19:43 PM. Last op: `AfterFX.exe -noui -r Build_I22_I24_Puppet.jsx` (PID 28020). Do **not** auto-restart AE or rerun that script.
+- Evidence: empty `ae/I22_I24_build.log` (0 bytes — never reached `project created`); no `RELENT_I22_I24_Puppet.aep`; empty `ae/export_I22_I24/`; Sentry `last_crash` 9:19:42 PM; Team Projects hub headless client connect 9:19:30 / disconnect 9:19:43. Exact fault module not established (no usable Windows App Error dump).
+- Likely phase: early ExtendScript / headless project bootstrap — **not** proven Puppet Pin / mesh / memory / plugin.
+- Preserve (untouched by crash): `animation_hero`, I6 master, Checkpoint A env, B3 camera, Corktree Rd; `ae/RELENT_Shot06_CorktreeRd.aep` + `ae/backup/*_RIG_v4|v5|v6.aep`; `STACK_ONLY_TEST.aep`; I19–I21 proofs; `layers/character_I22_I24/*` sources; `ae/Build_I22_I24_Puppet.jsx`
+- I12: **approved** · I13 / I17 / I18: **rejected** (cutout/black-pad — do not resume) · I19–I21: art direction on file
+- Do **not** proceed to full-body rebuild, J / K / L / M, 6s MP4, or other shots. Wait for explicit recovery approval.
 - Mag 2.0 / storyboard redesign / magazine / posters / flyers / website stay parked unless he asks
 
 Street names for the film (exact spelling): Corktree Rd, Middle River Rd, Pulaski Hwy, Philadelphia Rd, Stemmers Run Rd, Hawthorne Rd, Bird River Rd, Compass Rd. Shot 6 primary: Corktree Rd.
