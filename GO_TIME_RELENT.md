@@ -84,13 +84,12 @@ Awaiting Lovejoy’s notes on the full sheet. Do not regenerate all 30 unless he
 `film/production/04-scenes/storyboard/reference/RELENT-Storyboard-2.0.jpg`  
 (also panels 06/13/19/23 and `animation_hero.png` in that reference folder). Storyboard 1.0 archived under `04-scenes/storyboard/archive/`. Do not regenerate or edit Storyboard 2.0 artwork unless Lovejoy asks.
 
-**Shot 06 status — STOPPED after Checkpoint I22–I24 deliverables. Awaiting Lovejoy visual approval:**
+**Shot 06 status — STOPPED after Checkpoint I25–I27. Awaiting Lovejoy visual approval:**
 
-- Interactive AE only. `Build_I22_I24_Puppet.jsx` **not** rerun. CorktreeRd / backups / I6 / I12 / I19–I21 untouched.
-- Editable project: `ae/I22_I24_interactive/RELENT_I22_I24_Articulation.aep`
-- Review folder: `review/I22_I24_ae/` — I22 transparency sheet, I23 arm contact sheet, I24 leg contact sheet, AE UI screenshots, `CHECKPOINT_I22_I24_METHOD.txt`
-- Method: null FK + soft-masked continuous segments (CC Bend It script API invalid on AE 26.5 — documented).
-- Preserve: `animation_hero`, I6, I12, I19–I21, Checkpoint A, B3, Corktree Rd.
+- FK hierarchy conditionally accepted; I25–I27 restored artwork + opaque-overlap seams + 24fps motion previews.
+- Editable project (new, does not overwrite I22–I24): `ae/I25_I27_interactive/RELENT_I25_I27_Articulation.aep`
+- Review: `review/I25_I27_ae/` — I25 restored assets, I26 joint closeups, I27 contact sheet, arm/leg MP4 previews, AE UI screenshots, METHOD.txt
+- Interactive AE only. `Build_I22_I24_Puppet.jsx` not run. CorktreeRd / I6 / I12 / I19–I21 / prior AEPs preserved.
 - Do **not** proceed to full-body rebuild, J / K / L / M, 6s MP4, or other shots without approval.
 - Mag 2.0 / storyboard redesign / magazine / posters / flyers / website stay parked unless he asks
 
