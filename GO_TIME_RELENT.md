@@ -84,14 +84,13 @@ Awaiting Lovejoy’s notes on the full sheet. Do not regenerate all 30 unless he
 `film/production/04-scenes/storyboard/reference/RELENT-Storyboard-2.0.jpg`  
 (also panels 06/13/19/23 and `animation_hero.png` in that reference folder). Storyboard 1.0 archived under `04-scenes/storyboard/archive/`. Do not regenerate or edit Storyboard 2.0 artwork unless Lovejoy asks.
 
-**Shot 06 status — PRODUCTION SUSPENDED at Checkpoint I22–I24 (AE crash). Awaiting Lovejoy recovery approval:**
+**Shot 06 status — STOPPED after Recovery 1–3 PASS. Awaiting Lovejoy approval before any production I22–I24:**
 
-- Crash window (America/New_York): Tue Dec 16, 2026 ~9:19:14–9:19:43 PM. Last op: `AfterFX.exe -noui -r Build_I22_I24_Puppet.jsx` (PID 28020). Do **not** auto-restart AE or rerun that script.
-- Evidence: empty `ae/I22_I24_build.log` (0 bytes — never reached `project created`); no `RELENT_I22_I24_Puppet.aep`; empty `ae/export_I22_I24/`; Sentry `last_crash` 9:19:42 PM; Team Projects hub headless client connect 9:19:30 / disconnect 9:19:43. Exact fault module not established (no usable Windows App Error dump).
-- Likely phase: early ExtendScript / headless project bootstrap — **not** proven Puppet Pin / mesh / memory / plugin.
-- Preserve (untouched by crash): `animation_hero`, I6 master, Checkpoint A env, B3 camera, Corktree Rd; `ae/RELENT_Shot06_CorktreeRd.aep` + `ae/backup/*_RIG_v4|v5|v6.aep`; `STACK_ONLY_TEST.aep`; I19–I21 proofs; `layers/character_I22_I24/*` sources; `ae/Build_I22_I24_Puppet.jsx`
-- I12: **approved** · I13 / I17 / I18: **rejected** (cutout/black-pad — do not resume) · I19–I21: art direction on file
-- Do **not** proceed to full-body rebuild, J / K / L / M, 6s MP4, or other shots. Wait for explicit recovery approval.
+- Crash context: Tue Dec 16, 2026 ~9:19 PM (America/New_York) headless `-noui -r Build_I22_I24_Puppet.jsx` crashed early. That production script was **not** rerun.
+- Controlled recovery (interactive UI only) **passed** R1–R3. Scratch only under `ae/recovery_I22/` (`scratch/RELENT_recovery_scratch.aep`, flushed `recovery.log`, screenshots). CorktreeRd / backups / I19–I21 untouched.
+- AE left open on `RECOVERY_ARM_BASIC` in the scratch project if still stable. Basic rotation/position + separate CC Bend It proved — **not** a completed character rig / not production I22–I24.
+- Preserve: `animation_hero`, I6, I12, I19–I21, Checkpoint A, B3, Corktree Rd, all original AEPs/backups.
+- Do **not** proceed to production I22–I24, full-body rebuild, J / K / L / M, 6s MP4, or other shots without explicit approval.
 - Mag 2.0 / storyboard redesign / magazine / posters / flyers / website stay parked unless he asks
 
 Street names for the film (exact spelling): Corktree Rd, Middle River Rd, Pulaski Hwy, Philadelphia Rd, Stemmers Run Rd, Hawthorne Rd, Bird River Rd, Compass Rd. Shot 6 primary: Corktree Rd.
