@@ -84,13 +84,14 @@ Awaiting Lovejoy’s notes on the full sheet. Do not regenerate all 30 unless he
 `film/production/04-scenes/storyboard/reference/RELENT-Storyboard-2.0.jpg`  
 (also panels 06/13/19/23 and `animation_hero.png` in that reference folder). Storyboard 1.0 archived under `04-scenes/storyboard/archive/`. Do not regenerate or edit Storyboard 2.0 artwork unless Lovejoy asks.
 
-**Shot 06 status — STOPPED after Recovery 1–3 PASS. Awaiting Lovejoy approval before any production I22–I24:**
+**Shot 06 status — STOPPED after Checkpoint I22–I24 deliverables. Awaiting Lovejoy visual approval:**
 
-- Crash context: Tue Dec 16, 2026 ~9:19 PM (America/New_York) headless `-noui -r Build_I22_I24_Puppet.jsx` crashed early. That production script was **not** rerun.
-- Controlled recovery (interactive UI only) **passed** R1–R3. Scratch only under `ae/recovery_I22/` (`scratch/RELENT_recovery_scratch.aep`, flushed `recovery.log`, screenshots). CorktreeRd / backups / I19–I21 untouched.
-- AE left open on `RECOVERY_ARM_BASIC` in the scratch project if still stable. Basic rotation/position + separate CC Bend It proved — **not** a completed character rig / not production I22–I24.
-- Preserve: `animation_hero`, I6, I12, I19–I21, Checkpoint A, B3, Corktree Rd, all original AEPs/backups.
-- Do **not** proceed to production I22–I24, full-body rebuild, J / K / L / M, 6s MP4, or other shots without explicit approval.
+- Interactive AE only. `Build_I22_I24_Puppet.jsx` **not** rerun. CorktreeRd / backups / I6 / I12 / I19–I21 untouched.
+- Editable project: `ae/I22_I24_interactive/RELENT_I22_I24_Articulation.aep`
+- Review folder: `review/I22_I24_ae/` — I22 transparency sheet, I23 arm contact sheet, I24 leg contact sheet, AE UI screenshots, `CHECKPOINT_I22_I24_METHOD.txt`
+- Method: null FK + soft-masked continuous segments (CC Bend It script API invalid on AE 26.5 — documented).
+- Preserve: `animation_hero`, I6, I12, I19–I21, Checkpoint A, B3, Corktree Rd.
+- Do **not** proceed to full-body rebuild, J / K / L / M, 6s MP4, or other shots without approval.
 - Mag 2.0 / storyboard redesign / magazine / posters / flyers / website stay parked unless he asks
 
 Street names for the film (exact spelling): Corktree Rd, Middle River Rd, Pulaski Hwy, Philadelphia Rd, Stemmers Run Rd, Hawthorne Rd, Bird River Rd, Compass Rd. Shot 6 primary: Corktree Rd.
