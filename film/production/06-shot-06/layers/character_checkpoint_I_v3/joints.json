@@ -1,0 +1,51 @@
+{
+  "neck": [
+    433,
+    215
+  ],
+  "shoulder_near": [
+    481,
+    263
+  ],
+  "elbow_near": [
+    491,
+    425
+  ],
+  "wrist_near": [
+    485,
+    545
+  ],
+  "waist": [
+    433,
+    555
+  ],
+  "hip_near": [
+    458,
+    580
+  ],
+  "knee_near": [
+    461,
+    775
+  ],
+  "ankle_near": [
+    468,
+    1020
+  ],
+  "hip_far": [
+    421,
+    580
+  ],
+  "knee_far": [
+    425,
+    775
+  ],
+  "ankle_far": [
+    431,
+    1020
+  ],
+  "canvas": [
+    864,
+    1152
+  ],
+  "far_arm_note": "Far arm is not visible in approved I6 side profile; reconstructed from near arm (shifted/darkened). Not traced from hidden I6 pixels."
+}

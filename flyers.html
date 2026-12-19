@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RELENT</title>
+  <style>
+    html, body { margin: 0; height: 100%; background: #000; }
+    body { display: grid; place-items: center; }
+    img {
+      width: 100%;
+      height: 100vh;
+      object-fit: contain;
+      background: #000;
+    }
+  </style>
+</head>
+<body>
+  <img id="poster" alt="" />
+  <script>
+    const posters = [
+      ["18-01", "18×24  Campaign", "RELENT Promotional Flyers/18x24/Previews/01_The_Relent_Campaign.jpg"],
+      ["18-02", "18×24  Artistic Movement", "RELENT Promotional Flyers/18x24/Previews/02_The_Artistic_Movement.jpg"],
+      ["18-03", "18×24  Exhibition Announcement", "RELENT Promotional Flyers/18x24/Previews/03_The_Exhibition_Announcement.jpg"],
+      ["18-04", "18×24  Street Poster", "RELENT Promotional Flyers/18x24/Previews/04_The_Experimental_Street_Poster.jpg"],
+      ["11-01", "11×17  Campaign", "RELENT Promotional Flyers/11x17/Previews/01_The_Relent_Campaign.jpg"],
+      ["11-02", "11×17  Artistic Movement", "RELENT Promotional Flyers/11x17/Previews/02_The_Artistic_Movement.jpg"],
+      ["11-03", "11×17  Exhibition Announcement", "RELENT Promotional Flyers/11x17/Previews/03_The_Exhibition_Announcement.jpg"],
+      ["11-04", "11×17  Street Poster", "RELENT Promotional Flyers/11x17/Previews/04_The_Experimental_Street_Poster.jpg"],
+      ["sheet", "All eight, side by side", "RELENT Promotional Flyers/Preview Sheet/RELENT_Promotional_Flyers_Preview_Sheet.jpg"],
+      ["p01", "Century — Negative", "RELENT Posters — 24x36 Final/Previews/01_Century_Negative.jpg"],
+      ["p02", "Century — Positive", "RELENT Posters — 24x36 Final/Previews/02_Century_Positive.jpg"],
+      ["p04", "The Standard", "RELENT Posters — 24x36 Final/Previews/04_The_Standard.jpg"],
+      ["p05", "Serenity — Globe", "RELENT Posters — 24x36 Final/Previews/05_Serenity_Globe.jpg"],
+      ["p12", "Eclipse", "RELENT Posters — 24x36 Final/Previews/12_Eclipse.jpg"],
+      ["face", "Face Poster", "RELENT Posters — 24x36 Final/Previews/Face_Poster.jpg"],
+      ["g13", "Graffiti — Question", "RELENT Posters — 24x36 Final/Previews/13_Graffiti_Question.jpg"],
+      ["g14", "Graffiti — Fist", "RELENT Posters — 24x36 Final/Previews/14_Graffiti_Fist.jpg"],
+      ["g15", "Graffiti — Wall", "RELENT Posters — 24x36 Final/Previews/15_Graffiti_Wall.jpg"],
+      ["g16", "Graffiti — Source", "RELENT Posters — 24x36 Final/Previews/16_Graffiti_Source.jpg"]
+    ];
+
+    const img = document.getElementById("poster");
+
+    function show(id) {
+      const index = Math.max(0, posters.findIndex((row) => row[0] === id));
+      const item = posters[index];
+      img.src = item[2] + "?v=wall-orig";
+      img.alt = item[1];
+      document.title = "RELENT — " + item[1];
+      if (location.hash !== "#" + item[0]) {
+        history.replaceState(null, "", "#" + item[0]);
+      }
+    }
+
+    function fromHash() {
+      show((location.hash || "#18-01").slice(1));
+    }
+
+    window.addEventListener("hashchange", fromHash);
+    fromHash();
+  </script>
+</body>
+</html>

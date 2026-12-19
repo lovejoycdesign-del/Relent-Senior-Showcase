@@ -1,0 +1,247 @@
+# Relent_Go_Time / Go_Time_Relent
+
+Saved Wednesday, Dec 16, 2026, 1:21 AM (America/New_York). Lovejoy is stopping. Resume with `Relent_Go_Time` (or `Go_Time_Relent`). Preview servers on 8765, 8766, 8768, 8769, and 8770 are stopped.
+
+**On every resume:** remind Lovejoy to copy the resume response and send it to ChatGPT.
+
+Review tracks (do not mix unless he asks):
+
+1. **Magazine 2.0 — built and pushed** under `Magazine_2.0/` (INDD, PDFs, `Pages/*_2.0.jpg`). Original `RELENT Magazine — Final` untouched. For Cursor display side use GitHub raw URLs on branch `cursor/update-logo-year-2026` (localhost 8769 will not open in the display pane). PR: https://github.com/lovejoycdesign-del/Relent-Senior-Showcase/pull/1 — wait for his page notes before rebuilding InDesign.
+
+2. **30-panel storyboard redesign** (animation_hero stencil lock), awaiting notes. Storyboard image only — do not start film animation from that pass. Local viewer: `http://127.0.0.1:8765/film/storyboard-redesign/display.html?v=1` after `python -m http.server 8765` in project root. Deliverable: `film/storyboard-redesign/output/RELENT_STORYBOARD_REDESIGN.png`.
+
+3. **Exhibition website (seven pages)** — last site change this stop: Experience uses graffiti crown mark `images/works/relent-graffiti-crown.jpg` instead of the room-plan SVG. About map QRs open Bowie State at 14000 Jericho Park Road. Acknowledgments for Gina Lewis and Kevin Holder are first person. Open `http://127.0.0.1:8765/experience.html` or `about-exhibition.html` after starting 8765. Do not overwrite shop `about.html`.
+
+Shot 06: static still is the approved artistic benchmark. Animated 6s pass is up for review at `http://127.0.0.1:8765/film/production/06-shot-06/preview/index.html?v=5` — do not start the other 29 shots until he approves the animated Shot 06.
+
+Original magazine Page 4 review remains rejected — do not edit original INDD/PDFs until he asks. Graffiti Wall stays the original plate (no ¿?). Fist keeps Wall layout with fist + ¿?.
+
+## Promotional flyers, where this pass stopped
+
+Folder: `C:\Users\LJ Chirombo\Development\RELENT Senior Showcase\RELENT Promotional Flyers`
+
+Eight existing sheets, overwritten in place. Do not create new flyers, new PDFs, new PNGs, new folders, or new links.
+
+- 18×24 and 11×17: Campaign, Artistic Movement, Exhibition Announcement, Experimental Street Poster
+- Preview sheet: `Preview Sheet\RELENT_Promotional_Flyers_Preview_Sheet.jpg`
+- Rebuild from `Source`: `python build_flyers.py preview` then `python build_flyers.py final`
+
+Event line on every promotional flyer:
+
+- Date: Spring 2027
+- Time: 5:00 PM
+- Location: 14000 Jericho Park Rd, Bowie, MD 20715
+- Institution: Bowie State University
+
+No May 8, 2026. No placeholder lines. The old exhibition title is gone. Where that title was printed, the line now reads `Created by: Lovejoy Visuals`.
+
+Viewer hashes, same page: `#18-01` `#18-02` `#18-03` `#18-04` `#11-01` `#11-02` `#11-03` `#11-04` `#sheet`
+
+## 24×36 posters, where this pass stopped
+
+Working set is the five type posters, Face_Poster, and four new graffiti posters. Original 16:9 art was not touched.
+
+Folder: `C:\Users\LJ Chirombo\Development\RELENT Senior Showcase\RELENT Posters — 24x36 Final`
+
+Kept, print PDFs in `Print\` and previews in `Previews\`:
+
+- 01 Century — Negative
+- 02 Century — Positive
+- 04 The Standard
+- 05 Serenity — Globe
+- 12 Eclipse
+- Face_Poster
+- 13 Graffiti — Question
+- 14 Graffiti — Fist
+- 15 Graffiti — Wall
+- 16 Graffiti — Source (Lovejoy’s original piece, shown complete)
+
+Each is 24 × 36 inches, portrait, 300 DPI, CMYK, 0.125 inch bleed. Page size 24.25 × 36.25 inches. TrimBox is set when possible. Specs are in `PRINT.txt`. Rebuild with `Source\build_posters.py`. Graffiti source file: `Source\Links\graffiti-relent-source.jpg`. Style variants: `graffiti-question.jpg`, `graffiti-fist.jpg`, `graffiti-wall.jpg`.
+
+Side display hashes on `flyers.html`: `#p01` Century Negative, `#p02` Century Positive, `#p04` The Standard, `#p05` Serenity Globe, `#p12` Eclipse, `#face` Face_Poster, `#g13`–`#g16` graffiti.
+
+Face_Poster is `Print\Face_Poster.pdf` and `Previews\Face_Poster.jpg`. It lifts the hoodie chest print: the bone face, the red mark, and the star. RELENT is Algerian, above the Serenity Prayer. The facts read Spring 2027, 5:00 PM, and 14000 Jericho Park Rd, Bowie, MD 20715. Do not redraw the face.
+
+The 18×24 Campaign flyer stacks Date, then Time, then Location. That file was overwritten in place.
+
+The printed exhibition title is gone. The footer on every sheet now reads `Created by: Lovejoy Visuals`, then Bowie State University · Spring 2027. No day, time, or room.
+
+Eclipse, the file on display: RELENT is set in Algerian, larger, directly above the Serenity Prayer. Forever Searching is removed from the poster type, including the vertical line on the right. The red stroke down the center of the eclipse artwork is removed. The prayer stays in bold italic Bodoni, in quotation marks, with no Amen. Garment prints on the flyers were not redrawn. Rebuild with `Source\build_posters.py`.
+
+## Film, where it stopped
+
+Story stays the warehouse-to-college journey, about 3:00, 24 fps, 16:9. Deeper themes: growth, acceptance, self-discovery, responsibility, sacrifice, perseverance, and the Serenity Prayer — not a generic “never give up” reel. Concept B / `animation_hero` is the only protagonist. Do not redesign him.
+
+**Storyboard redesign (this stop):** complete 30-panel sheet under `film/storyboard-redesign/`  
+- Deliverable: `output/RELENT_STORYBOARD_REDESIGN.png` (+ `.jpg`, `_preview.jpg`)  
+- Viewer: `display.html` → `http://127.0.0.1:8765/film/storyboard-redesign/display.html?v=1`  
+- Also mirrored at root `display.html`  
+- Rebuild: `python film/storyboard-redesign/compose_storyboard.py`  
+- Character lock: `refs/animation_hero.png`  
+Awaiting Lovejoy’s notes on the full sheet. Do not regenerate all 30 unless he asks.
+
+**Primary cinematic storyboard reference (production):** RELENT Storyboard 2.0  
+`film/production/04-scenes/storyboard/reference/RELENT-Storyboard-2.0.jpg`  
+(also panels 06/13/19/23 and `animation_hero.png` in that reference folder). Storyboard 1.0 archived under `04-scenes/storyboard/archive/`. Do not regenerate or edit Storyboard 2.0 artwork unless Lovejoy asks.
+
+**Shot 06 status — STOPPED after Checkpoint I25–I27. Awaiting Lovejoy visual approval:**
+
+- FK hierarchy conditionally accepted; I25–I27 restored artwork + opaque-overlap seams + 24fps motion previews.
+- Editable project (new, does not overwrite I22–I24): `ae/I25_I27_interactive/RELENT_I25_I27_Articulation.aep`
+- Review: `review/I25_I27_ae/` — I25 restored assets, I26 joint closeups, I27 contact sheet, arm/leg MP4 previews, AE UI screenshots, METHOD.txt
+- Interactive AE only. `Build_I22_I24_Puppet.jsx` not run. CorktreeRd / I6 / I12 / I19–I21 / prior AEPs preserved.
+- Do **not** proceed to full-body rebuild, J / K / L / M, 6s MP4, or other shots without approval.
+- Mag 2.0 / storyboard redesign / magazine / posters / flyers / website stay parked unless he asks
+
+Street names for the film (exact spelling): Corktree Rd, Middle River Rd, Pulaski Hwy, Philadelphia Rd, Stemmers Run Rd, Hawthorne Rd, Bird River Rd, Compass Rd. Shot 6 primary: Corktree Rd.
+
+Identity lock: `film/concepts/B-graphic-novel.jpg` / `film/production/01-character/reference/B-graphic-novel.jpg` / `film/storyboard-redesign/refs/animation_hero.png`. Review hub: `film/production/review.html`.
+
+## Magazine, where it stopped
+
+### Magazine 2.0 (new issue — primary)
+
+Built under authorization. Original `RELENT Magazine — Final` left untouched.
+
+Folder: `C:\Users\LJ Chirombo\Development\RELENT Senior Showcase\Magazine_2.0`
+
+- Files: `Magazine_2.0.pdf`, `Magazine_2.0_Print.pdf`, `RELENT_Magazine_2.0.indd`, `.idml`, `Pages/*_2.0.jpg`, `Package/RELENT_Magazine_2.0/`, `PRODUCTION_REPORT.md`, `Source/Build_Magazine_2.jsx`
+- Sequence (12, saddle-stitch): Cover → Contents → Meaning → Philosophy → Collection → Artwork → Visual Language → Creator → Senior Showcase → Colophon → Inside Back → Back Cover (Page 09 design label)
+- Palette: black / cream `#E8DDC5` / deep red `#8E2929` / warm ivory / muted sand / near black
+- Type: Bebas Neue, Franklin Gothic Demi, Georgia / Georgia Italic
+- Meaning: Merriam-Webster–aligned defs; Philosophy: exact Serenity Prayer (no Amen) + cautious history (Yale/Shapiro, AA SMF-129)
+- Back cover: barcode area only — no invented ISBN
+- QC: `OVERFLOWS 0` in `Magazine_2.0/build-log.txt`
+- Display: GitHub raw `.../Magazine_2.0/Pages/<file>_2.0.jpg` (not 127.0.0.1)
+- Next: Lovejoy visual review / revision notes, then printer handoff if approved
+
+### Original magazine (preserved)
+
+Folder: `C:\Users\LJ Chirombo\Development\RELENT Senior Showcase\RELENT Magazine — Final`
+
+Live issue: `RELENT_Magazine.indd`, `RELENT_Magazine_Digital.pdf`, `RELENT_Magazine_Print.pdf`, and `pages\page-01.jpg` through `page-08.jpg`.
+
+Page 4 Senior Showcase review remains rejected. Do not rebuild original INDD/PDFs until he asks. Page 6 and Page 7 reviews stay approved in direction.
+
+Exhibition facts: Spring 2027, 5:00 PM, 14000 Jericho Park Rd, Bowie, MD 20715, Bowie State University, Created by: Lovejoy Visuals.
+
+Page 7 copy lock (also used in Mag 2.0 Creator page with VCDMA concentration line from bowiestate.edu):
+
+- LOVEJOY CHIROMBO; Baltimore-based Zimbabwean UI/UX design specialist, digital creative, Founder of Lovejoy Visuals
+- Education: Kenwood High School; Bowie State University, B.S. Visual Communication and Digital Media Arts
+- Closing, exact: “I came into higher education challenging many of the beliefs I arrived with. At first, I was relentless. Then I had to learn when to be relentless and when it was time to relent. This gallery is the visual reality of that realization.”
+
+## Who and what
+
+Lovejoy is the designer. Credit line, exact spelling: `Created by: Lovejoy Visuals`.
+
+Brand is RELENT. Related line: Built Different. Palette is near-black ground, bone type, blood red used only as the accent. Posters are 16:9. Type sits on the left. One isolated mark sits on the right. No clothing in the posters.
+
+## Codewords
+
+`serenity_prayer` means, in quotation marks:
+
+“God, grant me the serenity to accept the things I cannot change, courage to change the things I can, and wisdom to know the difference.”
+
+`Relent_Go_Time` (and `Go_Time_Relent`) means reopen this file and continue from the file on display. On resume, remind Lovejoy to copy that reply and send it to ChatGPT.
+
+## How to edit
+
+Change the image that is open on display, or the image Lovejoy inserts in chat. Overwrite that same file. Do not generate a new image and do not save a new filename unless Lovejoy explicitly says to create a new image.
+
+Keep the heavy poster type. The thin Arial redraw of the face poster was rejected.
+
+## Kinetic loops on the right-hand display
+
+Same motion, about 26 seconds, then they repeat. Open both tabs on the side display. Do not rebuild them.
+
+- Black poster: `http://127.0.0.1:8770/kinetic.html` — file `kinetic.html`
+- White poster: `http://127.0.0.1:8770/kinetic-white.html` — file `kinetic-white.html`
+
+Three more loops use the finished posters. Do not redraw their type. Each is about 8.5 seconds: the sequence, a short hold, then a fade to black. Files: `kinetic-globe.html`, `kinetic-face.html`, `kinetic-standard.html`, driven by `kinetic-poster.js`. Art is in `images/kinetic/`.
+
+- Globe: `http://127.0.0.1:8770/kinetic-globe.html`
+- Face: `http://127.0.0.1:8770/kinetic-face.html`
+- Standard: `http://127.0.0.1:8770/kinetic-standard.html`
+
+Serve the project folder with `python -m http.server 8770` if that port is down. The first frame is empty on purpose.
+
+## Exhibition website (seven pages), where this pass stopped
+
+Static exhibition in the project root. Preview: `python -m http.server 8765` → `http://127.0.0.1:8765/`. Servers stopped with this save.
+
+Nav order, exact: Welcome (`index.html`), About (`about-exhibition.html` — never overwrite shop `about.html`), Philosophy, Artist, Gallery, Experience, Contact (`access.html`). Old routes: `entrance.html` → Welcome; `process.html` and `exhibition.html` → Experience.
+
+Last site change this stop: Experience installation visual is Lovejoy’s graffiti crown mark at `images/works/relent-graffiti-crown.jpg` (replaced the room-plan SVG), framed in red.
+
+Also live on About this stop:
+- Professor Gina Lewis and Professor Kevin Holder acknowledgments in first person; Kevin closes with “Discipline, Consistency, and Dedication are all pieces of RELENT.”
+- Google Maps and Apple Maps QR codes + links open Bowie State University at 14000 Jericho Park Road, Bowie, MD 20715 (`images/qr/bowie-google.svg`, `bowie-apple.svg`, plus `bowie-web.svg`).
+
+Identity still in force: title RELENT¿? (one ¿ then one ?); dripping wordmark `images/brand/relent-wordmark.svg`; reduced mouse/scroll motion (chamber turns only on intentional drag); palette black / cream / deep red `#8E2929` / white; clothing is one gallery work; unfinished film/app stay empty; do not invent media.
+
+Branch tip when Experience graffiti was pushed: `9b6587d` on `cursor/update-logo-year-2026`. PR #1: https://github.com/lovejoycdesign-del/Relent-Senior-Showcase/pull/1 — do not overwrite a human-edited PR title/body.
+
+## Where they left off
+
+Stopped Tuesday, Dec 15, 2026, 2:32 AM (America/New_York). Resume with `Relent_Go_Time`. Remind him to copy the resume reply and send it to ChatGPT.
+
+**Magazine worker resume:** Mag 2.0 review via GitHub raw `Magazine_2.0/Pages/*_2.0.jpg` (display side). Do not restart 8769 unless he wants local-only machine viewing. Wait for page notes before rebuilding InDesign.
+
+**Film/storyboard resume (if he asks that track):**  
+`python -m http.server 8765` in project root → `http://127.0.0.1:8765/film/storyboard-redesign/display.html?v=1`. Leave 8766, 8768, 8769, and 8770 off unless he asks. Shot 06 still is next only after storyboard notes (or if he asks for it first).
+
+**Exhibition website resume (if he asks that track):**  
+Same 8765 server → `http://127.0.0.1:8765/experience.html` (graffiti crown mark) or `http://127.0.0.1:8765/about-exhibition.html` (Gina/Kevin acknowledgments + Bowie map QRs). Nav: Welcome, About, Philosophy, Artist, Gallery, Experience, Contact. Do not overwrite shop `about.html`. Last site push tip included Experience graffiti (`9b6587d`); leave uncommitted local churn alone unless he asks to sync it.
+
+Graffiti Wall stays the original plate (no ¿?). Fist still matches Wall layout/type with fist + ¿? under/past RELENT.
+
+Earlier work includes two recolors of the same painted portrait. The drawing, crop, and brushstrokes stay. Only the pigments change. Do not redraw the face.
+
+Kept, bone and blood red:
+
+`C:\Users\LJ Chirombo\Development\RELENT Senior Showcase\images\relent-portrait-palette.png`
+
+Page: `portrait-display.html`. Near-black ground, bone on the face and the highlights, blood red in the field behind the head.
+
+New, gold and black, open in the other tab:
+
+`C:\Users\LJ Chirombo\Development\RELENT Senior Showcase\images\relent-portrait-gold.png`
+
+Page: `portrait-gold.html`. Antique gold on the face and the light behind the head. Black ground and hair. Red is only a small accent in the strokes on the right.
+
+Source painting, do not overwrite:
+
+`C:\Users\LJ Chirombo\.cursor\projects\c-Users-LJ-Chirombo-Development-RELENT-Senior-Showcase\assets\hero-portrait-71ecb031-2c0e-47da-b3f4-062380e7e02b.png`
+
+Side display, when they resume: open the gold page in one tab and leave the bone page in the other. Project server is port 8765.
+
+Earlier file that was on display:
+
+`C:\Users\LJ Chirombo\.cursor\projects\c-Users-LJ-Chirombo-Development-Built-Different-Senior-Showcase\assets\relent-2027.jpg`
+
+Last change on that file: `STUDIOS` was replaced with `Created by: Lovejoy Visuals`, centered above the big RELENT. Still on the poster: the huge RELENT, the rule, `2027`, `MORE THAN CLOTHES.` / `IT'S A STANDARD.`, the brush ring on the right with `RELENT` under it, and the star at the bottom left. No `EST.`
+
+## Approved face poster
+
+Bold master, not the Arial file:
+
+`C:\Users\LJ Chirombo\.cursor\projects\c-Users-LJ-Chirombo-Development-Built-Different-Senior-Showcase\assets\relent-face-serenity.jpg`
+
+Left side: `Created by: Lovejoy Visuals`, then `RELENT` with blood dripping off the letters, then `serenity_prayer`, then `MMXXIV` and a star. Right side: the distressed face, the red tag, and the star above the face. Do not switch back to `relent-face-serenity-aligned.jpg`.
+
+## Other posters in this pass
+
+Same assets folder:
+
+- `forever-searching-2027.jpg` — NEVER SETTLING and the face. Corner reads 2027.
+- `built-different-2027.jpg` — BUILT DIFFERENT and the BD globe. The rule reads 2027. No EST.
+- `the-journey-2027.jpg` — THE JOURNEY IS ENDLESS and the barbed-wire globe.
+- `relent-serenity-2027.jpg` — RELENT, the prayer, `Created by: Lovejoy Visuals`, the globe, 2027.
+- `its-a-standard-2027.jpg` — IT'S A STANDARD and the BD mark.
+- `legacy-2027.jpg` — DISCIPLINE, PURPOSE, GROWTH, LEGACY, with star, wire, and globe.
+- `discipline-2027.jpg` — sleeve symbols, year reads 2027.
+
+Garment references are the hoodie, shirt, sweatpants, and shorts files in that same folder. The eclipse poster `never-settling-eclipse.jpg` still has the small `24`.
+
+Those Nov 30 preview servers were closed then, and they were closed again with the Dec 6 save.
