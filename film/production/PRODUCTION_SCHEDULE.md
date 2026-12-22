@@ -1,20 +1,26 @@
 # RELENT production schedule
 
-Working plan. Storyboard 2.0 order is the picture sequence. The 12-scene animatic remains the chapter map. Shot lengths vary. The film stays about 3:00, including the kinetic opening and the closing title. Batch 2 and later stay held until Batch 0 and Batch 1 are approved.
+Working plan. Storyboard 2.0 order is the picture sequence. The 12-scene animatic remains the chapter map. Shot lengths vary. The film stays about 3:00, including the kinetic opening and the closing title. Batch 1 v2 is approved. Batch 2 is in visual review. Batch 3+ stays held until Batch 2 approval.
 
 ## Delivered for review
 
 | Section | Duration | Running time | Status |
 | --- | ---: | --- | --- |
-| Kinetic opening | 12 s | 0:00–0:12 | Batch 1 preview |
-| 01 Dream | 8 s | 0:12–0:20 | Batch 1 preview |
-| 02 Realization | 7 s | 0:20–0:27 | Batch 1 preview |
-| 03 Financial Struggle | 5 s | 0:27–0:32 | Batch 1 preview |
-| 04 Reflection | 7 s | 0:32–0:39 | Batch 1 preview |
-| 05 Heading Out | 6 s | 0:39–0:45 | Batch 1 preview |
-| 06 Baltimore Streets / Corktree Rd | 6 s | 0:45–0:51 | Batch 0 preview |
+| Kinetic opening | 12 s | 0:00–0:12 | Batch 1 v2 approved |
+| 01 Dream | 8 s | 0:12–0:20 | Batch 1 v2 approved |
+| 02 Realization | 7 s | 0:20–0:27 | Batch 1 v2 approved |
+| 03 Financial Struggle | 5 s | 0:27–0:32 | Batch 1 v2 approved |
+| 04 Reflection | 7 s | 0:32–0:39 | Batch 1 v2 approved |
+| 05 Heading Out | 6 s | 0:39–0:45 | Batch 1 v2 approved (polish notes only) |
+| 06 Baltimore Streets / Corktree Rd | 6 s | 0:45–0:51 | Batch 0 approved |
+| 07 The Warehouse | 6 s | 0:51–0:57 | Batch 2 review |
+| 08 Hard Work | 5 s | 0:57–1:02 | Batch 2 review |
+| 09 The Grind | 6 s | 1:02–1:08 | Batch 2 review |
+| 10 Scanning | 5 s | 1:08–1:13 | Batch 2 review |
+| 11 Exhaustion | 6 s | 1:13–1:19 | Batch 2 review |
+| 12 End of Shift | 5 s | 1:19–1:24 | Batch 2 review |
 
-Picture delivered so far: 51 seconds.
+Picture delivered so far: 84 seconds (Batch 0–2). Stopped for visual approval before Batch 3.
 
 ## Held remaining picture
 
@@ -22,12 +28,6 @@ These lengths are a working balance so the film lands at 3:00. They can change a
 
 | Shot | Title | Duration | Running time | Batch |
 | --- | --- | ---: | --- | --- |
-| 07 | The Warehouse | 6 s | 0:51–0:57 | 2 |
-| 08 | Hard Work | 5 s | 0:57–1:02 | 2 |
-| 09 | The Grind | 6 s | 1:02–1:08 | 2 |
-| 10 | Scanning | 5 s | 1:08–1:13 | 2 |
-| 11 | Exhaustion | 6 s | 1:13–1:19 | 2 |
-| 12 | End of Shift | 5 s | 1:19–1:24 | 2 |
 | 13 | Alone | 6 s | 1:24–1:30 | 3 |
 | 14 | Bills | 5 s | 1:30–1:35 | 3 |
 | 15 | Acceptance | 6 s | 1:35–1:41 | 3 |
