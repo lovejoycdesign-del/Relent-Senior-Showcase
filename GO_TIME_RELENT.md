@@ -1,6 +1,8 @@
 # Relent_Go_Time / Go_Time_Relent
 
-Saved Wednesday, Dec 16, 2026, 1:21 AM (America/New_York). Lovejoy is stopping. Resume with `Relent_Go_Time` (or `Go_Time_Relent`). Preview servers on 8765, 8766, 8768, 8769, and 8770 are stopped.
+Saved Thursday, Dec 24, 2026, 12:19 AM (America/New_York). Lovejoy is stopping and will continue later. Resume with `Relent_Go_Time` (or `Go_Time_Relent`). Preview servers on 8765, 8766, 8768, 8769, and 8770 are stopped.
+
+This stop: About Showcase now holds the crown type poster under the Showcase paragraphs (`images/exhibition/showcase-crown-type-poster.jpg`). About QR captions are only Google Maps, Apple Maps, and bowiestate.edu. Artwork 05 is the interactive RELENT Magazine 3.0 reader. Contact first jump is View Artworks and opens Gallery. Background `python -m http.server 8765` is closed.
 
 **On every resume:** remind Lovejoy to copy the resume response and send it to ChatGPT.
 
@@ -10,7 +12,7 @@ Review tracks (do not mix unless he asks):
 
 2. **30-panel storyboard redesign** (animation_hero stencil lock), awaiting notes. Storyboard image only — do not start film animation from that pass. Local viewer: `http://127.0.0.1:8765/film/storyboard-redesign/display.html?v=1` after `python -m http.server 8765` in project root. Deliverable: `film/storyboard-redesign/output/RELENT_STORYBOARD_REDESIGN.png`.
 
-3. **Exhibition website (seven pages)** — last site change this stop: Experience uses graffiti crown mark `images/works/relent-graffiti-crown.jpg` instead of the room-plan SVG. About map QRs open Bowie State at 14000 Jericho Park Road. Acknowledgments for Gina Lewis and Kevin Holder are first person. Open `http://127.0.0.1:8765/experience.html` or `about-exhibition.html` after starting 8765. Do not overwrite shop `about.html`.
+3. **Exhibition website (seven pages)** — last site change this stop: About Showcase poster under the Showcase copy. Philosophy still uses dripping `images/brand/relent-wordmark.svg`. Open `http://127.0.0.1:8765/` after starting 8765. Do not overwrite shop `about.html`.
 
 Shot 06: static still is the approved artistic benchmark. Animated 6s pass is up for review at `http://127.0.0.1:8765/film/production/06-shot-06/preview/index.html?v=5` — do not start the other 29 shots until he approves the animated Shot 06.
 
@@ -69,6 +71,19 @@ The printed exhibition title is gone. The footer on every sheet now reads `Creat
 Eclipse, the file on display: RELENT is set in Algerian, larger, directly above the Serenity Prayer. Forever Searching is removed from the poster type, including the vertical line on the right. The red stroke down the center of the eclipse artwork is removed. The prayer stays in bold italic Bodoni, in quotation marks, with no Amen. Garment prints on the flyers were not redrawn. Rebuild with `Source\build_posters.py`.
 
 ## Film, where it stopped
+
+**Batch 2 (Shots 07–12) — PAUSED Thursday, Dec 24, 2026, 12:21 AM America/New_York. Do not start Batch 3.**
+
+Lovejoy asked to pause, save, and close the background terminal. Production did not finish. Resume from this checkpoint; do not rebuild approved assets.
+
+- Latest After Effects project: `film/production/08-batch02/ae/RELENT_Batch02.aep` (saved 12:19 AM ET)
+- Pause copy: `film/production/08-batch02/ae/checkpoint_pause_20261224_0020/` with the AEP, `layered_v2`, and the v2 scripts. Earlier copies remain in `checkpoint_method_20261224_0017/` and `checkpoint_clean_20261224_0001/`.
+- Locked plates stay in `film/production/08-batch02/assets/shot07-plate.png` through `shot12-plate.png`.
+- Current production layers: `film/production/08-batch02/assets/layered_v2/`.
+- Shot 06 walk source to reuse, not rebuild: `film/production/06-shot-06/ae/FULLBODY_walk_interactive/RELENT_FULLBODY_Walk_Rig_v22.aep` and `P103_key_walk_v21.jsx`.
+- Still unfinished: complete clean backgrounds for Shots 08–11 (floor, shelf, pallet, table holes remain), Shot 07 walk, Shot 09 readable lift, Shot 11 render verification, full Batch 2 MP4, shot renders, contact sheet, and updated editable AEP.
+- Revised method already chosen: reconstruct backgrounds from the locked plates first; reuse Shot 06 walk timing on the existing Shot 07 and Shot 12 cuts; fix layer separation with solid silhouettes and joint overlap; then render once.
+- Rest composites currently match the locked plates closely for Shots 07 and 08. Shots 09–12 still need the background pass before animation delivery. Shot 12's rest image reads cleanly, but the rebuilt bay texture still differs from the plate.
 
 Story stays the warehouse-to-college journey, about 3:00, 24 fps, 16:9. Deeper themes: growth, acceptance, self-discovery, responsibility, sacrifice, perseverance, and the Serenity Prayer — not a generic “never give up” reel. Concept B / `animation_hero` is the only protagonist. Do not redesign him.
 
@@ -172,19 +187,26 @@ Static exhibition in the project root. Preview: `python -m http.server 8765` →
 
 Nav order, exact: Welcome (`index.html`), About (`about-exhibition.html` — never overwrite shop `about.html`), Philosophy, Artist, Gallery, Experience, Contact (`access.html`). Old routes: `entrance.html` → Welcome; `process.html` and `exhibition.html` → Experience.
 
-Last site change this stop: Experience installation visual is Lovejoy’s graffiti crown mark at `images/works/relent-graffiti-crown.jpg` (replaced the room-plan SVG), framed in red.
+Last site change this stop: About Showcase poster. Crown type poster sits under the Showcase paragraphs at column width: `images/exhibition/showcase-crown-type-poster.jpg`. CSS: `css/exhibition.css?v=43` on About. Philosophy still uses dripping wordmark `images/brand/relent-wordmark.svg`. Title option previews remain on `title-options.html`.
 
-Also live on About this stop:
-- Professor Gina Lewis and Professor Kevin Holder acknowledgments in first person; Kevin closes with “Discipline, Consistency, and Dedication are all pieces of RELENT.”
-- Google Maps and Apple Maps QR codes + links open Bowie State University at 14000 Jericho Park Road, Bowie, MD 20715 (`images/qr/bowie-google.svg`, `bowie-apple.svg`, plus `bowie-web.svg`).
+Also live on the exhibition site this stop:
+- Welcome hero title is Century (`fonts/Century-Regular.ttf`), cream RELENT, blood-red `¿?`, centered. Welcome collection kicker is `RELENT CLOTHING COLLECTION`. Hoodie only, linked to `gallery.html#clothing`. Empty hold remains beside it. Shorts and sweatpants stay off Welcome.
+- About Showcase copy is the senior thesis / matriculation paragraph, then the RELENT¿? paragraph, then the crown poster. About QR captions read only `Google Maps`, `Apple Maps`, and `bowiestate.edu`. Download links are gone. QR targets remain Bowie State University at 14000 Jericho Park Road, Bowie, MD 20715.
+- Experience: process, timeline, budget, and app hold are removed. Heading is `Mediums and tools`, centered.
+- Gallery clothing band `#clothing`: hoodie and promotional poster, same size, centered, captions removed. Hoodie opens artwork 02. Poster opens artwork 01. Jump links are centered.
+- Artwork 05 is the interactive 3D magazine for RELENT Magazine 3.0. Pages: `images/magazine/page-01.jpg` through `page-12.jpg`. PDF: `media/RELENT_Magazine_3.0.pdf`. Reader: `js/magazine.js`, `css/magazine.css`. Artwork 05 hero no longer shows the twelve-page lede or ON VIEW. Other artwork pages still show those.
+- Contact first jump is `View Artworks` and opens `gallery.html`.
+- Professor Gina Lewis and Professor Kevin Holder acknowledgments remain in first person; Kevin closes with “Discipline, Consistency, and Dedication are all pieces of RELENT.”
 
-Identity still in force: title RELENT¿? (one ¿ then one ?); dripping wordmark `images/brand/relent-wordmark.svg`; reduced mouse/scroll motion (chamber turns only on intentional drag); palette black / cream / deep red `#8E2929` / white; clothing is one gallery work; unfinished film/app stay empty; do not invent media.
+Identity still in force: title RELENT¿? (one ¿ then one ?); Welcome hero uses Century with red marks; other pages still use dripping wordmark `images/brand/relent-wordmark.svg` unless he asks to change them; reduced mouse/scroll motion (chamber turns only on intentional drag); palette black / cream / deep red `#8E2929` / white; clothing is one gallery work; unfinished film/app stay empty; do not invent media.
 
 Branch tip when Experience graffiti was pushed: `9b6587d` on `cursor/update-logo-year-2026`. PR #1: https://github.com/lovejoycdesign-del/Relent-Senior-Showcase/pull/1 — do not overwrite a human-edited PR title/body.
 
 ## Where they left off
 
-Stopped Tuesday, Dec 15, 2026, 2:32 AM (America/New_York). Resume with `Relent_Go_Time`. Remind him to copy the resume reply and send it to ChatGPT.
+Stopped Thursday, Dec 24, 2026, 12:19 AM (America/New_York). Resume with `Relent_Go_Time`. Remind him to copy the resume reply and send it to ChatGPT.
+
+Start `python -m http.server 8765` in the project root, then open `http://127.0.0.1:8765/` for the exhibition website. Last page in play: About, Showcase poster under the Showcase paragraphs. Leave 8766, 8768, 8769, and 8770 off unless he asks.
 
 **Magazine worker resume:** Mag 2.0 review via GitHub raw `Magazine_2.0/Pages/*_2.0.jpg` (display side). Do not restart 8769 unless he wants local-only machine viewing. Wait for page notes before rebuilding InDesign.
 
@@ -192,7 +214,7 @@ Stopped Tuesday, Dec 15, 2026, 2:32 AM (America/New_York). Resume with `Relent_G
 `python -m http.server 8765` in project root → `http://127.0.0.1:8765/film/storyboard-redesign/display.html?v=1`. Leave 8766, 8768, 8769, and 8770 off unless he asks. Shot 06 still is next only after storyboard notes (or if he asks for it first).
 
 **Exhibition website resume (if he asks that track):**  
-Same 8765 server → `http://127.0.0.1:8765/experience.html` (graffiti crown mark) or `http://127.0.0.1:8765/about-exhibition.html` (Gina/Kevin acknowledgments + Bowie map QRs). Nav: Welcome, About, Philosophy, Artist, Gallery, Experience, Contact. Do not overwrite shop `about.html`. Last site push tip included Experience graffiti (`9b6587d`); leave uncommitted local churn alone unless he asks to sync it.
+Same 8765 server → `http://127.0.0.1:8765/`. Last change: About Showcase crown poster. Also current: Magazine 3.0 on artwork 05, Gallery clothing hoodie + poster, Contact View Artworks, About QR labels without Download. Nav: Welcome, About, Philosophy, Artist, Gallery, Experience, Contact. Do not overwrite shop `about.html`. Leave uncommitted local churn alone unless he asks to sync it.
 
 Graffiti Wall stays the original plate (no ¿?). Fist still matches Wall layout/type with fist + ¿? under/past RELENT.
 
