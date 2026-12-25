@@ -1,0 +1,82 @@
+Adobe After Effects v26.5.4 Windows 64 render log for project “RELENT_I22_I24_Articulation.aep”
+
+Rendering started on 12/16/2026 at 10:01:48 PM
+
+  12/16/2026 10:01:49 PM: Starting composition “I23_ARM_ARTICULATION”.
+
+  Output To: C:\Users\LJ Chirombo\Development\RELENT Senior Showcase\film\production\06-shot-06\ae\I22_I24_interactive\export\arm_neutral__[#####].psd    12/16/2026 10:01:49 PM: Finished composition “I23_ARM_ARTICULATION”.
+
+
+  12/16/2026 10:01:49 PM: Starting composition “I23_ARM_ARTICULATION”.
+
+  Output To: C:\Users\LJ Chirombo\Development\RELENT Senior Showcase\film\production\06-shot-06\ae\I22_I24_interactive\export\arm_shoulder_fwd__[#####].psd    12/16/2026 10:01:49 PM: Finished composition “I23_ARM_ARTICULATION”.
+
+
+  12/16/2026 10:01:49 PM: Starting composition “I23_ARM_ARTICULATION”.
+
+  Output To: C:\Users\LJ Chirombo\Development\RELENT Senior Showcase\film\production\06-shot-06\ae\I22_I24_interactive\export\arm_shoulder_back__[#####].psd    12/16/2026 10:01:49 PM: Finished composition “I23_ARM_ARTICULATION”.
+
+
+  12/16/2026 10:01:49 PM: Starting composition “I23_ARM_ARTICULATION”.
+
+  Output To: C:\Users\LJ Chirombo\Development\RELENT Senior Showcase\film\production\06-shot-06\ae\I22_I24_interactive\export\arm_elbow_30__[#####].psd    12/16/2026 10:01:49 PM: Finished composition “I23_ARM_ARTICULATION”.
+
+
+  12/16/2026 10:01:49 PM: Starting composition “I23_ARM_ARTICULATION”.
+
+  Output To: C:\Users\LJ Chirombo\Development\RELENT Senior Showcase\film\production\06-shot-06\ae\I22_I24_interactive\export\arm_elbow_60__[#####].psd    12/16/2026 10:01:49 PM: Finished composition “I23_ARM_ARTICULATION”.
+
+
+  12/16/2026 10:01:49 PM: Starting composition “I23_ARM_ARTICULATION”.
+
+  Output To: C:\Users\LJ Chirombo\Development\RELENT Senior Showcase\film\production\06-shot-06\ae\I22_I24_interactive\export\arm_elbow_90__[#####].psd    12/16/2026 10:01:49 PM: Finished composition “I23_ARM_ARTICULATION”.
+
+
+  12/16/2026 10:01:49 PM: Starting composition “I23_ARM_ARTICULATION”.
+
+  Output To: C:\Users\LJ Chirombo\Development\RELENT Senior Showcase\film\production\06-shot-06\ae\I22_I24_interactive\export\arm_wrist__[#####].psd    12/16/2026 10:01:49 PM: Finished composition “I23_ARM_ARTICULATION”.
+
+
+  12/16/2026 10:01:49 PM: Starting composition “I24_LEG_ARTICULATION”.
+
+  Output To: C:\Users\LJ Chirombo\Development\RELENT Senior Showcase\film\production\06-shot-06\ae\I22_I24_interactive\export\leg_neutral__[#####].psd    12/16/2026 10:01:50 PM: Finished composition “I24_LEG_ARTICULATION”.
+
+
+  12/16/2026 10:01:50 PM: Starting composition “I24_LEG_ARTICULATION”.
+
+  Output To: C:\Users\LJ Chirombo\Development\RELENT Senior Showcase\film\production\06-shot-06\ae\I22_I24_interactive\export\leg_hip_fwd__[#####].psd    12/16/2026 10:01:50 PM: Finished composition “I24_LEG_ARTICULATION”.
+
+
+  12/16/2026 10:01:50 PM: Starting composition “I24_LEG_ARTICULATION”.
+
+  Output To: C:\Users\LJ Chirombo\Development\RELENT Senior Showcase\film\production\06-shot-06\ae\I22_I24_interactive\export\leg_hip_back__[#####].psd    12/16/2026 10:01:50 PM: Finished composition “I24_LEG_ARTICULATION”.
+
+
+  12/16/2026 10:01:50 PM: Starting composition “I24_LEG_ARTICULATION”.
+
+  Output To: C:\Users\LJ Chirombo\Development\RELENT Senior Showcase\film\production\06-shot-06\ae\I22_I24_interactive\export\leg_knee_45__[#####].psd    12/16/2026 10:01:50 PM: Finished composition “I24_LEG_ARTICULATION”.
+
+
+  12/16/2026 10:01:50 PM: Starting composition “I24_LEG_ARTICULATION”.
+
+  Output To: C:\Users\LJ Chirombo\Development\RELENT Senior Showcase\film\production\06-shot-06\ae\I22_I24_interactive\export\leg_knee_90__[#####].psd    12/16/2026 10:01:50 PM: Finished composition “I24_LEG_ARTICULATION”.
+
+
+  12/16/2026 10:01:50 PM: Starting composition “I24_LEG_ARTICULATION”.
+
+  Output To: C:\Users\LJ Chirombo\Development\RELENT Senior Showcase\film\production\06-shot-06\ae\I22_I24_interactive\export\leg_heel__[#####].psd    12/16/2026 10:01:50 PM: Finished composition “I24_LEG_ARTICULATION”.
+
+
+  12/16/2026 10:01:50 PM: Starting composition “I24_LEG_ARTICULATION”.
+
+  Output To: C:\Users\LJ Chirombo\Development\RELENT Senior Showcase\film\production\06-shot-06\ae\I22_I24_interactive\export\leg_toe__[#####].psd    12/16/2026 10:01:50 PM: Finished composition “I24_LEG_ARTICULATION”.
+
+
+  12/16/2026 10:01:50 PM: Starting composition “I22_ARM_TRANSPARENCY_GRID”.
+
+  Output To: C:\Users\LJ Chirombo\Development\RELENT Senior Showcase\film\production\06-shot-06\ae\I22_I24_interactive\export\arm_alpha_grid__[#####].psd    12/16/2026 10:01:50 PM: Finished composition “I22_ARM_TRANSPARENCY_GRID”.
+
+
+  Total Time Elapsed: 2 Seconds
+Log closed on 12/16/2026 at 10:01:50 PM
+

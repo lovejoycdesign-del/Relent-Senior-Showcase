@@ -1,0 +1,28 @@
+{
+  "arm_frames": 120,
+  "leg_frames": 144,
+  "arm_flagged": 0,
+  "leg_flagged": 0,
+  "leg_gap_min": 1,
+  "leg_gap_max": 16,
+  "planted_gap_min": 1,
+  "planted_gap_max": 1,
+  "planted_contact_x_min": 616,
+  "planted_contact_x_max": 675,
+  "arm_flags": [],
+  "leg_flags": [],
+  "i28": {
+    "arm_display_h": 500,
+    "leg_display_h": 500,
+    "arm_src_scale": 0.973,
+    "leg_src_scale": 1.018,
+    "arm_native_h": 515,
+    "leg_native_h": 491,
+    "arm_source_limb_h": 514,
+    "leg_source_limb_h": 491,
+    "arm_display_limb_h": 500,
+    "leg_display_limb_h": 500
+  },
+  "arm_frames_written": 120,
+  "leg_frames_written": 144
+}

@@ -1,0 +1,31 @@
+RELENT Checkpoint I25–I27 — Method notes
+Date: 2026-12-16 (America/New_York)
+Project: ae/I25_I27_interactive/RELENT_I25_I27_Articulation.aep
+(Does NOT overwrite I22–I24 Articulation AEP or CorktreeRd.)
+
+I25 — Artwork restoration
+- Re-extracted NEUTRAL arm/leg from I19/I20 panels.
+- Plate keyed only (charcoal ~24); pure-black ink + cream folds kept fully opaque.
+- Edge label scrub only (top/bottom). No mid-limb color-key of intentional art.
+- Upscaled for reviewability. Assets: layers/character_I25_I27/
+
+I26 — Joint refinement (FK hierarchy preserved)
+- Same null FK: SHOULDER→ELBOW→WRIST / HIP→KNEE→ANKLE.
+- Replaced semi-transparent feather masks with hard splits + opaque overlap (~12px).
+- Upper segment drawn above lower so overlap stays solid black (no dark feather bands).
+- Clothing folds remain on their segments (do not redraw mid-bend).
+
+I27 — Motion validation
+- 4s @ 24fps continuous keys with intermediate poses (not extremes-only).
+- Leg: heel lift → flat contact → toe-off vs stationary GROUND_GUIDE_STATIONARY.
+- Previews: I27_arm_motion_preview.mp4, I27_leg_motion_preview.mp4
+
+Limitations
+- Still segmented FK (not single-bitmap Puppet mesh). Extreme bends can show joint
+  hinge geometry; opaque overlap mitigates banding.
+- CC Bend It scripting still invalid on AE 26.5 — not used.
+- Not full-body / not Shot 06 6s MP4.
+
+Safety
+- Interactive AE only. Build_I22_I24_Puppet.jsx not run.
+- Preserved: animation_hero, I6, I12, I19–I21, A, B3, CorktreeRd, prior backups, I22–I24 AEP.

@@ -1,0 +1,1 @@
+Editable After Effects project:\nfilm/production/06-shot-06/ae/RELENT_Shot06_CorktreeRd.aep\nRig v4 — CHAR_side_rig + CHAR_rig_PROOF + RELENT_Shot06_CorktreeRd_Animated\nRebuild: Build_Shot06_Animated_Comp.jsx\n

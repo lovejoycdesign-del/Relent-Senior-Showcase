@@ -1,0 +1,21 @@
+FONTS true true true true
+OVERFLOWS 0
+PAGES 12
+SAVED INDD
+SAVED IDML
+PDF DIGITAL 3063106
+PDF PRINT 3063105
+JPG Cover_2.5 527417
+JPG Contents_2.5 329370
+JPG Page_02_The_Meaning_2.5 530682
+JPG Page_03_The_Philosophy_2.5 596100
+JPG Page_04_The_Collection_2.5 411984
+JPG Page_05_The_Artwork_2.5 551135
+JPG Page_06_The_Visual_Language_2.5 350140
+JPG Page_07_The_Creator_2.5 561226
+JPG Page_08_Senior_Showcase_2.5 494284
+JPG Page_10_Colophon_2.5 207520
+JPG Page_11_Inside_Back_2.5 175035
+JPG Page_09_Back_Cover_2.5 202408
+PACKAGE see Package/RELENT_Magazine_2.0 (manual links package)
+DONE

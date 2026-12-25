@@ -1,0 +1,27 @@
+RELENT Shot 06 — Controlled AE Recovery Report
+Date: 2026-12-16 (America/New_York)
+Scope: Diagnostic Recovery 1–3 only. NOT production Checkpoint I22–I24.
+
+RESULT: ALL STAGES PASS. After Effects left open on scratch project.
+
+Recovery 1 — PASS
+  Interactive AfterFX 2026 UI (no -noui). Untitled empty project. Stable.
+  Screenshot: screenshots/R1_interactive_empty.png
+
+Recovery 2 — PASS
+  Folder: ae/recovery_I22/
+  R2_01 log-only ExtendScript — PASS (AE 26.5.4x3)
+  R2_02 newProject + save scratch/RELENT_recovery_scratch.aep — PASS
+  R2_03 reopen scratch — PASS
+  Log flushed after each op: recovery.log
+
+Recovery 3 — PASS (smoke test only; NOT a character rig)
+  R3_01 import arm_neutral_source.png + rotation/position keyframes — PASS
+  R3_02 separate CC Bend It comp RECOVERY_ARM_BEND — PASS
+  Left open: RECOVERY_ARM_BASIC @ 1:00 in RELENT_recovery_scratch.aep
+  Screenshots: R3_arm_keyframes_comp.png, R3_bend_it_comp.png, R3_final_scratch_timeline.png
+
+NOT RUN: Build_I22_I24_Puppet.jsx
+UNTOUCHED: CorktreeRd.aep, STACK_ONLY_TEST.aep, backups, I6/I12/I19–I21, animation_hero, Checkpoint A, B3
+
+STOP — await Lovejoy approval before any production I22–I24 / full-body / J-K-L-M / 6s MP4.

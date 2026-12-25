@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>RELENT — Shot 06 Animated</title>
+  <style>
+    html, body { margin: 0; height: 100%; background: #080808; }
+    body { display: grid; place-items: center; }
+    canvas { width: 100%; height: 100vh; object-fit: contain; background: #080808; }
+  </style>
+</head>
+<body>
+  <canvas id="stage" width="1920" height="1080"></canvas>
+  <script type="module">
+    import { loadRig, drawSide } from "../../02-animation/demo/rig.js?v=21";
+
+    const canvas = document.getElementById("stage");
+    const ctx = canvas.getContext("2d");
+    const BODY = 662;
+    const DURATION = 6;
+    const FPS = 24;
+
+    const rig = await loadRig();
+
+    function load(url) {
+      return new Promise((resolve, reject) => {
+        const img = new Image();
+        img.onload = () => resolve(img);
+        img.onerror = reject;
+        img.src = url;
+      });
+    }
+
+      const ROOT = new URL("../layers/environment/", import.meta.url);
+    const [wide, fg, ground, ink, sky] = await Promise.all([
+      load(new URL("00-env-wide.png?v=5", ROOT).href),
+      load(new URL("03-foreground.png?v=5", ROOT).href),
+      load(new URL("04-ground.png?v=5", ROOT).href),
+      load(new URL("05-ink-texture.png?v=5", ROOT).href),
+      load(new URL("01-sky-far.png?v=5", ROOT).href)
+    ]);
+
+    /**
+     * Hands-in-pockets walk cycle.
+     * Legs: weight transfer, pass-through knee bend, heel-toe.
+     * Arms: stay tucked; only shoulder/elbow breathe with stride.
+     * Secondary: head sway, torso lean, vertical bob.
+     */
+    function pocketWalk(phase) {
+      const s = Math.sin(phase * Math.PI * 2);
+      const c = Math.cos(phase * Math.PI * 2);
+      const passNear = Math.max(0, -s);
+      const passFar = Math.max(0, s);
+      // contact flatten near foot plant
+      const plantNear = Math.max(0, Math.cos((phase - 0.0) * Math.PI * 2));
+      const plantFar = Math.max(0, Math.cos((phase - 0.5) * Math.PI * 2));
+      return {
+        thighNear: -s * 0.42,
+        thighFar: s * 0.42,
+        kneeNear: -passNear * 0.58 - plantNear * 0.04,
+        kneeFar: -passFar * 0.58 - plantFar * 0.04,
+        footNear: passNear * 0.28 - plantNear * 0.08,
+        footFar: passFar * 0.28 - plantFar * 0.08,
+        arm: -0.14 + s * 0.045,
+        elbow: 0.74 + Math.abs(s) * 0.05,
+        hand: 0.12,
+        head: -s * 0.035,
+        bob: -Math.pow(c, 2) * 11,
+        lean: 0.055 + s * 0.018
+      };
+    }
+
+    let time = 0;
+    let playing = true;
+    let last = performance.now();
+
+    function frame(t) {
+      const local = ((t % DURATION) + DURATION) % DURATION;
+      // subtle camera drift — no wrap/tile seams; keep Corktree sign readable
+      const drift = local * 18;
+      const phase = local * 1.08;
+
+      ctx.fillStyle = "#E8DDC5";
+      ctx.fillRect(0, 0, 1920, 1080);
+
+      // Wide clean plate: scroll within padded width (200px pad each side)
+      const envX = 200 + drift * 0.45;
+      ctx.drawImage(wide, envX, 0, 1920, 1080, 0, 0, 1920, 1080);
+
+      // far wires drift slower
+      ctx.save();
+      ctx.globalAlpha = 0.85;
+      ctx.translate(-drift * 0.15, 0);
+      ctx.drawImage(sky, 0, 0);
+      ctx.restore();
+
+      // ground accent / curb lines
+      ctx.save();
+      ctx.translate(-drift * 0.7, 0);
+      ctx.drawImage(ground, 0, 0);
+      ctx.restore();
+
+      // character — animation_hero side cutout rig
+      const person = 560;
+      const groundY = 1005;
+      const scale = person / BODY;
+      const pose = pocketWalk(phase);
+      const heroX = 780 + Math.sin(local * 0.35) * 4;
+      const w = rig.side.images.torso.width;
+
+      ctx.save();
+      ctx.globalAlpha = 0.3;
+      ctx.fillStyle = "#080808";
+      ctx.beginPath();
+      ctx.ellipse(
+        heroX + 28,
+        groundY - 3 + (pose.bob || 0) * 0.04,
+        person * 0.24,
+        10,
+        0,
+        0,
+        Math.PI * 2
+      );
+      ctx.fill();
+      ctx.restore();
+
+      drawSide(ctx, rig, heroX - (w * scale) / 2, groundY, scale, pose);
+
+      // Corktree Rd sign stays nearly locked (readable identity) with tiny FG push
+      ctx.save();
+      ctx.translate(-drift * 0.12, 0);
+      ctx.drawImage(fg, 0, 0);
+      ctx.restore();
+
+      // screen-print / distressed ink speckles
+      ctx.save();
+      ctx.globalAlpha = 0.45;
+      ctx.drawImage(ink, 0, 0);
+      ctx.restore();
+    }
+
+    function tick(now) {
+      const dt = Math.min(0.05, (now - last) / 1000);
+      last = now;
+      if (playing) time += dt;
+      frame(time);
+      requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+
+    window.RELENT = {
+      seek(t) { time = Math.max(0, t); playing = false; frame(time); },
+      play() { playing = true; last = performance.now(); },
+      pause() { playing = false; },
+      time() { return time; }
+    };
+    addEventListener("keydown", (e) => {
+      if (e.code === "Space") {
+        playing = !playing;
+        last = performance.now();
+        e.preventDefault();
+      }
+      if (e.key === "ArrowRight") {
+        time = Math.min(DURATION, time + 1 / FPS);
+        playing = false;
+        frame(time);
+      }
+      if (e.key === "ArrowLeft") {
+        time = Math.max(0, time - 1 / FPS);
+        playing = false;
+        frame(time);
+      }
+    });
+  </script>
+</body>
+</html>

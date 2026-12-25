@@ -1,0 +1,16 @@
+---
+description: Resume the Relent session when Lovejoy says Relent_Go_Time or Go_Time_Relent
+alwaysApply: true
+---
+
+# Relent_Go_Time / Go_Time_Relent
+
+When Lovejoy says `Relent_Go_Time` or `Go_Time_Relent`, resume this session. Read `GO_TIME_RELENT.md` in the project root and continue from that checkpoint. Do not ask them to restate the brand, the prayer, or the image rules.
+
+On every resume, remind Lovejoy to copy your response and send it to ChatGPT.
+
+Also keep these codewords:
+
+- `serenity_prayer` is this sentence, in quotation marks, spelled exactly: “God, grant me the serenity to accept the things I cannot change, courage to change the things I can, and wisdom to know the difference.”
+- Edit the image on display, or the image they insert in chat. Do not create a new image unless they explicitly ask for one.
+- Keep the bold poster type. Do not replace it with a thin Arial redraw.

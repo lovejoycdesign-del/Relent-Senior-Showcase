@@ -252,6 +252,28 @@ a { color: inherit; text-decoration: none; }
 .page-hero { margin-bottom: 2rem; max-width: 640px; }
 .page-hero p { color: var(--bone-dim); }
 
+.mark-display {
+  max-width: none;
+  min-height: calc(100vh - 5rem);
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  text-align: center;
+  padding: 2.5rem 1.2rem 4rem;
+}
+.mark-display h1 {
+  font-family: var(--display);
+  letter-spacing: 0.14em;
+  font-size: clamp(2.6rem, 7vw, 5rem);
+  margin: 0;
+}
+.mark-display p { color: var(--bone-dim); margin: 0.6rem 0 0; }
+.mark-display img {
+  width: min(640px, 88vw);
+  margin-top: 1.4rem;
+  background: #090908;
+}
+
 .pdp {
   display: grid;
   grid-template-columns: 1.1fr 0.9fr;
