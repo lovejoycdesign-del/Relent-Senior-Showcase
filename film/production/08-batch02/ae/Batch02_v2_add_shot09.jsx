@@ -1,5 +1,5 @@
-// Add Shot 09 to the saved Batch 2 project. Feet stay planted.
-// Rear leg, front leg, torso, arms, and carton rise together.
+// Add Shot 09 to the saved Batch 2 project. Feet and the front leg stay planted.
+// The rear cuff stays pinned to the ankle. Torso, arms, and carton do the lift.
 (function () {
   var aeFolder = File($.fileName).parent;
   var layered = aeFolder.parent.fsName + "/assets/layered_v2";
@@ -55,20 +55,21 @@
     addArt(comp, layered + "/shot09-bg.png", "BG");
     addArt(comp, layered + "/shot09-part-feet.png", "FEET");
 
-    var rear = pin(addArt(comp, layered + "/shot09-part-leg-rear.png", "LEG_REAR"), 700, 700);
-    var front = pin(addArt(comp, layered + "/shot09-part-leg-front.png", "LEG_FRONT"), 980, 710);
+    // Rear ankle pin keeps the cuff on the shoe. Front shin stays on the plate so the zigzag edge does not step.
+    var rear = pin(addArt(comp, layered + "/shot09-part-leg-rear.png", "LEG_REAR"), 505, 928);
+    var front = pin(addArt(comp, layered + "/shot09-part-leg-front.png", "LEG_FRONT"), 1008, 922);
     var torso = pin(addArt(comp, layered + "/shot09-part-torso.png", "TORSO"), 860, 680);
     var arms = pin(addArt(comp, layered + "/shot09-part-arms.png", "ARMS"), 1040, 400);
     var box = pin(addArt(comp, layered + "/shot09-box.png", "BOX"), 1180, 700);
     arms.parent = torso;
     box.parent = arms;
 
-    // Start lower than the plate, rise through the plate pose, then settle the carton up.
-    keys(rear.property("Rotation"), [[0.0, 7], [2.4, 2], [4.6, 0], [6.0, 0]]);
-    keys(front.property("Rotation"), [[0.0, -6], [2.4, -2], [4.6, 0], [6.0, 0]]);
-    keys(torso.property("Position"), [[0.0, [860, 704]], [2.4, [860, 690]], [4.6, [860, 668]], [6.0, [860, 664]]]);
-    keys(torso.property("Rotation"), [[0.0, 4], [2.4, 1.5], [4.6, 0], [6.0, -0.6]]);
-    keys(arms.property("Rotation"), [[0.0, 5], [2.4, 2], [4.6, 0], [6.0, -1]]);
+    // Start lower than the plate, pass through the plate pose, then settle into the stand.
+    // Rear rotation is the ankle solve that keeps the hip on the lifted torso. Front rotation stays 0.
+    keys(rear.property("Rotation"), [[0.0, 2.077], [2.2, 1.059], [4.4, 0], [6.0, -1.802]]);
+    keys(torso.property("Position"), [[0.0, [860, 700]], [2.2, [860, 690]], [4.4, [860, 680]], [6.0, [860, 664]]]);
+    keys(torso.property("Rotation"), [[0.0, 2.4], [2.2, 1.0], [4.4, 0], [6.0, -0.6]]);
+    keys(arms.property("Rotation"), [[0.0, 2.0], [2.2, 0.8], [4.4, 0], [6.0, -0.6]]);
 
     app.project.save(proj);
     flush("saved " + proj.length);

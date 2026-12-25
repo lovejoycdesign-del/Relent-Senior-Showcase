@@ -1,6 +1,6 @@
 # Relent_Go_Time / Go_Time_Relent
 
-Saved Thursday, Dec 24, 2026, 12:19 AM (America/New_York). Lovejoy is stopping and will continue later. Resume with `Relent_Go_Time` (or `Go_Time_Relent`). Preview servers on 8765, 8766, 8768, 8769, and 8770 are stopped.
+Saved Thursday, Dec 24, 2026, 8:49 PM (America/New_York). Lovejoy asked to pause for a system restart and will say `resume` in a few minutes. Resume with `resume`, `Relent_Go_Time`, or `Go_Time_Relent`. Preview servers on 8765, 8766, 8768, 8769, and 8770 are stopped. No Python, ffmpeg, or After Effects process was left running.
 
 This stop: About Showcase now holds the crown type poster under the Showcase paragraphs (`images/exhibition/showcase-crown-type-poster.jpg`). About QR captions are only Google Maps, Apple Maps, and bowiestate.edu. Artwork 05 is the interactive RELENT Magazine 3.0 reader. Contact first jump is View Artworks and opens Gallery. Background `python -m http.server 8765` is closed.
 
@@ -72,15 +72,17 @@ Eclipse, the file on display: RELENT is set in Algerian, larger, directly above 
 
 ## Film, where it stopped
 
-**Batch 2 (Shots 07–12) — PAUSED Thursday, Dec 24, 2026, 12:21 AM America/New_York. Do not start Batch 3.**
+**Batch 2 (Shots 07–12) — PAUSED Thursday, Dec 24, 2026, 8:49 PM America/New_York. Do not start Batch 3.**
 
-Lovejoy asked to pause, save, and close the background terminal. Production did not finish. Resume from this checkpoint; do not rebuild approved assets.
+Lovejoy asked to pause for a system restart, then said he will say `resume` in a few minutes. Production did not finish this evening. Resume from this checkpoint; do not rebuild approved assets.
 
-- Latest After Effects project: `film/production/08-batch02/ae/RELENT_Batch02.aep` (saved 12:19 AM ET)
+- Latest After Effects project: `film/production/08-batch02/ae/RELENT_Batch02.aep` (saved 12:19 AM ET). It was not rewritten after the 12:19 AM save.
 - Pause copy: `film/production/08-batch02/ae/checkpoint_pause_20261224_0020/` with the AEP, `layered_v2`, and the v2 scripts. Earlier copies remain in `checkpoint_method_20261224_0017/` and `checkpoint_clean_20261224_0001/`.
 - Locked plates stay in `film/production/08-batch02/assets/shot07-plate.png` through `shot12-plate.png`.
 - Current production layers: `film/production/08-batch02/assets/layered_v2/`.
+- Shot 09 lift script ready for the next pass: `film/production/08-batch02/ae/Batch02_v2_add_shot09.jsx`. Feet and the front leg stay planted. The rear ankle stays pinned at `505, 928`. Torso, arms, and carton do the lift. The AEP still holds the earlier Shot 09 keys until that script is run.
 - Shot 06 walk source to reuse, not rebuild: `film/production/06-shot-06/ae/FULLBODY_walk_interactive/RELENT_FULLBODY_Walk_Rig_v22.aep` and `P103_key_walk_v21.jsx`.
+- Evening resume stopped during background inspection. Architecture crops are in `film/production/08-batch02/assets/_qa/resume_crops/`: Shot 08 floor and shelf, Shot 09 floor, Shot 10 pallet and shelf, Shot 11 table, each as plate `p*` and current background `b*`.
 - Still unfinished: complete clean backgrounds for Shots 08–11 (floor, shelf, pallet, table holes remain), Shot 07 walk, Shot 09 readable lift, Shot 11 render verification, full Batch 2 MP4, shot renders, contact sheet, and updated editable AEP.
 - Revised method already chosen: reconstruct backgrounds from the locked plates first; reuse Shot 06 walk timing on the existing Shot 07 and Shot 12 cuts; fix layer separation with solid silhouettes and joint overlap; then render once.
 - Rest composites currently match the locked plates closely for Shots 07 and 08. Shots 09–12 still need the background pass before animation delivery. Shot 12's rest image reads cleanly, but the rebuilt bay texture still differs from the plate.
@@ -204,7 +206,7 @@ Branch tip when Experience graffiti was pushed: `9b6587d` on `cursor/update-logo
 
 ## Where they left off
 
-Stopped Thursday, Dec 24, 2026, 12:19 AM (America/New_York). Resume with `Relent_Go_Time`. Remind him to copy the resume reply and send it to ChatGPT.
+Stopped Thursday, Dec 24, 2026, 8:49 PM (America/New_York). Lovejoy will say `resume` when the system is back. Resume with `resume` or `Relent_Go_Time`. Remind him to copy the resume reply and send it to ChatGPT. Batch 2 is the open film track. Do not start Batch 3.
 
 Start `python -m http.server 8765` in the project root, then open `http://127.0.0.1:8765/` for the exhibition website. Last page in play: About, Showcase poster under the Showcase paragraphs. Leave 8766, 8768, 8769, and 8770 off unless he asks.
 
