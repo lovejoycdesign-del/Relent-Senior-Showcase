@@ -1,8 +1,8 @@
 # Relent_Go_Time / Go_Time_Relent
 
-Saved Thursday, Dec 24, 2026, 8:49 PM (America/New_York). Lovejoy asked to pause for a system restart and will say `resume` in a few minutes. Resume with `resume`, `Relent_Go_Time`, or `Go_Time_Relent`. Preview servers on 8765, 8766, 8768, 8769, and 8770 are stopped. No Python, ffmpeg, or After Effects process was left running.
+Saved Friday, Dec 25, 2026, 2:16 AM (America/New_York). Lovejoy asked to pause Batch 2, save changes, close the background terminal, and continue tomorrow. Resume with `Relent_Go_Time` or `Go_Time_Relent`. Preview servers on 8765, 8766, 8768, 8769, and 8770 are stopped. No Python, ffmpeg, or After Effects process was left running. Photoshop and InDesign windows were left open.
 
-This stop: About Showcase now holds the crown type poster under the Showcase paragraphs (`images/exhibition/showcase-crown-type-poster.jpg`). About QR captions are only Google Maps, Apple Maps, and bowiestate.edu. Artwork 05 is the interactive RELENT Magazine 3.0 reader. Contact first jump is View Artworks and opens Gallery. Background `python -m http.server 8765` is closed.
+This stop: Gallery artwork **06 — Animation Storyboard** is on view. The official sheet and character design are the artworks. Viewer: zoom, pan, section steps, fullscreen. About the Storyboard, The Story, and Character Design & Development sit on the same page. Originals: `images/storyboard/relent-animated-story-board.png` (10800×8190) and `images/storyboard/relent-animated-main-character.png` (2431×7200). Do not recreate, crop, or redesign those files. Background `python -m http.server 8765` is closed.
 
 **On every resume:** remind Lovejoy to copy the resume response and send it to ChatGPT.
 
@@ -12,7 +12,7 @@ Review tracks (do not mix unless he asks):
 
 2. **30-panel storyboard redesign** (animation_hero stencil lock), awaiting notes. Storyboard image only — do not start film animation from that pass. Local viewer: `http://127.0.0.1:8765/film/storyboard-redesign/display.html?v=1` after `python -m http.server 8765` in project root. Deliverable: `film/storyboard-redesign/output/RELENT_STORYBOARD_REDESIGN.png`.
 
-3. **Exhibition website (seven pages)** — last site change this stop: About Showcase poster under the Showcase copy. Philosophy still uses dripping `images/brand/relent-wordmark.svg`. Open `http://127.0.0.1:8765/` after starting 8765. Do not overwrite shop `about.html`.
+3. **Exhibition website (seven pages)** — last site change this stop: artwork 06 Animation Storyboard. Philosophy still uses dripping `images/brand/relent-wordmark.svg`. Open `http://127.0.0.1:8765/` after starting 8765. Do not overwrite shop `about.html`.
 
 Shot 06: static still is the approved artistic benchmark. Animated 6s pass is up for review at `http://127.0.0.1:8765/film/production/06-shot-06/preview/index.html?v=5` — do not start the other 29 shots until he approves the animated Shot 06.
 
@@ -72,20 +72,19 @@ Eclipse, the file on display: RELENT is set in Algerian, larger, directly above 
 
 ## Film, where it stopped
 
-**Batch 2 (Shots 07–12) — PAUSED Thursday, Dec 24, 2026, 8:49 PM America/New_York. Do not start Batch 3.**
+**Batch 2 (Shots 07–12) — PAUSED Friday, Dec 25, 2026, 2:16 AM America/New_York. Do not start Batch 3.**
 
-Lovejoy asked to pause for a system restart, then said he will say `resume` in a few minutes. Production did not finish this evening. Resume from this checkpoint; do not rebuild approved assets.
+Lovejoy asked to pause, save changes, close the background terminal, and continue tomorrow. Batch 2 is not complete. Resume from this checkpoint. Do not restart the project. Do not repeat the failed v3–v29 automatic cutout, GrabCut, polygon extraction, outline extraction, or background-fill experiments.
 
-- Latest After Effects project: `film/production/08-batch02/ae/RELENT_Batch02.aep` (saved 12:19 AM ET). It was not rewritten after the 12:19 AM save.
-- Pause copy: `film/production/08-batch02/ae/checkpoint_pause_20261224_0020/` with the AEP, `layered_v2`, and the v2 scripts. Earlier copies remain in `checkpoint_method_20261224_0017/` and `checkpoint_clean_20261224_0001/`.
+- Latest After Effects project: `film/production/08-batch02/ae/RELENT_Batch02.aep` (saved 12:19 AM ET on Dec 24). It was not rewritten during this pause.
+- Approved production layers remain `film/production/08-batch02/assets/layered_v2/`. They were not overwritten.
 - Locked plates stay in `film/production/08-batch02/assets/shot07-plate.png` through `shot12-plate.png`.
-- Current production layers: `film/production/08-batch02/assets/layered_v2/`.
-- Shot 09 lift script ready for the next pass: `film/production/08-batch02/ae/Batch02_v2_add_shot09.jsx`. Feet and the front leg stay planted. The rear ankle stays pinned at `505, 928`. Torso, arms, and carton do the lift. The AEP still holds the earlier Shot 09 keys until that script is run.
+- Pause copy: `film/production/08-batch02/ae/checkpoint_pause_20261225_0215/` with the AEP, `layered_v2`, unverified `layered_v11`, `Batch02_v2_add_shot09.jsx`, and `build_batch02_v11.py`. Earlier copies remain in `checkpoint_pause_20261224_0020/`, `checkpoint_method_20261224_0017/`, and `checkpoint_clean_20261224_0001/`.
+- Shot 09 lift script: `film/production/08-batch02/ae/Batch02_v2_add_shot09.jsx`. Feet and the front leg stay planted. The rear ankle stays pinned at `505, 928`. The AEP still holds the earlier Shot 09 keys until that script is run against verified layers.
 - Shot 06 walk source to reuse, not rebuild: `film/production/06-shot-06/ae/FULLBODY_walk_interactive/RELENT_FULLBODY_Walk_Rig_v22.aep` and `P103_key_walk_v21.jsx`.
-- Evening resume stopped during background inspection. Architecture crops are in `film/production/08-batch02/assets/_qa/resume_crops/`: Shot 08 floor and shelf, Shot 09 floor, Shot 10 pallet and shelf, Shot 11 table, each as plate `p*` and current background `b*`.
-- Still unfinished: complete clean backgrounds for Shots 08–11 (floor, shelf, pallet, table holes remain), Shot 07 walk, Shot 09 readable lift, Shot 11 render verification, full Batch 2 MP4, shot renders, contact sheet, and updated editable AEP.
-- Revised method already chosen: reconstruct backgrounds from the locked plates first; reuse Shot 06 walk timing on the existing Shot 07 and Shot 12 cuts; fix layer separation with solid silhouettes and joint overlap; then render once.
-- Rest composites currently match the locked plates closely for Shots 07 and 08. Shots 09–12 still need the background pass before animation delivery. Shot 12's rest image reads cleanly, but the rebuilt bay texture still differs from the plate.
+- Overnight work wrote an unverified reconstruction set to `film/production/08-batch02/assets/layered_v11/` at 2:06 AM ET, with QA in `assets/_qa/v11/` and `assets/_qa/v12prep/`. Rest composites still read as the plates. The independent backgrounds do not yet pass visual review: Shot 08 still has a dark floor mass at the stance; Shot 09 still has floor and carton remnants; Shot 10 still lacks a complete pallet, blocks, rails, and right shelf; Shot 11 table geometry is incomplete and leftover figure marks remain; Shot 12 still has a floor hole and leftover silhouette. Shot 07 background is the cleanest of the six and still needs walk, truck, scale, and ground-contact animation.
+- Still unfinished: verified independent backgrounds, solid articulated character layers, Shot 07 and Shot 12 walks, Shot 08 carton placement, Shot 09 lift, Shot 10 scan, Shot 11 fatigue motion, Batch 2 v2 MP4, individual shot renders, contact sheet, mid-frame stills, and an updated editable AEP.
+- Resume method: reconstruct each background from the locked plate geometry first; build solid opaque character layers separately; use Photoshop and After Effects where they are the right tools; reuse approved assets; animate only after the backgrounds and rest frames pass visual and technical checks.
 
 Story stays the warehouse-to-college journey, about 3:00, 24 fps, 16:9. Deeper themes: growth, acceptance, self-discovery, responsibility, sacrifice, perseverance, and the Serenity Prayer — not a generic “never give up” reel. Concept B / `animation_hero` is the only protagonist. Do not redesign him.
 
@@ -189,7 +188,7 @@ Static exhibition in the project root. Preview: `python -m http.server 8765` →
 
 Nav order, exact: Welcome (`index.html`), About (`about-exhibition.html` — never overwrite shop `about.html`), Philosophy, Artist, Gallery, Experience, Contact (`access.html`). Old routes: `entrance.html` → Welcome; `process.html` and `exhibition.html` → Experience.
 
-Last site change this stop: About Showcase poster. Crown type poster sits under the Showcase paragraphs at column width: `images/exhibition/showcase-crown-type-poster.jpg`. CSS: `css/exhibition.css?v=43` on About. Philosophy still uses dripping wordmark `images/brand/relent-wordmark.svg`. Title option previews remain on `title-options.html`.
+Last site change this stop: artwork 06 Animation Storyboard. Open `http://127.0.0.1:8765/artwork.html?id=06` after starting 8765. Viewer: `js/storyboard.js?v=3`, `css/storyboard.css?v=2`. Inventory: `js/works.js?v=53`. Artwork page scripts: `js/exhibition.js?v=55`. Gallery still uses `js/exhibition.js?v=54`. Display copies: `images/storyboard/story-board-display.jpg`, `story-board-zoom.jpg`, `main-character-display.jpg`, `main-character-zoom.jpg`. Character design stays inside artwork 06; it is not a separate numbered work. About Showcase still holds the crown type poster under the Showcase paragraphs: `images/exhibition/showcase-crown-type-poster.jpg`. CSS: `css/exhibition.css?v=43` on About. Philosophy still uses dripping wordmark `images/brand/relent-wordmark.svg`. Title option previews remain on `title-options.html`.
 
 Also live on the exhibition site this stop:
 - Welcome hero title is Century (`fonts/Century-Regular.ttf`), cream RELENT, blood-red `¿?`, centered. Welcome collection kicker is `RELENT CLOTHING COLLECTION`. Hoodie only, linked to `gallery.html#clothing`. Empty hold remains beside it. Shorts and sweatpants stay off Welcome.
@@ -197,6 +196,7 @@ Also live on the exhibition site this stop:
 - Experience: process, timeline, budget, and app hold are removed. Heading is `Mediums and tools`, centered.
 - Gallery clothing band `#clothing`: hoodie and promotional poster, same size, centered, captions removed. Hoodie opens artwork 02. Poster opens artwork 01. Jump links are centered.
 - Artwork 05 is the interactive 3D magazine for RELENT Magazine 3.0. Pages: `images/magazine/page-01.jpg` through `page-12.jpg`. PDF: `media/RELENT_Magazine_3.0.pdf`. Reader: `js/magazine.js`, `css/magazine.css`. Artwork 05 hero no longer shows the twelve-page lede or ON VIEW. Other artwork pages still show those.
+- Artwork 06 is the Animation Storyboard page. Full sheet, Header, and Sections I–V. Shot notes jump back to the matching sequence. Character Design & Development uses the official full-figure plate. Arrow keys on 05 and 06 stay inside the reader; they do not jump to the next work.
 - Contact first jump is `View Artworks` and opens `gallery.html`.
 - Professor Gina Lewis and Professor Kevin Holder acknowledgments remain in first person; Kevin closes with “Discipline, Consistency, and Dedication are all pieces of RELENT.”
 
@@ -206,9 +206,9 @@ Branch tip when Experience graffiti was pushed: `9b6587d` on `cursor/update-logo
 
 ## Where they left off
 
-Stopped Thursday, Dec 24, 2026, 8:49 PM (America/New_York). Lovejoy will say `resume` when the system is back. Resume with `resume` or `Relent_Go_Time`. Remind him to copy the resume reply and send it to ChatGPT. Batch 2 is the open film track. Do not start Batch 3.
+Stopped Friday, Dec 25, 2026, 2:16 AM (America/New_York). Lovejoy will continue tomorrow. Resume with `Relent_Go_Time` or `Go_Time_Relent`. Remind him to copy the resume reply and send it to ChatGPT. Batch 2 is the open film track. Resume from `layered_v2`, the locked plates, and the unverified `layered_v11` draft. Do not start Batch 3. Do not treat `layered_v11` as approved.
 
-Start `python -m http.server 8765` in the project root, then open `http://127.0.0.1:8765/` for the exhibition website. Last page in play: About, Showcase poster under the Showcase paragraphs. Leave 8766, 8768, 8769, and 8770 off unless he asks.
+Start `python -m http.server 8765` in the project root, then open `http://127.0.0.1:8765/` for the exhibition website. Last page in play: Gallery artwork 06, Animation Storyboard, `http://127.0.0.1:8765/artwork.html?id=06`. Leave 8766, 8768, 8769, and 8770 off unless he asks.
 
 **Magazine worker resume:** Mag 2.0 review via GitHub raw `Magazine_2.0/Pages/*_2.0.jpg` (display side). Do not restart 8769 unless he wants local-only machine viewing. Wait for page notes before rebuilding InDesign.
 
@@ -216,7 +216,7 @@ Start `python -m http.server 8765` in the project root, then open `http://127.0.
 `python -m http.server 8765` in project root → `http://127.0.0.1:8765/film/storyboard-redesign/display.html?v=1`. Leave 8766, 8768, 8769, and 8770 off unless he asks. Shot 06 still is next only after storyboard notes (or if he asks for it first).
 
 **Exhibition website resume (if he asks that track):**  
-Same 8765 server → `http://127.0.0.1:8765/`. Last change: About Showcase crown poster. Also current: Magazine 3.0 on artwork 05, Gallery clothing hoodie + poster, Contact View Artworks, About QR labels without Download. Nav: Welcome, About, Philosophy, Artist, Gallery, Experience, Contact. Do not overwrite shop `about.html`. Leave uncommitted local churn alone unless he asks to sync it.
+Same 8765 server → `http://127.0.0.1:8765/`. Last change: artwork 06 Animation Storyboard. Also current: Magazine 3.0 on artwork 05, About Showcase crown poster, Gallery clothing hoodie + poster, Contact View Artworks, About QR labels without Download. Nav: Welcome, About, Philosophy, Artist, Gallery, Experience, Contact. Do not overwrite shop `about.html`. Do not recreate or redesign the official storyboard or character files. Leave uncommitted local churn alone unless he asks to sync it.
 
 Graffiti Wall stays the original plate (no ¿?). Fist still matches Wall layout/type with fist + ¿? under/past RELENT.
 
