@@ -1,0 +1,68 @@
+[
+  {
+    "shot": "07",
+    "figure_px": 12121,
+    "holes_px": 0,
+    "open_cavities_px": 115,
+    "rest_vs_plate_inside": 319,
+    "rest_vs_bg_outside": 0,
+    "rest_vs_plate_full": 353,
+    "uncovered_hold_px": 351,
+    "rest_vs_plate_max_inside": 57
+  },
+  {
+    "shot": "08",
+    "figure_px": 344098,
+    "holes_px": 55908,
+    "open_cavities_px": 56275,
+    "rest_vs_plate_inside": 8841,
+    "rest_vs_bg_outside": 0,
+    "rest_vs_plate_full": 11280,
+    "uncovered_hold_px": 11271,
+    "rest_vs_plate_max_inside": 57
+  },
+  {
+    "shot": "09",
+    "figure_px": 683773,
+    "holes_px": 53437,
+    "open_cavities_px": 55223,
+    "rest_vs_plate_inside": 27699,
+    "rest_vs_bg_outside": 0,
+    "rest_vs_plate_full": 49239,
+    "uncovered_hold_px": 49228,
+    "rest_vs_plate_max_inside": 57
+  },
+  {
+    "shot": "10",
+    "figure_px": 787130,
+    "holes_px": 83,
+    "open_cavities_px": 702,
+    "rest_vs_plate_inside": 0,
+    "rest_vs_bg_outside": 0,
+    "rest_vs_plate_full": 12183,
+    "uncovered_hold_px": 12174,
+    "rest_vs_plate_max_inside": 0
+  },
+  {
+    "shot": "11",
+    "figure_px": 1577612,
+    "holes_px": 0,
+    "open_cavities_px": 6,
+    "rest_vs_plate_inside": 0,
+    "rest_vs_bg_outside": 0,
+    "rest_vs_plate_full": 0,
+    "uncovered_hold_px": 0,
+    "rest_vs_plate_max_inside": 0
+  },
+  {
+    "shot": "12",
+    "figure_px": 235253,
+    "holes_px": 13589,
+    "open_cavities_px": 14501,
+    "rest_vs_plate_inside": 5639,
+    "rest_vs_bg_outside": 0,
+    "rest_vs_plate_full": 58530,
+    "uncovered_hold_px": 58530,
+    "rest_vs_plate_max_inside": 158
+  }
+]

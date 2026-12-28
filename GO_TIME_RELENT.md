@@ -1,5 +1,20 @@
 # Relent_Go_Time / Go_Time_Relent
 
+## Current checkpoint — Batch 2 paused Sunday, Dec 27, 2026, 11:20 PM ET
+
+This section supersedes the earlier Batch 2 status below. Lovejoy asked to save changes and close the background terminal, and will continue later. Resume from here; do not restart the project.
+
+- Lovejoy visually approved the six warehouse backgrounds for Shots 07–12 from `RELENT_Batch02_backgrounds_review.zip`. They are stored in `film/production/08-batch02/assets/backgrounds_approved_review/RELENT_Batch02_backgrounds_review/` and copied into `film/production/08-batch02/assets/layered_approved/`. Use these as the background foundation. Do not repeat background reconstruction experiments.
+- Preserve original locked plates, previous checkpoints (`layered_v2`, `_rebuild`, `_prev_polish`, `layered_v51`), and existing After Effects projects, including `film/production/08-batch02/ae/RELENT_Batch02.aep`. Save the updated animation to a new After Effects project.
+- The current character and prop layers in `film/production/08-batch02/assets/layered_approved/` are **unverified drafts** built by `build_layered_approved_solid.py`. Visual inspection found leftover warehouse architecture, incomplete silhouettes, and poorly separated parts. Shot 08 retains shelf and floor fragments; Shot 09 has an incomplete front leg and carton; Shot 10's scanner and carton include extra pieces; Shot 11 includes the wall, clock, and table and has a rectangular head cut; Shot 12 retains a fringe and floor fragments around the feet. The later prototype images `review/approved_layer_qa/inspect/proto-*.jpg` are diagnostic only and also have defects.
+- Next: repair and verify character layer separation, solid silhouettes, joint connections, contact shadows, and rest-composite accuracy. Only after those checks pass, animate Shots 07–12 in Adobe After Effects, reusing the v22 walk rig and preserving Concept B / `animation_hero` and the RELENT graphic-novel style. Assemble the final film in Adobe Premiere.
+- `render_batch2_v2.py` and `ae/Batch02_v2_build.jsx` still point to `assets/layered_v2/`. The v2 After Effects builder does not include all six shots; use a separate new project for the updated animation.
+- Deliver the updated Batch 2 MP4, contact sheet, individual shot renders, and editable After Effects project. Provide regular progress reports with remaining tasks, technical problems, and estimated completion time.
+- Stop for Lovejoy's visual approval before starting Batch 3. All other project tracks remain parked.
+- No Python, ffmpeg, or After Effects background process was running at this pause. Photoshop was left open.
+
+## Earlier checkpoint
+
 Saved Friday, Dec 25, 2026, 2:16 AM (America/New_York). Lovejoy asked to pause Batch 2, save changes, close the background terminal, and continue tomorrow. Resume with `Relent_Go_Time` or `Go_Time_Relent`. Preview servers on 8765, 8766, 8768, 8769, and 8770 are stopped. No Python, ffmpeg, or After Effects process was left running. Photoshop and InDesign windows were left open.
 
 This stop: Gallery artwork **06 — Animation Storyboard** is on view. The official sheet and character design are the artworks. Viewer: zoom, pan, section steps, fullscreen. About the Storyboard, The Story, and Character Design & Development sit on the same page. Originals: `images/storyboard/relent-animated-story-board.png` (10800×8190) and `images/storyboard/relent-animated-main-character.png` (2431×7200). Do not recreate, crop, or redesign those files. Background `python -m http.server 8765` is closed.
