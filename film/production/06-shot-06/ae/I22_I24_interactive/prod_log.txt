@@ -1,0 +1,94 @@
+# RELENT I22–I24 interactive production log
+[Wed Dec 16 2026 22:01:05 GMT-0500] P01 START
+[Wed Dec 16 2026 22:01:05 GMT-0500] P01 newProject OK
+[Wed Dec 16 2026 22:01:05 GMT-0500] P01 imported arm 501x770 leg 482x1044
+[Wed Dec 16 2026 22:01:06 GMT-0500] P01 saved C:\Users\LJ Chirombo\Development\RELENT Senior Showcase\film\production\06-shot-06\ae\I22_I24_interactive\RELENT_I22_I24_Articulation.aep
+[Wed Dec 16 2026 22:01:06 GMT-0500] P01 PASS
+[Wed Dec 16 2026 22:01:19 GMT-0500] P02 START arm articulation
+[Wed Dec 16 2026 22:01:19 GMT-0500] P02 transparency check comp OK
+[Wed Dec 16 2026 22:01:19 GMT-0500] P02 shoulder anchor set
+[Wed Dec 16 2026 22:01:19 GMT-0500] P02 ELBOW_Bend added
+[Wed Dec 16 2026 22:01:19 GMT-0500] P02 WRIST_Bend added
+[Wed Dec 16 2026 22:01:20 GMT-0500] P02 FAIL ReferenceError: Object is invalid
+[Wed Dec 16 2026 22:01:33 GMT-0500] P03 START leg articulation
+[Wed Dec 16 2026 22:01:33 GMT-0500] P03 hip anchor set
+[Wed Dec 16 2026 22:01:33 GMT-0500] P03 KNEE_Bend + ANKLE_Bend added
+[Wed Dec 16 2026 22:01:34 GMT-0500] P03 FAIL Error: After Effects error: Can not add a property with name “ADBE Shape Group” to this PropertyGroup.
+[Wed Dec 16 2026 22:01:48 GMT-0500] P04 START render frames
+[Wed Dec 16 2026 22:01:48 GMT-0500] P04 queued 15 items
+[Wed Dec 16 2026 22:01:50 GMT-0500] P04 render complete
+[Wed Dec 16 2026 22:01:51 GMT-0500] P04 PASS
+[Wed Dec 16 2026 22:02:28 GMT-0500] P02b START
+[Wed Dec 16 2026 22:02:28 GMT-0500] removed comp I23_ARM_ARTICULATION
+[Wed Dec 16 2026 22:02:28 GMT-0500] removed comp I22_ARM_TRANSPARENCY_GRID
+[Wed Dec 16 2026 22:02:28 GMT-0500] P02b grid comp
+[Wed Dec 16 2026 22:02:28 GMT-0500] P02b effects added
+[Wed Dec 16 2026 22:02:28 GMT-0500] elbow named SE fail: ReferenceError: Object is invalid
+[Wed Dec 16 2026 22:02:28 GMT-0500] elbow index SE fail: ReferenceError: Object is invalid
+[Wed Dec 16 2026 22:02:28 GMT-0500] P02b FAIL ReferenceError: Object is invalid
+[Wed Dec 16 2026 22:02:44 GMT-0500] P03b START
+[Wed Dec 16 2026 22:02:44 GMT-0500] knee SE ReferenceError: Object is invalid
+[Wed Dec 16 2026 22:02:44 GMT-0500] P03b effects OK
+[Wed Dec 16 2026 22:02:44 GMT-0500] P03b ground solid OK
+[Wed Dec 16 2026 22:02:44 GMT-0500] P03b FAIL ReferenceError: Object is invalid
+[Wed Dec 16 2026 22:03:00 GMT-0500] P04 START render frames
+[Wed Dec 16 2026 22:03:00 GMT-0500] P04 queued 15 items
+[Wed Dec 16 2026 22:03:01 GMT-0500] P04 render complete
+[Wed Dec 16 2026 22:03:02 GMT-0500] P04 PASS
+[Wed Dec 16 2026 22:03:44 GMT-0500] P05 START null joint rigs
+[Wed Dec 16 2026 22:03:44 GMT-0500] P05 segments imported
+[Wed Dec 16 2026 22:03:44 GMT-0500] P05 grid OK
+[Wed Dec 16 2026 22:03:44 GMT-0500] P05 arm nulls parented
+[Wed Dec 16 2026 22:03:44 GMT-0500] P05 arm layers parented to joints
+[Wed Dec 16 2026 22:03:44 GMT-0500] P05 arm keys OK
+[Wed Dec 16 2026 22:03:44 GMT-0500] P05 leg layers parented
+[Wed Dec 16 2026 22:03:44 GMT-0500] P05 leg keys OK
+[Wed Dec 16 2026 22:03:45 GMT-0500] P05 PASS
+[Wed Dec 16 2026 22:04:05 GMT-0500] P04 START render frames
+[Wed Dec 16 2026 22:04:05 GMT-0500] P04 queued 15 items
+[Wed Dec 16 2026 22:04:06 GMT-0500] P04 render complete
+[Wed Dec 16 2026 22:04:06 GMT-0500] P04 PASS
+[Wed Dec 16 2026 22:08:18 GMT-0500] P04b START
+[Wed Dec 16 2026 22:08:18 GMT-0500] renderStill I23_ARM_ARTICULATION t=0 -> arm_neutral
+[Wed Dec 16 2026 22:08:18 GMT-0500] renderStill I23_ARM_ARTICULATION t=0.79166666666667 -> arm_shoulder_fwd
+[Wed Dec 16 2026 22:08:19 GMT-0500] renderStill I23_ARM_ARTICULATION t=1.58333333333333 -> arm_shoulder_back
+[Wed Dec 16 2026 22:08:19 GMT-0500] renderStill I23_ARM_ARTICULATION t=2.20833333333333 -> arm_elbow_30
+[Wed Dec 16 2026 22:08:19 GMT-0500] renderStill I23_ARM_ARTICULATION t=2.79166666666667 -> arm_elbow_60
+[Wed Dec 16 2026 22:08:19 GMT-0500] renderStill I23_ARM_ARTICULATION t=3.41666666666667 -> arm_elbow_90
+[Wed Dec 16 2026 22:08:20 GMT-0500] renderStill I23_ARM_ARTICULATION t=4 -> arm_wrist
+[Wed Dec 16 2026 22:08:20 GMT-0500] renderStill I24_LEG_ARTICULATION t=0 -> leg_neutral
+[Wed Dec 16 2026 22:08:20 GMT-0500] renderStill I24_LEG_ARTICULATION t=0.79166666666667 -> leg_hip_fwd
+[Wed Dec 16 2026 22:08:20 GMT-0500] renderStill I24_LEG_ARTICULATION t=1.58333333333333 -> leg_hip_back
+[Wed Dec 16 2026 22:08:20 GMT-0500] renderStill I24_LEG_ARTICULATION t=2.20833333333333 -> leg_knee_45
+[Wed Dec 16 2026 22:08:21 GMT-0500] renderStill I24_LEG_ARTICULATION t=2.91666666666667 -> leg_knee_90
+[Wed Dec 16 2026 22:08:21 GMT-0500] renderStill I24_LEG_ARTICULATION t=3.5 -> leg_heel
+[Wed Dec 16 2026 22:08:21 GMT-0500] renderStill I24_LEG_ARTICULATION t=4.08333333333333 -> leg_toe
+[Wed Dec 16 2026 22:08:21 GMT-0500] renderStill I22_ARM_TRANSPARENCY_GRID t=0 -> arm_alpha_grid
+[Wed Dec 16 2026 22:08:22 GMT-0500] P04b PASS
+[Wed Dec 16 2026 22:09:03 GMT-0500] FOCUS arm ELBOW_90
+[Wed Dec 16 2026 22:09:12 GMT-0500] FOCUS leg KNEE_90
+[Wed Dec 16 2026 22:10:31 GMT-0500] P07 START aligned rigs
+[Wed Dec 16 2026 22:10:31 GMT-0500] P07 arm layers aligned
+[Wed Dec 16 2026 22:10:31 GMT-0500] P07 arm FK parented
+[Wed Dec 16 2026 22:10:31 GMT-0500] P07 arm keys OK
+[Wed Dec 16 2026 22:10:31 GMT-0500] P07 leg keys OK
+[Wed Dec 16 2026 22:10:32 GMT-0500] P07 PASS
+[Wed Dec 16 2026 22:10:49 GMT-0500] P04b START
+[Wed Dec 16 2026 22:10:50 GMT-0500] renderStill I23_ARM_ARTICULATION t=0 -> arm_neutral
+[Wed Dec 16 2026 22:10:50 GMT-0500] renderStill I23_ARM_ARTICULATION t=0.79166666666667 -> arm_shoulder_fwd
+[Wed Dec 16 2026 22:10:50 GMT-0500] renderStill I23_ARM_ARTICULATION t=1.58333333333333 -> arm_shoulder_back
+[Wed Dec 16 2026 22:10:50 GMT-0500] renderStill I23_ARM_ARTICULATION t=2.20833333333333 -> arm_elbow_30
+[Wed Dec 16 2026 22:10:50 GMT-0500] renderStill I23_ARM_ARTICULATION t=2.79166666666667 -> arm_elbow_60
+[Wed Dec 16 2026 22:10:51 GMT-0500] renderStill I23_ARM_ARTICULATION t=3.41666666666667 -> arm_elbow_90
+[Wed Dec 16 2026 22:10:51 GMT-0500] renderStill I23_ARM_ARTICULATION t=4 -> arm_wrist
+[Wed Dec 16 2026 22:10:51 GMT-0500] renderStill I24_LEG_ARTICULATION t=0 -> leg_neutral
+[Wed Dec 16 2026 22:10:51 GMT-0500] renderStill I24_LEG_ARTICULATION t=0.79166666666667 -> leg_hip_fwd
+[Wed Dec 16 2026 22:10:52 GMT-0500] renderStill I24_LEG_ARTICULATION t=1.58333333333333 -> leg_hip_back
+[Wed Dec 16 2026 22:10:52 GMT-0500] renderStill I24_LEG_ARTICULATION t=2.20833333333333 -> leg_knee_45
+[Wed Dec 16 2026 22:10:52 GMT-0500] renderStill I24_LEG_ARTICULATION t=2.91666666666667 -> leg_knee_90
+[Wed Dec 16 2026 22:10:52 GMT-0500] renderStill I24_LEG_ARTICULATION t=3.5 -> leg_heel
+[Wed Dec 16 2026 22:10:53 GMT-0500] renderStill I24_LEG_ARTICULATION t=4.08333333333333 -> leg_toe
+[Wed Dec 16 2026 22:10:53 GMT-0500] renderStill I22_ARM_TRANSPARENCY_GRID t=0 -> arm_alpha_grid
+[Wed Dec 16 2026 22:10:53 GMT-0500] P04b PASS
+[Wed Dec 16 2026 22:11:30 GMT-0500] FOCUS arm ELBOW_90
+[Wed Dec 16 2026 22:11:38 GMT-0500] FOCUS leg KNEE_90

@@ -1,0 +1,40 @@
+﻿[(host) 12/16/2026 21:35:11] R1 PASS — AE interactive Untitled Project stable PID=40772
+[Wed Dec 16 2026 21:35:13 GMT-0500] R2_01 START — ExtendScript log-only test
+[Wed Dec 16 2026 21:35:13 GMT-0500] R2_01 AE version probe: 26.5.4x3
+[Wed Dec 16 2026 21:35:13 GMT-0500] R2_01 project file: (untitled/unsaved)
+[Wed Dec 16 2026 21:35:13 GMT-0500] R2_01 PASS
+[Wed Dec 16 2026 21:35:31 GMT-0500] R2_02 START — scratch project save
+[Wed Dec 16 2026 21:35:31 GMT-0500] R2_02 current project OK (not production): (untitled)
+[Wed Dec 16 2026 21:35:31 GMT-0500] R2_02 beginSuppressDialogs OK
+[Wed Dec 16 2026 21:35:31 GMT-0500] R2_02 closed prior untitled project
+[Wed Dec 16 2026 21:35:32 GMT-0500] R2_02 newProject OK
+[Wed Dec 16 2026 21:35:32 GMT-0500] R2_02 saved scratch: C:\Users\LJ Chirombo\Development\RELENT Senior Showcase\film\production\06-shot-06\ae\recovery_I22\scratch\RELENT_recovery_scratch.aep exists=true
+[Wed Dec 16 2026 21:35:32 GMT-0500] R2_02 PASS
+[Wed Dec 16 2026 21:35:45 GMT-0500] R2_03 START — reopen scratch
+[Wed Dec 16 2026 21:35:45 GMT-0500] R2_03 closed current project
+[Wed Dec 16 2026 21:35:45 GMT-0500] R2_03 opening: C:\Users\LJ Chirombo\Development\RELENT Senior Showcase\film\production\06-shot-06\ae\recovery_I22\scratch\RELENT_recovery_scratch.aep
+[Wed Dec 16 2026 21:35:45 GMT-0500] R2_03 open returned: ok
+[Wed Dec 16 2026 21:35:45 GMT-0500] R2_03 active file: C:\Users\LJ Chirombo\Development\RELENT Senior Showcase\film\production\06-shot-06\ae\recovery_I22\scratch\RELENT_recovery_scratch.aep
+[Wed Dec 16 2026 21:35:45 GMT-0500] R2_03 numItems=0
+[Wed Dec 16 2026 21:35:45 GMT-0500] R2_03 PASS
+[Wed Dec 16 2026 21:36:09 GMT-0500] R3_01 START — arm import + rotation/position keyframes
+[Wed Dec 16 2026 21:36:09 GMT-0500] R3_01 project: C:\Users\LJ Chirombo\Development\RELENT Senior Showcase\film\production\06-shot-06\ae\recovery_I22\scratch\RELENT_recovery_scratch.aep
+[Wed Dec 16 2026 21:36:09 GMT-0500] R3_01 importing: C:\Users\LJ Chirombo\Development\RELENT Senior Showcase\film\production\06-shot-06\layers\character_I22_I24\arm_neutral_source.png
+[Wed Dec 16 2026 21:36:09 GMT-0500] R3_01 imported w=570 h=770
+[Wed Dec 16 2026 21:36:09 GMT-0500] R3_01 comp created: RECOVERY_ARM_BASIC
+[Wed Dec 16 2026 21:36:09 GMT-0500] R3_01 layer placed
+[Wed Dec 16 2026 21:36:10 GMT-0500] R3_01 rotation+position keyframes set
+[Wed Dec 16 2026 21:36:10 GMT-0500] R3_01 openInViewer OK
+[Wed Dec 16 2026 21:36:10 GMT-0500] R3_01 saved scratch after arm keyframes
+[Wed Dec 16 2026 21:36:10 GMT-0500] R3_01 PASS
+[Wed Dec 16 2026 21:36:26 GMT-0500] R3_02 START — CC Bend It separate test
+[Wed Dec 16 2026 21:36:26 GMT-0500] R3_02 bend comp + layer ready
+[Wed Dec 16 2026 21:36:27 GMT-0500] R3_02 CC Bend It added: CC Bend It / CC Bend It
+[Wed Dec 16 2026 21:36:27 GMT-0500] R3_02 Start/End set
+[Wed Dec 16 2026 21:36:27 GMT-0500] R3_02 Bend keyframes set
+[Wed Dec 16 2026 21:36:27 GMT-0500] R3_02 openInViewer OK
+[Wed Dec 16 2026 21:36:27 GMT-0500] R3_02 saved scratch after Bend It
+[Wed Dec 16 2026 21:36:27 GMT-0500] R3_02 PASS
+[Wed Dec 16 2026 21:36:43 GMT-0500] R3_FOCUS PASS time=1.0 on RECOVERY_ARM_BASIC
+[Wed Dec 16 2026 21:36:43 GMT-0500] R3_FOCUS saved
+[(host) 2026-12-16T21:37:17.4544227-05:00] RECOVERY 1-3 COMPLETE — awaiting Lovejoy approval. Build_I22_I24_Puppet.jsx NOT run. Production AEPs untouched.

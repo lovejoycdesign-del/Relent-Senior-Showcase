@@ -1,0 +1,4 @@
+ARM shoulder=[109, 57] elbow=[97, 235] wrist=[127, 415] elbow_r=54 wrist_r=32
+LEG hip=[107, 69] knee=[103, 229] ankle=[95, 446] sole_y=530 knee_r=51 ankle_r=41
+ARM_SIZE 214 550
+LEG_SIZE 259 568

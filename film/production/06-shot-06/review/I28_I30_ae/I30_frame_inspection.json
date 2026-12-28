@@ -1,0 +1,1902 @@
+{
+  "arm": [
+    {
+      "frame": "arm_0000.png",
+      "parts": 1,
+      "cream": 9889
+    },
+    {
+      "frame": "arm_0001.png",
+      "parts": 1,
+      "cream": 9828
+    },
+    {
+      "frame": "arm_0002.png",
+      "parts": 1,
+      "cream": 9863
+    },
+    {
+      "frame": "arm_0003.png",
+      "parts": 1,
+      "cream": 9823
+    },
+    {
+      "frame": "arm_0004.png",
+      "parts": 1,
+      "cream": 9820
+    },
+    {
+      "frame": "arm_0005.png",
+      "parts": 1,
+      "cream": 9807
+    },
+    {
+      "frame": "arm_0006.png",
+      "parts": 1,
+      "cream": 9816
+    },
+    {
+      "frame": "arm_0007.png",
+      "parts": 1,
+      "cream": 9815
+    },
+    {
+      "frame": "arm_0008.png",
+      "parts": 1,
+      "cream": 9811
+    },
+    {
+      "frame": "arm_0009.png",
+      "parts": 1,
+      "cream": 9829
+    },
+    {
+      "frame": "arm_0010.png",
+      "parts": 1,
+      "cream": 9816
+    },
+    {
+      "frame": "arm_0011.png",
+      "parts": 1,
+      "cream": 9818
+    },
+    {
+      "frame": "arm_0012.png",
+      "parts": 1,
+      "cream": 9838
+    },
+    {
+      "frame": "arm_0013.png",
+      "parts": 1,
+      "cream": 9817
+    },
+    {
+      "frame": "arm_0014.png",
+      "parts": 1,
+      "cream": 9788
+    },
+    {
+      "frame": "arm_0015.png",
+      "parts": 1,
+      "cream": 9804
+    },
+    {
+      "frame": "arm_0016.png",
+      "parts": 1,
+      "cream": 9821
+    },
+    {
+      "frame": "arm_0017.png",
+      "parts": 1,
+      "cream": 9825
+    },
+    {
+      "frame": "arm_0018.png",
+      "parts": 1,
+      "cream": 9826
+    },
+    {
+      "frame": "arm_0019.png",
+      "parts": 1,
+      "cream": 9825
+    },
+    {
+      "frame": "arm_0020.png",
+      "parts": 1,
+      "cream": 9796
+    },
+    {
+      "frame": "arm_0021.png",
+      "parts": 1,
+      "cream": 9832
+    },
+    {
+      "frame": "arm_0022.png",
+      "parts": 1,
+      "cream": 9842
+    },
+    {
+      "frame": "arm_0023.png",
+      "parts": 1,
+      "cream": 9823
+    },
+    {
+      "frame": "arm_0024.png",
+      "parts": 1,
+      "cream": 9793
+    },
+    {
+      "frame": "arm_0025.png",
+      "parts": 1,
+      "cream": 9800
+    },
+    {
+      "frame": "arm_0026.png",
+      "parts": 1,
+      "cream": 9838
+    },
+    {
+      "frame": "arm_0027.png",
+      "parts": 1,
+      "cream": 9823
+    },
+    {
+      "frame": "arm_0028.png",
+      "parts": 1,
+      "cream": 9807
+    },
+    {
+      "frame": "arm_0029.png",
+      "parts": 1,
+      "cream": 9819
+    },
+    {
+      "frame": "arm_0030.png",
+      "parts": 1,
+      "cream": 9815
+    },
+    {
+      "frame": "arm_0031.png",
+      "parts": 1,
+      "cream": 9811
+    },
+    {
+      "frame": "arm_0032.png",
+      "parts": 1,
+      "cream": 9823
+    },
+    {
+      "frame": "arm_0033.png",
+      "parts": 1,
+      "cream": 9843
+    },
+    {
+      "frame": "arm_0034.png",
+      "parts": 1,
+      "cream": 9821
+    },
+    {
+      "frame": "arm_0035.png",
+      "parts": 1,
+      "cream": 9812
+    },
+    {
+      "frame": "arm_0036.png",
+      "parts": 1,
+      "cream": 9840
+    },
+    {
+      "frame": "arm_0037.png",
+      "parts": 1,
+      "cream": 9830
+    },
+    {
+      "frame": "arm_0038.png",
+      "parts": 1,
+      "cream": 9817
+    },
+    {
+      "frame": "arm_0039.png",
+      "parts": 1,
+      "cream": 9841
+    },
+    {
+      "frame": "arm_0040.png",
+      "parts": 1,
+      "cream": 9825
+    },
+    {
+      "frame": "arm_0041.png",
+      "parts": 1,
+      "cream": 7964
+    },
+    {
+      "frame": "arm_0042.png",
+      "parts": 1,
+      "cream": 8006
+    },
+    {
+      "frame": "arm_0043.png",
+      "parts": 1,
+      "cream": 8017
+    },
+    {
+      "frame": "arm_0044.png",
+      "parts": 1,
+      "cream": 8050
+    },
+    {
+      "frame": "arm_0045.png",
+      "parts": 1,
+      "cream": 8068
+    },
+    {
+      "frame": "arm_0046.png",
+      "parts": 1,
+      "cream": 8092
+    },
+    {
+      "frame": "arm_0047.png",
+      "parts": 1,
+      "cream": 8112
+    },
+    {
+      "frame": "arm_0048.png",
+      "parts": 1,
+      "cream": 8111
+    },
+    {
+      "frame": "arm_0049.png",
+      "parts": 1,
+      "cream": 8114
+    },
+    {
+      "frame": "arm_0050.png",
+      "parts": 1,
+      "cream": 8130
+    },
+    {
+      "frame": "arm_0051.png",
+      "parts": 1,
+      "cream": 8456
+    },
+    {
+      "frame": "arm_0052.png",
+      "parts": 1,
+      "cream": 8469
+    },
+    {
+      "frame": "arm_0053.png",
+      "parts": 1,
+      "cream": 8538
+    },
+    {
+      "frame": "arm_0054.png",
+      "parts": 1,
+      "cream": 8602
+    },
+    {
+      "frame": "arm_0055.png",
+      "parts": 1,
+      "cream": 8517
+    },
+    {
+      "frame": "arm_0056.png",
+      "parts": 1,
+      "cream": 8527
+    },
+    {
+      "frame": "arm_0057.png",
+      "parts": 1,
+      "cream": 8565
+    },
+    {
+      "frame": "arm_0058.png",
+      "parts": 1,
+      "cream": 8576
+    },
+    {
+      "frame": "arm_0059.png",
+      "parts": 1,
+      "cream": 8637
+    },
+    {
+      "frame": "arm_0060.png",
+      "parts": 1,
+      "cream": 8633
+    },
+    {
+      "frame": "arm_0061.png",
+      "parts": 1,
+      "cream": 8637
+    },
+    {
+      "frame": "arm_0062.png",
+      "parts": 1,
+      "cream": 8638
+    },
+    {
+      "frame": "arm_0063.png",
+      "parts": 1,
+      "cream": 8675
+    },
+    {
+      "frame": "arm_0064.png",
+      "parts": 1,
+      "cream": 8646
+    },
+    {
+      "frame": "arm_0065.png",
+      "parts": 1,
+      "cream": 8637
+    },
+    {
+      "frame": "arm_0066.png",
+      "parts": 1,
+      "cream": 8625
+    },
+    {
+      "frame": "arm_0067.png",
+      "parts": 1,
+      "cream": 8706
+    },
+    {
+      "frame": "arm_0068.png",
+      "parts": 1,
+      "cream": 8688
+    },
+    {
+      "frame": "arm_0069.png",
+      "parts": 1,
+      "cream": 8700
+    },
+    {
+      "frame": "arm_0070.png",
+      "parts": 1,
+      "cream": 8684
+    },
+    {
+      "frame": "arm_0071.png",
+      "parts": 1,
+      "cream": 8720
+    },
+    {
+      "frame": "arm_0072.png",
+      "parts": 1,
+      "cream": 8689
+    },
+    {
+      "frame": "arm_0073.png",
+      "parts": 1,
+      "cream": 8677
+    },
+    {
+      "frame": "arm_0074.png",
+      "parts": 1,
+      "cream": 8707
+    },
+    {
+      "frame": "arm_0075.png",
+      "parts": 1,
+      "cream": 8660
+    },
+    {
+      "frame": "arm_0076.png",
+      "parts": 1,
+      "cream": 8649
+    },
+    {
+      "frame": "arm_0077.png",
+      "parts": 1,
+      "cream": 8674
+    },
+    {
+      "frame": "arm_0078.png",
+      "parts": 1,
+      "cream": 8683
+    },
+    {
+      "frame": "arm_0079.png",
+      "parts": 1,
+      "cream": 8706
+    },
+    {
+      "frame": "arm_0080.png",
+      "parts": 1,
+      "cream": 8681
+    },
+    {
+      "frame": "arm_0081.png",
+      "parts": 1,
+      "cream": 8678
+    },
+    {
+      "frame": "arm_0082.png",
+      "parts": 1,
+      "cream": 8684
+    },
+    {
+      "frame": "arm_0083.png",
+      "parts": 1,
+      "cream": 8698
+    },
+    {
+      "frame": "arm_0084.png",
+      "parts": 1,
+      "cream": 8763
+    },
+    {
+      "frame": "arm_0085.png",
+      "parts": 1,
+      "cream": 8751
+    },
+    {
+      "frame": "arm_0086.png",
+      "parts": 1,
+      "cream": 8772
+    },
+    {
+      "frame": "arm_0087.png",
+      "parts": 1,
+      "cream": 8724
+    },
+    {
+      "frame": "arm_0088.png",
+      "parts": 1,
+      "cream": 8728
+    },
+    {
+      "frame": "arm_0089.png",
+      "parts": 1,
+      "cream": 8750
+    },
+    {
+      "frame": "arm_0090.png",
+      "parts": 1,
+      "cream": 8722
+    },
+    {
+      "frame": "arm_0091.png",
+      "parts": 1,
+      "cream": 8748
+    },
+    {
+      "frame": "arm_0092.png",
+      "parts": 1,
+      "cream": 8721
+    },
+    {
+      "frame": "arm_0093.png",
+      "parts": 1,
+      "cream": 8818
+    },
+    {
+      "frame": "arm_0094.png",
+      "parts": 1,
+      "cream": 8627
+    },
+    {
+      "frame": "arm_0095.png",
+      "parts": 1,
+      "cream": 8627
+    },
+    {
+      "frame": "arm_0096.png",
+      "parts": 1,
+      "cream": 8622
+    },
+    {
+      "frame": "arm_0097.png",
+      "parts": 1,
+      "cream": 8561
+    },
+    {
+      "frame": "arm_0098.png",
+      "parts": 1,
+      "cream": 8527
+    },
+    {
+      "frame": "arm_0099.png",
+      "parts": 1,
+      "cream": 8594
+    },
+    {
+      "frame": "arm_0100.png",
+      "parts": 1,
+      "cream": 8602
+    },
+    {
+      "frame": "arm_0101.png",
+      "parts": 1,
+      "cream": 8525
+    },
+    {
+      "frame": "arm_0102.png",
+      "parts": 1,
+      "cream": 8349
+    },
+    {
+      "frame": "arm_0103.png",
+      "parts": 1,
+      "cream": 8351
+    },
+    {
+      "frame": "arm_0104.png",
+      "parts": 1,
+      "cream": 8173
+    },
+    {
+      "frame": "arm_0105.png",
+      "parts": 1,
+      "cream": 8157
+    },
+    {
+      "frame": "arm_0106.png",
+      "parts": 1,
+      "cream": 8151
+    },
+    {
+      "frame": "arm_0107.png",
+      "parts": 1,
+      "cream": 8138
+    },
+    {
+      "frame": "arm_0108.png",
+      "parts": 1,
+      "cream": 8096
+    },
+    {
+      "frame": "arm_0109.png",
+      "parts": 1,
+      "cream": 8241
+    },
+    {
+      "frame": "arm_0110.png",
+      "parts": 1,
+      "cream": 8062
+    },
+    {
+      "frame": "arm_0111.png",
+      "parts": 1,
+      "cream": 8059
+    },
+    {
+      "frame": "arm_0112.png",
+      "parts": 1,
+      "cream": 8045
+    },
+    {
+      "frame": "arm_0113.png",
+      "parts": 1,
+      "cream": 8015
+    },
+    {
+      "frame": "arm_0114.png",
+      "parts": 1,
+      "cream": 7995
+    },
+    {
+      "frame": "arm_0115.png",
+      "parts": 1,
+      "cream": 8132
+    },
+    {
+      "frame": "arm_0116.png",
+      "parts": 1,
+      "cream": 7968
+    },
+    {
+      "frame": "arm_0117.png",
+      "parts": 1,
+      "cream": 9889
+    },
+    {
+      "frame": "arm_0118.png",
+      "parts": 1,
+      "cream": 9889
+    },
+    {
+      "frame": "arm_0119.png",
+      "parts": 1,
+      "cream": 9889
+    }
+  ],
+  "leg": [
+    {
+      "frame": "leg_0000.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 668,
+      "cream_sole": 3355,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0001.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 667,
+      "cream_sole": 3796,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0002.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 667,
+      "cream_sole": 3801,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0003.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 667,
+      "cream_sole": 3811,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0004.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 667,
+      "cream_sole": 3811,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0005.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 667,
+      "cream_sole": 3797,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0006.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 666,
+      "cream_sole": 3809,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0007.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 667,
+      "cream_sole": 3804,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0008.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 669,
+      "cream_sole": 3826,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0009.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 668,
+      "cream_sole": 3814,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0010.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 668,
+      "cream_sole": 3815,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0011.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 667,
+      "cream_sole": 3807,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0012.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 668,
+      "cream_sole": 3801,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0013.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 667,
+      "cream_sole": 3795,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0014.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 668,
+      "cream_sole": 3783,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0015.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 668,
+      "cream_sole": 3788,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0016.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 667,
+      "cream_sole": 3801,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0017.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 667,
+      "cream_sole": 3807,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0018.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 668,
+      "cream_sole": 3812,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0019.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 668,
+      "cream_sole": 3795,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0020.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 667,
+      "cream_sole": 3805,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0021.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 668,
+      "cream_sole": 3794,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0022.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 668,
+      "cream_sole": 3807,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0023.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 668,
+      "cream_sole": 3801,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0024.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 668,
+      "cream_sole": 3768,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0025.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 666,
+      "cream_sole": 3798,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0026.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 667,
+      "cream_sole": 3787,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0027.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 667,
+      "cream_sole": 3810,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0028.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 668,
+      "cream_sole": 3811,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0029.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 668,
+      "cream_sole": 3819,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0030.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 668,
+      "cream_sole": 3842,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0031.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 668,
+      "cream_sole": 3827,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0032.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 667,
+      "cream_sole": 3844,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0033.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 667,
+      "cream_sole": 3860,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0034.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 668,
+      "cream_sole": 3856,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0035.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 667,
+      "cream_sole": 3842,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0036.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 668,
+      "cream_sole": 3837,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0037.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 668,
+      "cream_sole": 3842,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0038.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 668,
+      "cream_sole": 3844,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0039.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 668,
+      "cream_sole": 3836,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0040.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 668,
+      "cream_sole": 3811,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0041.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 668,
+      "cream_sole": 3812,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0042.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 667,
+      "cream_sole": 3797,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0043.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 667,
+      "cream_sole": 3821,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0044.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 667,
+      "cream_sole": 3819,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0045.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 667,
+      "cream_sole": 3823,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0046.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 667,
+      "cream_sole": 3811,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0047.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 667,
+      "cream_sole": 3813,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0048.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 667,
+      "cream_sole": 3818,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0049.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 667,
+      "cream_sole": 3343,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0050.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 667,
+      "cream_sole": 3776,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0051.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 666,
+      "cream_sole": 3831,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0052.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 668,
+      "cream_sole": 3801,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0053.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 668,
+      "cream_sole": 3825,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0054.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 668,
+      "cream_sole": 3852,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0055.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 668,
+      "cream_sole": 3880,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0056.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 669,
+      "cream_sole": 3897,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0057.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 667,
+      "cream_sole": 3917,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0058.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 667,
+      "cream_sole": 3960,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0059.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 667,
+      "cream_sole": 3948,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0060.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 667,
+      "cream_sole": 3989,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0061.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 667,
+      "cream_sole": 4000,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0062.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 667,
+      "cream_sole": 4026,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0063.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 668,
+      "cream_sole": 4074,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0064.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 667,
+      "cream_sole": 4102,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0065.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 666,
+      "cream_sole": 4146,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0066.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 667,
+      "cream_sole": 4193,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0067.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 668,
+      "cream_sole": 4238,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0068.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 668,
+      "cream_sole": 4274,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0069.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 667,
+      "cream_sole": 4374,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0070.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 667,
+      "cream_sole": 4442,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0071.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 667,
+      "cream_sole": 4491,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0072.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 667,
+      "cream_sole": 4553,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0073.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 668,
+      "cream_sole": 4623,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0074.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 660,
+      "cream_sole": 4587,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0075.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 636,
+      "cream_sole": 4464,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0076.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 624,
+      "cream_sole": 4342,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0077.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 586,
+      "cream_sole": 4247,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0078.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 586,
+      "cream_sole": 4137,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0079.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 585,
+      "cream_sole": 4079,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0080.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 582,
+      "cream_sole": 4006,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0081.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 581,
+      "cream_sole": 3952,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0082.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 583,
+      "cream_sole": 3883,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0083.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 583,
+      "cream_sole": 3856,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0084.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 582,
+      "cream_sole": 3850,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0085.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 582,
+      "cream_sole": 3812,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0086.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 581,
+      "cream_sole": 3875,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0087.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 582,
+      "cream_sole": 3864,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0088.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 582,
+      "cream_sole": 3866,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0089.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 581,
+      "cream_sole": 3877,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0090.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 580,
+      "cream_sole": 3855,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0091.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 583,
+      "cream_sole": 3847,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0092.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 586,
+      "cream_sole": 3864,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0093.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 586,
+      "cream_sole": 3844,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0094.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 601,
+      "cream_sole": 3875,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0095.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 630,
+      "cream_sole": 3871,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0096.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 658,
+      "cream_sole": 3845,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0097.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 665,
+      "cream_sole": 3344,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0098.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 671,
+      "cream_sole": 3821,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0099.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 674,
+      "cream_sole": 3826,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0100.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 677,
+      "cream_sole": 3803,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0101.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 678,
+      "cream_sole": 3799,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0102.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 682,
+      "cream_sole": 3773,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0103.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 684,
+      "cream_sole": 3771,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0104.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 687,
+      "cream_sole": 3765,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0105.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 690,
+      "cream_sole": 3755,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0106.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 693,
+      "cream_sole": 3745,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0107.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 694,
+      "cream_sole": 3727,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0108.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 698,
+      "cream_sole": 3714,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0109.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 698,
+      "cream_sole": 3706,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0110.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 700,
+      "cream_sole": 3698,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0111.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 697,
+      "cream_sole": 3708,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0112.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 699,
+      "cream_sole": 3700,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0113.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 700,
+      "cream_sole": 3725,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0114.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 700,
+      "cream_sole": 3711,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0115.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 700,
+      "cream_sole": 3702,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0116.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 700,
+      "cream_sole": 3707,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0117.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 700,
+      "cream_sole": 3690,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0118.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 698,
+      "cream_sole": 3702,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0119.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 699,
+      "cream_sole": 3719,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0120.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 699,
+      "cream_sole": 3719,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0121.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 701,
+      "cream_sole": 3706,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0122.png",
+      "parts": 1,
+      "sole_y": 635,
+      "ground_gap": 15,
+      "contact_x": 702,
+      "cream_sole": 3627,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0123.png",
+      "parts": 1,
+      "sole_y": 635,
+      "ground_gap": 15,
+      "contact_x": 704,
+      "cream_sole": 3639,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0124.png",
+      "parts": 1,
+      "sole_y": 635,
+      "ground_gap": 15,
+      "contact_x": 707,
+      "cream_sole": 3640,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0125.png",
+      "parts": 1,
+      "sole_y": 635,
+      "ground_gap": 15,
+      "contact_x": 709,
+      "cream_sole": 3655,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0126.png",
+      "parts": 1,
+      "sole_y": 635,
+      "ground_gap": 15,
+      "contact_x": 711,
+      "cream_sole": 3657,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0127.png",
+      "parts": 1,
+      "sole_y": 634,
+      "ground_gap": 16,
+      "contact_x": 712,
+      "cream_sole": 3677,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0128.png",
+      "parts": 1,
+      "sole_y": 635,
+      "ground_gap": 15,
+      "contact_x": 713,
+      "cream_sole": 3717,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0129.png",
+      "parts": 1,
+      "sole_y": 636,
+      "ground_gap": 14,
+      "contact_x": 709,
+      "cream_sole": 3720,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0130.png",
+      "parts": 1,
+      "sole_y": 638,
+      "ground_gap": 12,
+      "contact_x": 701,
+      "cream_sole": 3727,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0131.png",
+      "parts": 1,
+      "sole_y": 640,
+      "ground_gap": 10,
+      "contact_x": 693,
+      "cream_sole": 3736,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0132.png",
+      "parts": 1,
+      "sole_y": 643,
+      "ground_gap": 7,
+      "contact_x": 685,
+      "cream_sole": 3779,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0133.png",
+      "parts": 1,
+      "sole_y": 645,
+      "ground_gap": 5,
+      "contact_x": 676,
+      "cream_sole": 3803,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0134.png",
+      "parts": 1,
+      "sole_y": 647,
+      "ground_gap": 3,
+      "contact_x": 669,
+      "cream_sole": 3803,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0135.png",
+      "parts": 1,
+      "sole_y": 648,
+      "ground_gap": 2,
+      "contact_x": 660,
+      "cream_sole": 3803,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0136.png",
+      "parts": 1,
+      "sole_y": 648,
+      "ground_gap": 2,
+      "contact_x": 653,
+      "cream_sole": 3806,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0137.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 668,
+      "cream_sole": 3355,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0138.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 668,
+      "cream_sole": 3355,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0139.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 668,
+      "cream_sole": 3355,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0140.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 668,
+      "cream_sole": 3355,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0141.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 668,
+      "cream_sole": 3355,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0142.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 668,
+      "cream_sole": 3355,
+      "penetrated": 0
+    },
+    {
+      "frame": "leg_0143.png",
+      "parts": 1,
+      "sole_y": 649,
+      "ground_gap": 1,
+      "contact_x": 668,
+      "cream_sole": 3355,
+      "penetrated": 0
+    }
+  ]
+}

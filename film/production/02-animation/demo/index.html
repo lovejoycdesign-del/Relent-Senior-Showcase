@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>RELENT — Character movement test</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet" />
+  <style>
+    html, body { margin: 0; height: 100%; background: #080808; }
+    body { display: grid; place-items: center; }
+    canvas { width: 100%; height: 100vh; object-fit: contain; background: #080808; }
+  </style>
+</head>
+<body>
+  <canvas id="stage" width="1920" height="1080"></canvas>
+  <script type="module">
+    import {
+      loadRig, drawFront, drawSide, drawSprite,
+      frontIdle, frontWalk, sideWalk, carryPose, reachPose
+    } from "./rig.js?v=20";
+
+    const canvas = document.getElementById("stage");
+    const ctx = canvas.getContext("2d");
+    const GROUND = 980;
+    const BONE = "#E8DDC5";
+    const RED = "#8E2929";
+    const rig = await loadRig();
+
+    const TESTS = [
+      { name: "Front idle", start: 0, end: 4 },
+      { name: "Walk toward camera", start: 4, end: 10 },
+      { name: "Turn to side", start: 10, end: 14 },
+      { name: "Side walk", start: 14, end: 20 },
+      { name: "Lift and carry", start: 20, end: 27 }
+    ];
+    const LOOP = 27;
+
+    function label(name) {
+      ctx.fillStyle = BONE;
+      ctx.font = "64px 'Bebas Neue', sans-serif";
+      ctx.textAlign = "left";
+      ctx.fillText(name, 96, 120);
+      ctx.fillStyle = RED;
+      ctx.fillRect(96, 142, 86, 8);
+    }
+
+    function ground() {
+      ctx.strokeStyle = BONE;
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.moveTo(80, GROUND);
+      ctx.lineTo(1840, GROUND);
+      ctx.stroke();
+    }
+
+    function box(x, y, w, h) {
+      ctx.fillStyle = "#141210";
+      ctx.strokeStyle = BONE;
+      ctx.lineWidth = 5;
+      ctx.fillRect(x, y, w, h);
+      ctx.strokeRect(x, y, w, h);
+      ctx.beginPath();
+      ctx.moveTo(x, y + h * 0.42);
+      ctx.lineTo(x + w, y + h * 0.42);
+      ctx.stroke();
+    }
+
+    function frame(time) {
+      const t = ((time % LOOP) + LOOP) % LOOP;
+      ctx.fillStyle = "#080808";
+      ctx.fillRect(0, 0, 1920, 1080);
+      ground();
+      const test = TESTS.find((item) => t >= item.start && t < item.end) || TESTS[0];
+      label(test.name);
+
+      if (t < 4) {
+        drawFront(ctx, rig, 820, GROUND, 1.2, frontIdle(t));
+      } else if (t < 10) {
+        const u = (t - 4) / 6;
+        const phase = (t - 4) * 0.9;
+        drawFront(ctx, rig, 820, GROUND, 1.05 + u * 0.28, frontWalk(phase, t));
+      } else if (t < 14) {
+        const u = (t - 10) / 4;
+        const bob = Math.sin(t * 1.4) * -3;
+        const hold = (image, x) => drawSprite(ctx, image, x, GROUND, 1.2, 1, bob);
+        if (u < 0.3) hold(rig.front.sprite, 820);
+        else if (u < 0.48) {
+          const fade = (u - 0.3) / 0.18;
+          drawSprite(ctx, rig.front.sprite, 820, GROUND, 1.2, 1 - fade, bob);
+          drawSprite(ctx, rig.three, 812, GROUND, 1.2, fade, bob);
+        } else if (u < 0.7) hold(rig.three, 812);
+        else if (u < 0.88) {
+          const fade = (u - 0.7) / 0.18;
+          drawSprite(ctx, rig.three, 812, GROUND, 1.2, 1 - fade, bob);
+          drawSprite(ctx, rig.side.sprite, 848, GROUND, 1.2, fade, bob);
+        } else hold(rig.side.sprite, 848);
+      } else if (t < 20) {
+        const u = (t - 14) / 6;
+        const phase = (t - 14) * 1.15;
+        drawSide(ctx, rig, 280 + u * 980, GROUND, 1.2, sideWalk(phase));
+      } else {
+        const u = (t - 20) / 7;
+        const down = reachPose(1);
+        const up = carryPose();
+        const mix = (a, b, t) => {
+          const pose = {};
+          new Set([...Object.keys(a), ...Object.keys(b)]).forEach((key) => {
+            pose[key] = (a[key] || 0) * (1 - t) + (b[key] || 0) * t;
+          });
+          return pose;
+        };
+        if (u < 0.34) {
+          const bend = u / 0.34;
+          drawSide(ctx, rig, 700, GROUND, 1.2, reachPose(bend));
+          box(820, GROUND - 140, 140, 100);
+        } else if (u < 0.62) {
+          const lift = (u - 0.34) / 0.28;
+          drawSide(ctx, rig, 700, GROUND, 1.2, mix(down, up, lift));
+          box(820 - lift * 10, GROUND - 140 - lift * 250, 140, 100);
+        } else {
+          const step = (u - 0.62) / 0.38;
+          const pose = { ...sideWalk((t - 20) * 0.7), arm: up.arm, elbow: up.elbow, hand: up.hand, lean: -0.04 };
+          const x = 700 + step * 520;
+          drawSide(ctx, rig, x, GROUND, 1.2, pose);
+          box(x + 130, GROUND - 460 + (pose.bob || 0), 150, 110);
+        }
+      }
+    }
+
+    let time = 0;
+    let playing = true;
+    let last = performance.now();
+    const params = new URLSearchParams(location.search);
+    if (params.has("t")) time = parseFloat(params.get("t")) || 0;
+
+    function tick(now) {
+      const dt = Math.min(0.05, (now - last) / 1000);
+      last = now;
+      if (playing) time += dt;
+      frame(time);
+      requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+
+    window.RELENT = {
+      seek(next) { time = Math.max(0, next); playing = false; frame(time); },
+      play() { playing = true; last = performance.now(); },
+      pause() { playing = false; },
+      time() { return time; }
+    };
+    addEventListener("keydown", (event) => {
+      if (event.code === "Space") {
+        playing = !playing;
+        last = performance.now();
+        event.preventDefault();
+      }
+      const index = Number(event.key) - 1;
+      if (TESTS[index]) {
+        time = TESTS[index].start;
+        frame(time);
+      }
+    });
+  </script>
+</body>
+</html>

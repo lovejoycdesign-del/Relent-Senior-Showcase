@@ -1,84 +1,135 @@
 ﻿<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Relent Clothing</title>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RELENT — Senior Thesis Exhibition</title>
+  <meta name="description" content="RELENT is a senior thesis multimedia exhibition by Lovejoy Chirombo. More than clothes. It's a standard. An exploration of identity, acceptance, and personal growth." />
+  <meta name="author" content="Lovejoy Chirombo" />
+  <meta name="theme-color" content="#080808" />
+  <meta property="og:title" content="RELENT — Senior Thesis Exhibition" />
+  <meta property="og:description" content="An exploration of identity, acceptance, personal growth, and the experiences that shape who we become." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="images/exhibition/poster-standard.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css" />
-  <link rel="icon" href="images/logo.jpg" />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@0,500;1,500;1,600&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/exhibition.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CreativeWork",
+    "name": "RELENT",
+    "headline": "More than clothes. It's a standard.",
+    "creator": { "@type": "Person", "name": "Lovejoy Chirombo" },
+    "about": "Identity, acceptance, personal growth, and the experiences that shape a person.",
+    "educationalUse": "Senior thesis exhibition"
+  }
+  </script>
 </head>
-<body data-page="home">
-  <section class="hero">
+<body class="has-rail">
+  <a class="skip" href="#content">Skip to the exhibition</a>
+  <p class="mark-bg" aria-hidden="true">00</p>
+  <header class="mast">
+    <a class="brand" href="index.html">RELENT</a>
+    <p class="where"><span>00</span> Entrance</p>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="nav">
+      <span class="menu-open">Menu</span>
+      <span class="menu-close">Close</span>
+    </button>
+    <nav id="nav" aria-label="Exhibition">
+      <a href="philosophy.html">Philosophy</a>
+      <a href="artist.html">Artist</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="experience.html">Experience</a>
+      <a href="process.html">Process</a>
+      <a href="exhibition.html">Exhibition</a>
+      <a href="access.html">Contact</a>
+    </nav>
+  </header>
+  <nav class="rail" aria-label="Where you are">
+    <a href="index.html" aria-current="page"><span>00</span><em>Entrance</em></a>
+    <a href="philosophy.html"><span>01</span><em>Philosophy</em></a>
+    <a href="artist.html"><span>02</span><em>Artist</em></a>
+    <a href="gallery.html"><span>03</span><em>Gallery</em></a>
+    <a href="experience.html"><span>04</span><em>Experience</em></a>
+    <a href="process.html"><span>05</span><em>Process</em></a>
+    <a href="exhibition.html"><span>06</span><em>Exhibition</em></a>
+    <a href="access.html"><span>07</span><em>Contact</em></a>
+  </nav>
+  <main id="content" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <svg class="star" viewBox="0 0 64 64" aria-hidden="true">
+        <path fill="#E8DDC5" d="M32 2 35.4 26.2 60 32 35.4 37.8 32 62 28.6 37.8 4 32 28.6 26.2Z"/>
+      </svg>
+      <p class="kicker">Bowie State University · Senior thesis · Spring 2027</p>
+      <h1 id="hero-title"><span>R</span><span>E</span><span>L</span><span>E</span><span>N</span><span>T</span></h1>
+      <span class="rule" aria-hidden="true"></span>
+      <p class="tagline">More than clothes. It's a standard.</p>
+      <p class="lede">An exploration of identity, acceptance, personal growth, and the experiences that shape who we become.</p>
+      <div class="actions">
+        <a class="btn solid" href="gallery.html">Enter the gallery</a>
+        <a class="btn" href="philosophy.html">Discover the story</a>
+      </div>
+      <a class="cue" href="#on-view"><i aria-hidden="true"></i> Scroll</a>
+      <p class="hero-foot"><span>Harare · Baltimore</span><span>Lovejoy Chirombo</span></p>
+    </section>
+
+    <section class="section" id="on-view" aria-labelledby="on-view-title">
+      <div class="wrap">
+        <p class="kicker">Now on view</p>
+        <h2 id="on-view-title">The first room</h2>
+        <p class="lede">Three promotional posters and the typography sheet are in the archive. The rest of the exhibition is in production, and it is labeled that way.</p>
+        <div class="feature-grid reveal">
+          <a class="feature" href="artwork.html?id=01">
+            <img src="images/exhibition/poster-acceptance.png" width="1024" height="576" alt="Promotional poster with a distressed RELENT wordmark dripping red, an upward-looking face, red gestural writing, the Serenity Prayer, and MMXXIV." />
+            <span><i>01</i> Promotional graphic design</span>
+          </a>
+          <div class="stack">
+            <a class="feature" href="artwork.html?id=01">
+              <img src="images/exhibition/poster-globe.png" width="1024" height="576" alt="Promotional poster with a wireframe globe wrapped in barbed wire, the Serenity Prayer, and the year 2027." loading="lazy" />
+              <span><i>01</i> Globe study</span>
+            </a>
+            <a class="feature" href="artwork.html?id=01">
+              <img src="images/exhibition/poster-standard.png" width="1024" height="576" alt="Promotional poster with a clean RELENT wordmark, a dry-brush ring, the line More than clothes. It's a standard, and the year 2027." loading="lazy" />
+              <span><i>01</i> The standard</span>
+            </a>
+          </div>
+        </div>
+        <div class="pair reveal">
+          <a class="feature" href="artwork.html?id=04">
+            <img src="images/Relent-type-poster-negative.png" width="2550" height="3300" alt="Black typography poster with white RELENT lettering, the alphabet along both margins, the word CENTURY, a white skyline, and the Serenity Prayer." loading="lazy" />
+            <span><i>04</i> Kinetic typography</span>
+          </a>
+          <a class="feature" href="artwork.html?id=09">
+            <img src="images/face-silhouette.png" width="864" height="1152" alt="Bone-white high-contrast face looking upward, a silhouette study from the Forever Searching garment graphic." loading="lazy" />
+            <span><i>09</i> Direction study</span>
+          </a>
+        </div>
+        <p class="next"><a href="philosophy.html">Continue <strong>What does it mean to relent?</strong></a></p>
+      </div>
+    </section>
+  </main>
+  <footer class="colophon">
     <div>
-      <p class="kicker">Baltimore · Est. 2026</p>
-      <h1>Relent</h1>
-      <p class="tag">More than clothes. It's a standard.</p>
-      <p>Forever searching. Never settling. Heavyweight streetwear from Chirombo Inc. — limited runs, shipped when the bag is paid.</p>
-      <div class="hero-actions">
-        <a class="btn" href="shop.html">Shop the drop</a>
-        <a class="btn btn-ghost" href="about.html">The story</a>
-      </div>
+      <p class="foot-mark">RELENT</p>
+      <p>More than clothes. It's a standard.</p>
     </div>
-  </section>
-
-  <section class="section">
-    <div class="section-head">
-      <div>
-        <p class="kicker">Departments</p>
-        <h2>Shop by lane</h2>
-      </div>
-      <a href="shop.html">View all →</a>
-    </div>
-    <div class="category-grid">
-      <a class="category-tile" href="men.html">
-        <img src="images/products/hoodie-black.jpg" alt="" />
-        <h3>Men</h3>
-        <p>Tops, bottoms, the full cut.</p>
-      </a>
-      <a class="category-tile" href="women.html">
-        <h3>Women</h3>
-        <p>Lane is open. Drop incoming.</p>
-      </a>
-      <a class="category-tile" href="hats.html">
-        <img src="images/products/beanie-black.png" alt="" />
-        <h3>Hats</h3>
-        <p>Caps and beanies.</p>
-      </a>
-      <a class="category-tile" href="full-body.html">
-        <img src="images/products/sweatsuit-black.jpg" alt="" />
-        <h3>Full Body</h3>
-        <p>Sweatsuits. Hoodie plus pants.</p>
-      </a>
-      <a class="category-tile" href="men-hoodies.html">
-        <img src="images/products/hoodie-white.jpg" alt="" />
-        <h3>Hoodies</h3>
-        <p>Forever Searching core drop.</p>
-      </a>
-      <a class="category-tile" href="bag.html">
-        <img src="images/logo.jpg" alt="" />
-        <h3>The Bag</h3>
-        <p>Your pieces. Then payment.</p>
-      </a>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="section-head">
-      <div>
-        <p class="kicker">The uniform</p>
-        <h2>Featured pieces</h2>
-      </div>
-    </div>
-    <div class="product-grid" data-catalog></div>
-  </section>
-
-  <script src="js/security.js"></script>
-  <script src="js/products.js"></script>
-  <script src="js/cart.js"></script>
-  <script src="js/layout.js"></script>
-  <script src="js/app.js"></script>
+    <p>Lovejoy Chirombo<br />Visual Communication and Digital Media Arts<br />Bowie State University · Spring 2027</p>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="philosophy.html">Philosophy</a>
+      <a href="artist.html">Artist</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="experience.html">Experience</a>
+      <a href="process.html">Process</a>
+      <a href="exhibition.html">Exhibition</a>
+      <a href="access.html">Contact</a>
+    </nav>
+  </footer>
+  <script src="js/chamber.js"></script>
+  <script src="js/space.js"></script>
+  <script src="js/exhibition.js"></script>
 </body>
 </html>

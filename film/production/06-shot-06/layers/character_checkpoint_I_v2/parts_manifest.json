@@ -1,0 +1,19 @@
+{
+  "parts": [
+    "head",
+    "torso",
+    "pelvis",
+    "arm-upper-near",
+    "arm-lower-near",
+    "hand-near",
+    "arm-upper-far",
+    "arm-lower-far",
+    "hand-far",
+    "thigh-near",
+    "shin-near",
+    "foot-near",
+    "thigh-far",
+    "shin-far",
+    "foot-far"
+  ]
+}

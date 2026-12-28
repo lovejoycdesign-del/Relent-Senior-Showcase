@@ -1,0 +1,2 @@
+FAIL Error: Invalid value for parameter 'includeIdml' of method 'packageForPrint'. Expected Boolean, but received "Magazine 2.0".
+MANUAL PACKAGE COPIED

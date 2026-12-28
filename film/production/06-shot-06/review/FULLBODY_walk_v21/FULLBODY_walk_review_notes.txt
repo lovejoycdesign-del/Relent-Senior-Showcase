@@ -1,0 +1,28 @@
+RELENT full-body walk review
+Status: waiting for visual approval. Not integrated into Shot 06.
+
+Starting point: RELENT_FULLBODY_Walk_Rig_v20.aep
+Delivered editable project: RELENT_FULLBODY_Walk_Rig_v21.aep
+v12 and v20 were left unchanged.
+
+Completed corrections
+- The second down pose now rises through two intermediate frames instead of jumping in one frame.
+- The loop approach plants the front shoe closer to contact, so the last frame no longer drops from a high float into the next contact.
+- Contact, down, passing, and up poses are keyed on both legs with hip, knee, and ankle controls.
+- Both hands stay in the hoodie pocket.
+- Dreadlocks, torso, head, and hips keep a small delayed secondary motion.
+- The approved face, hair, clothing, and three-ink drawing were not rebuilt.
+
+Remaining imperfections
+- Stance shoes still drift during the planted phases. A foot-lock pass was saved as v22, but its six-second render did not finish, so this preview is the rendered v21 cycle repeated to six seconds.
+- Some frames still sit a few pixels through or above the ground line.
+- The vertical rise is smaller than the previous hop, but the body still lifts more than a subtle walk bob.
+- Knee bends still show small stair-steps in the outline at the larger bends.
+- Heel-to-toe contact is present, but the contact angle is mild rather than a strong heel strike.
+- The v21 project file on disk was reopened at 7:04 PM ET during the unfinished lock pass. The MP4, GIF, and contact sheet were made from the cycle rendered at 6:26 PM ET.
+
+Review files
+- FULLBODY_walk_6s.mp4 — 1920x1080, 24 fps, 144 frames, 6 seconds
+- FULLBODY_walk.gif
+- FULLBODY_walk_contact_sheet.png
+- RELENT_FULLBODY_Walk_Rig_v21.aep

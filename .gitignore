@@ -5,3 +5,10 @@ __pycache__/
 *.pyc
 .venv/
 venv/
+
+# Shot 06 AE render dumps (regenerable via aerender)
+film/production/06-shot-06/review/ae-poses/*.psd
+film/production/06-shot-06/review/ae-poses/*.avi
+film/production/06-shot-06/review/ae-poses/v3_*.psd
+film/production/06-shot-06/ae/STACK_ONLY_TEST.aep
+film/production/06-shot-06/ae/stack_test.log

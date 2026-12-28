@@ -1,0 +1,27 @@
+SHOT 06 INTEGRATED REVIEW
+Status: waiting for visual approval. Other scenes have not been started.
+
+Rig used: v22 foot-lock cycle, saved separately as RELENT_FULLBODY_Walk_Rig_v22_AE2027.aep.
+The original RELENT_FULLBODY_Walk_Rig_v22.aep and RELENT_FULLBODY_Walk_Rig_v21.aep were left unchanged.
+
+Why v22
+A one-second test showed v22 holds the planted shoe steadier than v21. Stance drift across the first planted frames was about 1 pixel on v22 and about 14 pixels on v21. Ground contact also stayed closer to the line.
+
+Integration
+- Approved Corktree Rd B3 plate, stationary camera.
+- Character scale matches the approved foreground still, about 900 pixels tall.
+- Feet meet the street. A soft contact shadow sits under the shoes.
+- The walk advances across the frame in step with the cycle.
+- Both hands stay in the hoodie pocket.
+- CORKTREE RD remains readable through the shot.
+- The approved environment art was not redesigned.
+
+Remaining notes
+- The opening frame places the character close to the left edge.
+- Some planted-foot slide can still appear between the keyed advances.
+- This is a review benchmark, not a locked final for the rest of the film.
+
+Files
+- SHOT06_integrated_6s.mp4 — 1920x1080, 24 fps, 144 frames, 6 seconds
+- SHOT06_integrated_contact_sheet.png
+- RELENT_Shot06_Integrated.aep

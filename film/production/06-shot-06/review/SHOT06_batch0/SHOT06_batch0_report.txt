@@ -1,0 +1,24 @@
+SHOT 06 BATCH 0 REVIEW
+Status: waiting for visual approval. Batch 2 has not started.
+
+Format: 1920x1080, 24 fps, 144 frames, 6 seconds.
+
+Adjustments
+- Character scale reduced from the integrated benchmark so the figure sits smaller in the street.
+- Opening frame keeps a left margin instead of crowding the edge.
+- Walk travel holds, then advances, using the locked v22 cycle.
+- Camera stays stationary on the approved Corktree Rd plate.
+- Street details added: cars, pedestrians, traffic light, and the MARKET plaque.
+- CORKTREE RD remains readable.
+- The misaligned window-glow layer was turned off so the approved buildings stay clean.
+
+Preserved
+- Approved environment plate
+- RELENT_Shot06_Integrated.aep and the integrated review package
+- RELENT_Shot06_CorktreeRd.aep
+- Original v21 and v22 rig projects
+
+Files
+- SHOT06_batch0_6s.mp4
+- SHOT06_batch0_contact_sheet.png
+- RELENT_Shot06_Batch0.aep

@@ -1,0 +1,62 @@
+RELENT Checkpoint I22–I24 — Articulation method report
+Date: 2026-12-16 (America/New_York)
+Project: film/production/06-shot-06/ae/I22_I24_interactive/RELENT_I22_I24_Articulation.aep
+
+============================================================
+I22 — Clean transparent assets
+============================================================
+Sources: I19/I20 artistic direction + continuous I22 plates, cleaned to RGBA.
+Process: edge-flood key of charcoal presentation plate (~24,24,24); keep pure-black
+ink (~8,8,8) and cream highlights; remove NEUTRAL/CHECKPOINT label blobs; pad canvas.
+Outputs:
+  layers/character_I22_I24/clean/arm_clean.png
+  layers/character_I22_I24/clean/leg_clean.png
+  review/I22_I24_ae/CHECKPOINT_I22_transparent_assets.png
+Original unclean sources preserved as arm_neutral_source.png / leg_neutral_source.png.
+AE transparency proof comp: I22_ARM_TRANSPARENCY_GRID (light gray; soft-masked stack).
+
+============================================================
+I23 / I24 — Functional articulation method USED
+============================================================
+Method: Null-driven soft-masked continuous segments with aligned FK parenting (script-stable).
+Built via interactive AE scripts P01 → P07 (flushed prod_log.txt). Final rig: P07_aligned_joint_rigs.jsx.
+
+1. Soft-feathered alpha splits of the SAME continuous illustration at elbow/wrist and
+   knee/ankle (tools/build_I23_I24_soft_segments.py). Not rectangular hinge pads,
+   not black overlap pads, not static pose illustration swaps.
+2. Layers aligned at identical Position, then joint Anchors set with world-position
+   compensation; nulls placed at joint world positions; parent chain preserves alignment.
+3. After Effects null hierarchy:
+   ARM: NULL_SHOULDER → NULL_ELBOW → NULL_WRIST
+        arm_upper / arm_forearm / arm_hand parented to respective joints
+   LEG: NULL_HIP → NULL_KNEE → NULL_ANKLE
+        leg_thigh / leg_shin / leg_foot parented to respective joints
+4. Independent Rotation keyframes on each null prove joint isolation:
+   - Shoulder/hip move with elbow/knee/wrist/ankle at 0
+   - Elbow ~30 / ~60 / ~90 with shoulder at 0
+   - Wrist / heel / toe with dedicated ankle keys
+5. Oversized comps + stationary GROUND_GUIDE_STATIONARY solid on leg (not painted into PNG).
+6. Stills rendered one-by-one (P04b) with explicit timeSpan per frame (batch RQ overwrote times).
+
+Why not CC Bend It / Puppet via script on AE 26.5.4:
+  Adding "CC Bend It" succeeds, but reading/setting Start/End/Bend returns
+  "ReferenceError: Object is invalid" in ExtendScript (logged in prod_log.txt).
+  Headless Puppet path previously crashed; not re-run per Lovejoy order.
+  Null + soft-mask continuous segments were the most stable professional method
+  that scripting could keyframe reliably in the interactive session.
+
+============================================================
+Remaining limitations
+============================================================
+- Soft-mask joints can show slight overlap densification at extreme bends; not a
+  full mesh/Puppet deformation of a single unsplit bitmap.
+- Sleeve/pants fold lines do not re-draw; they rotate/warp with their segment.
+- Wrist and ankle ranges are modest to avoid segment separation.
+- Not a full-body walk; not Shot 06 6s MP4; CorktreeRd project untouched.
+
+============================================================
+Safety
+============================================================
+Interactive AE only. Incremental JSX with flushed prod_log.txt.
+Build_I22_I24_Puppet.jsx NOT executed.
+Preserved: animation_hero, I6, I12, I19–I21, Checkpoint A, B3, CorktreeRd, backups.

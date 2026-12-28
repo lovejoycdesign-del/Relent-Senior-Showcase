@@ -1,0 +1,19 @@
+Why I25 retained large black rectangles on the leg
+------------------------------------------------
+CHECKPOINT_I20 left panel rows y=0-40 are a full-width #080808 title bar.
+I25 extract_neutral_panel sampled plate color from the top of that panel,
+so the sampled plate was black rather than charcoal (~48,46,42).
+It then painted the caption band with that black and flood-keyed only
+luminance 14-55. Pixels darker than 14 were treated as ink, so the title
+bar and the painted caption stayed fully opaque. Nearest-neighbor upscale
+enlarged those bars. leg_restored.png corners measured RGB 8,8,8 alpha 255,
+with full-width opaque rows 0-139 and 1370-1574. leg_foot.png inherited
+the bottom bar, which is why the ankle close-up showed a black rectangle
+and a detached sole.
+
+I28 correction
+--------------
+Crop title and label bands first. Sample plate color from mid-field.
+Flood-key only the charcoal plate. Keep the limb silhouette, cream sole,
+and fingertips. Soft edge alpha restores source outline antialiasing.
+No nearest-neighbor upscale.
