@@ -1,0 +1,57 @@
+{
+  "before": {
+    "shot08": "Gate 1 corrected working copies for body and forearm; ZIP articulation candidates for the other Shot 08 parts",
+    "shot10": "ZIP 02_articulation_candidates",
+    "shot11": "ZIP 02_articulation_candidates",
+    "shot12": "ZIP 02_articulation_candidates"
+  },
+  "shot08": {
+    "body_cream_under_arm_to_black": 903,
+    "upper_cream_under_forearm_to_black": 861,
+    "notes": "Authoritative cream stays on the moving arm. Body and upper-arm overlap stay as black joint backing. Carton grip and arm/carton separation are unchanged."
+  },
+  "shot10": {
+    "shoulder_gap_filled_black": 10,
+    "shoulder_overlap_black": 1312,
+    "body_duplicate_cream_to_black": 220,
+    "sleeve_trace_to_black": 74,
+    "seam_black_collar_box": 272,
+    "arm_changed": false,
+    "notes": "Scanning arm unchanged. Carton and grip-scanner unchanged. Grip-scanner remains wrist alternative only.",
+    "crack_close_black": 11,
+    "collar_join_hardened": 159
+  },
+  "shot11": {
+    "body_duplicate_cream_to_black": 703,
+    "covered_ghost_to_black": 236,
+    "join_backing_black": 37509,
+    "join_holes_black": 0,
+    "head_support_changed": false,
+    "notes": "Head-support group unchanged. Clock, door, and table stay on the approved background."
+  },
+  "shot12": {
+    "shot12-leg-far.png": {
+      "erased_edge_px": 762,
+      "interior_to_black": 725
+    },
+    "shot12-leg-crossing.png": {
+      "erased_edge_px": 1475,
+      "interior_to_black": 1441
+    },
+    "shot12-torso.png": {
+      "erased_edge_px": 1302,
+      "interior_to_black": 6791
+    },
+    "notes": "Approved warehouse background unchanged. Contact shadow, walker, backpack, and shoes kept. Warehouse-colored pixels on trousers, wrists, and shoe edges were erased or returned to black. Enclosed silhouette holes opened by that erase were filled with opaque black.",
+    "hole_fill_black": {
+      "shot12-leg-far.png": 246,
+      "shot12-leg-crossing.png": 259,
+      "shot12-torso.png": 634
+    },
+    "layer_hole_fill_black": {
+      "shot12-leg-far.png": 21,
+      "shot12-leg-crossing.png": 15,
+      "shot12-torso.png": 0
+    }
+  }
+}

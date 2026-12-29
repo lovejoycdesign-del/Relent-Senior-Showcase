@@ -1,8 +1,43 @@
 # Relent_Go_Time / Go_Time_Relent
 
-## Current checkpoint — Gate 1 articulation submitted Tuesday, Dec 29, 2026, 12:46 AM ET
+## Current checkpoint — Batch 2 paused Tuesday, Dec 29, 2026, 2:16 AM ET
 
-Gate 1 articulation for Shots 07–12 is submitted for Lovejoy's approval. Gate 2 movement previews and Gate 3 full animation have not started. Batch 3 and all other RELENT tracks remain paused. Wait for Lovejoy's explicit approval before Gate 2.
+Lovejoy asked to save changes and close the background terminal, and will continue later. Resume from here. Do not restart production. Do not begin Gate 2 or Gate 3 until Lovejoy gives explicit approval.
+
+On resume, remind Lovejoy to copy the previous Gate 1 revision response and send it to ChatGPT.
+
+Previous Gate 1 revision response to copy:
+
+The Gate 1 revision for Shots 08, 10, 11, and 12 is ready for your review. Gate 2 and Gate 3 remain locked. Shots 07 and 09 were left as passed.
+
+Review folder:
+`film/production/08-batch02/review/gate1_articulation_r2`
+
+Start with `GATE1_R2_REPORT.md` and `GATE1_R2_after_rest_contact_sheet.jpg`. Each shot folder has before-and-after rest and magenta comparisons, plus the updated joint strips.
+
+Shot 08: the extra cream highlight on the −6° rotation is reduced. The moving arm keeps one highlight. The carton grip and magenta silhouette hold.
+Shot 10: the +5° magenta shoulder wedge is closed. The −5° doubled sleeve outline is gone. A small magenta nick is still visible at the collar in the rest close-up.
+Shot 11: the doubled collar outline during the head turn is reduced, and the hair stays with the shoulder. A small magenta sliver is still visible on the −3° close-up.
+Shot 12: trouser and wrist fringe is reduced on the magenta and white close-ups. Hip tests stay connected. Check the shoe-edge comparison for any remaining speckle.
+
+Approved backgrounds, locked plates, the ChatGPT repair package, and `RELENT_Batch02.aep` were unchanged. Corrections are working copies only.
+
+Gate 1 revision remains submitted and waiting for Lovejoy's explicit approval. Shots 07 and 09 stay passed. Shots 08, 10, 11, and 12 corrections are in the r2 working copies. The first Gate 1 package stays at `film/production/08-batch02/review/gate1_articulation/`.
+
+## Previous checkpoint — Gate 1 revision submitted Tuesday, Dec 29, 2026, 2:05 AM ET
+
+Gate 1 revision is submitted and waiting for Lovejoy's explicit approval. Batch 2 remains paused at Gate 1. Gate 2 movement previews and Gate 3 full animation have not started. Batch 3 and all other RELENT tracks remain paused. Wait for Lovejoy's explicit approval before Gate 2.
+
+Revision review folder:
+`film/production/08-batch02/review/gate1_articulation_r2/`
+
+Revision report: `film/production/08-batch02/review/gate1_articulation_r2/GATE1_R2_REPORT.md`
+
+Shots 08, 10, 11, and 12 were corrected on new working copies. Shots 07 and 09 were not redone. The first Gate 1 package stays at `film/production/08-batch02/review/gate1_articulation/`.
+
+## Previous checkpoint — Gate 1 articulation submitted Tuesday, Dec 29, 2026, 12:46 AM ET
+
+Gate 1 articulation for Shots 07–12 was submitted for Lovejoy's approval. Gate 2 movement previews and Gate 3 full animation had not started. Batch 3 and all other RELENT tracks remained paused.
 
 Review folder:
 `film/production/08-batch02/review/gate1_articulation/`
