@@ -1,0 +1,317 @@
+{
+  "shot07": {
+    "diff": {
+      "only_stack_px": 1298,
+      "only_clean_px": 22,
+      "rgb_mismatch_px": 65,
+      "both_px": 9737
+    },
+    "holes": {
+      "clean character": 86,
+      "contact shadow": 0,
+      "far leg": 0,
+      "crossing leg": 0,
+      "torso": 0
+    },
+    "fringe": {
+      "clean character": {
+        "semi_px": 601,
+        "pale_fringe_px": 0
+      },
+      "contact shadow": {
+        "semi_px": 258,
+        "pale_fringe_px": 0
+      },
+      "far leg": {
+        "semi_px": 217,
+        "pale_fringe_px": 0
+      },
+      "crossing leg": {
+        "semi_px": 178,
+        "pale_fringe_px": 0
+      },
+      "torso": {
+        "semi_px": 383,
+        "pale_fringe_px": 0
+      }
+    },
+    "pivots": {
+      "hip far": [
+        794,
+        916
+      ],
+      "hip cross": [
+        768,
+        916
+      ]
+    },
+    "rest_holes": 64
+  },
+  "shot08": {
+    "diff": {
+      "only_stack_px": 101,
+      "only_clean_px": 1,
+      "rgb_mismatch_px": 529,
+      "both_px": 253830
+    },
+    "diff_alt": {
+      "only_stack_px": 107,
+      "only_clean_px": 5,
+      "rgb_mismatch_px": 529,
+      "both_px": 253826
+    },
+    "holes": {
+      "clean character": 0,
+      "shadow": 0,
+      "body": 0,
+      "carton": 0,
+      "raised arm": 0,
+      "upper arm ALT": 0,
+      "forearm-hand ALT": 0
+    },
+    "fringe": {
+      "clean character": {
+        "semi_px": 4139,
+        "pale_fringe_px": 0
+      },
+      "shadow": {
+        "semi_px": 1109,
+        "pale_fringe_px": 0
+      },
+      "body": {
+        "semi_px": 3504,
+        "pale_fringe_px": 0
+      },
+      "carton": {
+        "semi_px": 542,
+        "pale_fringe_px": 0
+      },
+      "raised arm": {
+        "semi_px": 1231,
+        "pale_fringe_px": 0
+      },
+      "upper arm ALT": {
+        "semi_px": 825,
+        "pale_fringe_px": 0
+      },
+      "forearm-hand ALT": {
+        "semi_px": 564,
+        "pale_fringe_px": 0
+      }
+    },
+    "pivots": {
+      "shoulder": [
+        1002,
+        292
+      ],
+      "elbow alt": [
+        1052,
+        250
+      ],
+      "wrist": [
+        1122,
+        188
+      ]
+    },
+    "rest_holes": 70426,
+    "rest_alt_holes": 70426
+  },
+  "shot09": {
+    "diff": {
+      "only_stack_px": 6596,
+      "only_clean_px": 4489,
+      "rgb_mismatch_px": 17032,
+      "both_px": 566810
+    },
+    "holes": {
+      "clean pose": 0,
+      "isolated character": 5,
+      "shadow": 0,
+      "leg screen-left": 0,
+      "leg screen-right": 1,
+      "torso": 0,
+      "carton": 30,
+      "gripping arm": 4
+    },
+    "fringe": {
+      "clean pose": {
+        "semi_px": 4542,
+        "pale_fringe_px": 0
+      },
+      "isolated character": {
+        "semi_px": 5235,
+        "pale_fringe_px": 0
+      },
+      "shadow": {
+        "semi_px": 2062,
+        "pale_fringe_px": 0
+      },
+      "leg screen-left": {
+        "semi_px": 1271,
+        "pale_fringe_px": 0
+      },
+      "leg screen-right": {
+        "semi_px": 1596,
+        "pale_fringe_px": 0
+      },
+      "torso": {
+        "semi_px": 3672,
+        "pale_fringe_px": 0
+      },
+      "carton": {
+        "semi_px": 1717,
+        "pale_fringe_px": 0
+      },
+      "gripping arm": {
+        "semi_px": 1818,
+        "pale_fringe_px": 0
+      }
+    },
+    "pivots": {
+      "hip L": [
+        728,
+        628
+      ],
+      "hip R": [
+        902,
+        652
+      ],
+      "grip shoulder": [
+        905,
+        275
+      ]
+    },
+    "rest_holes": 97034
+  },
+  "shot10": {
+    "diff": {
+      "only_stack_px": 1862,
+      "only_clean_px": 309,
+      "rgb_mismatch_px": 1300,
+      "both_px": 528186
+    },
+    "holes": {
+      "clean pose": 1,
+      "body": 1,
+      "scan arm": 0,
+      "grip-scanner ALT": 0,
+      "carton static": 0
+    },
+    "fringe": {
+      "clean pose": {
+        "semi_px": 2882,
+        "pale_fringe_px": 0
+      },
+      "body": {
+        "semi_px": 2755,
+        "pale_fringe_px": 0
+      },
+      "scan arm": {
+        "semi_px": 2087,
+        "pale_fringe_px": 0
+      },
+      "grip-scanner ALT": {
+        "semi_px": 766,
+        "pale_fringe_px": 0
+      },
+      "carton static": {
+        "semi_px": 1222,
+        "pale_fringe_px": 0
+      }
+    },
+    "pivots": {
+      "shoulder": [
+        568,
+        448
+      ],
+      "wrist": [
+        948,
+        618
+      ]
+    },
+    "rest_holes": 10,
+    "carton_in_bg": false
+  },
+  "shot11": {
+    "diff": {
+      "only_stack_px": 0,
+      "only_clean_px": 0,
+      "rgb_mismatch_px": 566,
+      "both_px": 851560
+    },
+    "holes": {
+      "clean character": 0,
+      "body": 0,
+      "head-support": 1
+    },
+    "fringe": {
+      "clean character": {
+        "semi_px": 2657,
+        "pale_fringe_px": 0
+      },
+      "body": {
+        "semi_px": 2050,
+        "pale_fringe_px": 0
+      },
+      "head-support": {
+        "semi_px": 3678,
+        "pale_fringe_px": 0
+      }
+    },
+    "pivots": {
+      "neck": [
+        848,
+        642
+      ]
+    },
+    "rest_holes": 0
+  },
+  "shot12": {
+    "diff": {
+      "only_stack_px": 135,
+      "only_clean_px": 308,
+      "rgb_mismatch_px": 318,
+      "both_px": 205936
+    },
+    "holes": {
+      "clean character": 0,
+      "shadow": 0,
+      "far leg": 0,
+      "crossing leg": 0,
+      "torso": 0
+    },
+    "fringe": {
+      "clean character": {
+        "semi_px": 3052,
+        "pale_fringe_px": 0
+      },
+      "shadow": {
+        "semi_px": 808,
+        "pale_fringe_px": 0
+      },
+      "far leg": {
+        "semi_px": 1090,
+        "pale_fringe_px": 0
+      },
+      "crossing leg": {
+        "semi_px": 1144,
+        "pale_fringe_px": 0
+      },
+      "torso": {
+        "semi_px": 1726,
+        "pale_fringe_px": 0
+      }
+    },
+    "pivots": {
+      "hip far": [
+        652,
+        582
+      ],
+      "hip cross": [
+        548,
+        582
+      ]
+    },
+    "rest_holes": 14488
+  }
+}

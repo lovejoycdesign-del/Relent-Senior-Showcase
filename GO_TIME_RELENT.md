@@ -1,6 +1,29 @@
 # Relent_Go_Time / Go_Time_Relent
 
-## Current checkpoint — Batch 2 paused Sunday, Dec 27, 2026, 11:20 PM ET
+## Current checkpoint — Gate 1 articulation submitted Tuesday, Dec 29, 2026, 12:46 AM ET
+
+Gate 1 articulation for Shots 07–12 is submitted for Lovejoy's approval. Gate 2 movement previews and Gate 3 full animation have not started. Batch 3 and all other RELENT tracks remain paused. Wait for Lovejoy's explicit approval before Gate 2.
+
+Review folder:
+`film/production/08-batch02/review/gate1_articulation/`
+
+Report: `film/production/08-batch02/review/gate1_articulation/GATE1_REPORT.md`
+
+Repaired package copy and extract, left unchanged after verification:
+`film/production/08-batch02/assets/layered_repaired_chatgpt/`
+
+Approved backgrounds, original plates, `layered_approved/` drafts, and `film/production/08-batch02/ae/RELENT_Batch02.aep` were preserved.
+
+## Previous checkpoint — Batch 2 paused Monday, Dec 28, 2026, 7:20 PM ET
+
+Lovejoy asked to temporarily pause Batch 2 production and inspect the current Shots 07–12 character layers. Do not restart extraction experiments, modify the approved backgrounds, redesign the protagonist, or begin animation. Wait for further instructions.
+
+Inspection package for ChatGPT review:
+`film/production/08-batch02/review/BATCH02_layer_inspection_20261228/`
+
+The first repair worker `bc-50c0edb4-5d48-52e1-b0c8-10522a7f9703` stopped with `[aborted] read ECONNRESET` on Sunday, Dec 27, 2026, 7:13:14 PM ET. Production character layers were not replaced by that pass.
+
+## Previous checkpoint — Batch 2 paused Sunday, Dec 27, 2026, 11:20 PM ET
 
 This section supersedes the earlier Batch 2 status below. Lovejoy asked to save changes and close the background terminal, and will continue later. Resume from here; do not restart the project.
 
