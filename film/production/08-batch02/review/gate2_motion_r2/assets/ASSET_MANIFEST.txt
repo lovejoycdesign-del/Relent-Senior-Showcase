@@ -1,0 +1,25 @@
+Gate 2 R2 working assets. Locked Gate 1 folders and first Gate 2 review folder were not written.
+
+shot12_articulated/
+  New thigh, shin, and foot cuts for bank A and mirrored bank B, plus torso, backpack, shadow, and underlaps.
+  Source look: gate1_articulation_r2 Shot 12 layers. Approved originals untouched.
+
+shot07_articulated/
+  New thigh, shin, and foot cuts for bank A and bank B, plus torso and shadow.
+  Source look: repaired Gate 1 articulation candidates for Shot 07.
+
+shot08_articulated/
+  Working copies of the R2 Shot 08 layers, plus legs and torso splits so the feet stay planted while the torso shifts.
+  Source look: gate1_articulation_r2 Shot 08 layers.
+
+shot09_articulated/
+  Working copies of the locked Gate 1 Shot 09 layers, plus thigh, shin, and foot cuts.
+  shot09_lift_keys.json holds the planted-foot lift keys used by the R2 comp.
+
+shot10_preserved/
+  Working copies of the R3 Shot 10 body, carton, and scan-arm. Grip-scanner stays excluded.
+
+shot11_preserved/
+  Working copies of the R3 Shot 11 body and head-support. Artwork was not rebuilt.
+
+Approved backgrounds stay in film/production/08-batch02/assets/layered_approved/ and were read only.

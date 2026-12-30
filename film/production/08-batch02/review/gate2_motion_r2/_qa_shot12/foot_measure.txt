@@ -1,0 +1,14 @@
+shot12_t0.00.png cream n=45494 x=310-1099 y=860-1018 cx=776
+shot12_t0.12.png cream n=44424 x=310-1099 y=860-1017 cx=786
+shot12_t0.25.png cream n=44915 x=310-1099 y=860-1017 cx=773
+shot12_t0.37.png cream n=44377 x=310-1099 y=860-1017 cx=775
+shot12_t0.50.png cream n=44131 x=310-1099 y=860-1018 cx=761
+shot12_t0.62.png cream n=44541 x=310-1099 y=860-1017 cx=752
+shot12_t0.75.png cream n=45623 x=310-1099 y=860-1017 cx=752
+shot12_t0.87.png cream n=44971 x=310-1099 y=860-1017 cx=750
+shot12_t1.00.png cream n=44108 x=310-1099 y=860-1018 cx=752
+shot12_t1.50.png cream n=44913 x=310-1099 y=860-1018 cx=731
+shot12_t2.00.png cream n=44331 x=310-1099 y=860-1018 cx=723
+shot12_t2.50.png cream n=45802 x=310-1099 y=860-1018 cx=705
+shot12_t3.00.png cream n=46393 x=310-1099 y=860-1018 cx=699
+shot12_t4.40.png cream n=50863 x=310-1099 y=860-1017 cx=685

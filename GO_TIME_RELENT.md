@@ -1,6 +1,84 @@
 # Relent_Go_Time / Go_Time_Relent
 
-## Current checkpoint — Batch 2 paused Tuesday, Dec 29, 2026, 2:16 AM ET
+## Current checkpoint — Batch 2 paused Wednesday, Dec 30, 2026, 2:58 AM ET
+
+Lovejoy asked to save changes and close the background, and will continue later. Resume from here. Do not restart production. Do not begin Gate 3 until Lovejoy gives explicit approval.
+
+On resume, remind Lovejoy to copy the Gate 2 R2 message below and send it to ChatGPT.
+
+Gate 2 R2 message to copy:
+
+Gate 2 is not fully approved. The revised Gate 2 R2 motion package is ready for review.
+
+Review ZIP:
+C:\Users\LJ Chirombo\Development\RELENT Senior Showcase\RELENT_Batch02_Gate2_R2_ChatGPT_Review.zip
+
+Review folder:
+film/production/08-batch02/review/gate2_motion_r2
+
+Start with GATE2_R2_REPORT.md and previews/BATCH02_gate2_r2_combined.mp4.
+
+Shot 12 was rebuilt as an alternating rear walk with planted feet. Shot 07 uses the same walk method on the distant arrival figure. Shot 08 keeps the feet planted and settles the carton on the shelf. Shot 09 adds a readable weighted lift while the figure stays crouched. Shot 10 keeps the verified After Effects 0 to -4.5 degree range and changes timing, aim, and pause only. Shot 11 keeps the approved first Gate 2 fatigue animation.
+
+Remaining limitations: Shot 12 passing frames can show small ankle outline breaks. Shot 07 steps are small at distance. Shot 08 hand release is not clearly readable. Shot 09 stays crouched and the far hand is mostly hidden.
+
+Approved backgrounds, locked plates, Gate 1 packages, the first Gate 2 package, and RELENT_Batch02.aep were unchanged. Gate 3 remains locked.
+
+## Previous checkpoint — Gate 2 R2 submitted Wednesday, Dec 30, 2026, 2:43 AM ET
+
+Gate 2 R2 is submitted and waiting for Lovejoy's explicit approval. Gate 3 and Batch 3 remain locked. Do not start full animation, open Premiere, or begin Gate 3 until Lovejoy gives explicit approval.
+
+On resume, remind Lovejoy to copy this Gate 2 R2 response and send it to ChatGPT.
+
+Review folder:
+`film/production/08-batch02/review/gate2_motion_r2/`
+
+Report: `film/production/08-batch02/review/gate2_motion_r2/GATE2_R2_REPORT.md`
+
+Review ZIP:
+`RELENT_Batch02_Gate2_R2_ChatGPT_Review.zip`
+
+Working After Effects project:
+`film/production/08-batch02/ae/RELENT_Batch02_Gate2_R2_preview.aep`
+
+Gate 2 R2 revised the Batch 2 motion previews for Shots 07–12. Shot 12 and Shot 07 were rebuilt as alternating walks. Shot 08 plants the feet and settles the carton. Shot 09 adds a readable weighted lift. Shot 10 keeps the verified After Effects `0` to `−4.5°` range and changes timing, aim, and pause only. Shot 11 keeps the approved first Gate 2 animation. Approved backgrounds, locked plates, Gate 1 review folders, the first Gate 2 package, and `RELENT_Batch02.aep` were unchanged.
+
+## Previous checkpoint — Gate 2 review package submitted Wednesday, Dec 30, 2026, 1:16 AM ET
+
+Gate 2 review package was submitted and was not fully approved. Character animation needed revision. Gate 3 and Batch 3 remained locked.
+
+On that resume, remind Lovejoy to copy the Gate 2 response and send it to ChatGPT.
+
+Review folder:
+`film/production/08-batch02/review/gate2_motion/`
+
+Report: `film/production/08-batch02/review/gate2_motion/GATE2_REPORT.md`
+
+Review ZIP:
+`RELENT_Batch02_Gate2_ChatGPT_Review.zip`
+
+Working After Effects project:
+`film/production/08-batch02/ae/RELENT_Batch02_Gate2_preview.aep`
+
+Gate 2 produced controlled After Effects motion previews for Shots 07–12. Shot 10 stayed inside the verified rest-to-positive range after confirming that After Effects `−5°` matches the clean Python `+5°` still. The grip-scanner wrist alternative stayed excluded. Approved backgrounds, locked plates, Gate 1 review folders, and `RELENT_Batch02.aep` were unchanged.
+
+## Previous checkpoint — Gate 1 R3 submitted Wednesday, Dec 30, 2026, 12:33 AM ET
+
+Gate 1 R3 is submitted and waiting for Lovejoy's explicit approval. Gate 1 is not fully approved. Gate 2 and Gate 3 remain locked. Batch 3 was not started. Do not animate, open Premiere, or begin Gate 2 until Lovejoy gives explicit approval.
+
+On resume, remind Lovejoy to copy this Gate 1 R3 response and send it to ChatGPT.
+
+Review folder:
+`film/production/08-batch02/review/gate1_articulation_r3/`
+
+Report: `film/production/08-batch02/review/gate1_articulation_r3/GATE1_R3_REPORT.md`
+
+Review ZIP:
+`RELENT_Batch02_Gate1_R3_ChatGPT_Review.zip`
+
+R3 corrected Shot 10 collar and shoulder work, and the five Shot 11 head, hair, shoulder, and cuff defects, on working copies only. Shot 10 still has a remaining wrist-join opening when the shoulder rotates negative. The grip-scanner wrist alternative stays excluded from the production stack. Shots 07, 08, 09, and 12 were not modified. The R2 review folder stays at `film/production/08-batch02/review/gate1_articulation_r2/`.
+
+## Previous checkpoint — Batch 2 paused Tuesday, Dec 29, 2026, 2:16 AM ET
 
 Lovejoy asked to save changes and close the background terminal, and will continue later. Resume from here. Do not restart production. Do not begin Gate 2 or Gate 3 until Lovejoy gives explicit approval.
 
