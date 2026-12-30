@@ -1,0 +1,128 @@
+{
+  "corrections": [
+    {
+      "shot": "09",
+      "layer": "shot09-torso.png",
+      "action": "fill enclosed torso cavities with opaque black joint overlap",
+      "pixels": 4812,
+      "enclosed_hole_px": 4059,
+      "note": "Armpit cavity and far-side cavity were transparent. Fill keeps the join closed when the gripping arm or carton moves."
+    },
+    {
+      "shot": "09",
+      "layer": "shot09-torso.png",
+      "action": "fill bounded jacket-side gaps from the clean character",
+      "pixels": 1914,
+      "second_pass_pixels": 682,
+      "bbox": [
+        1029,
+        468,
+        1091,
+        719
+      ],
+      "note": "The side split is covered by the gripping arm at rest and would show if that arm rotates."
+    },
+    {
+      "shot": "09",
+      "layer": "shot09-torso.png",
+      "action": "clear detached torso specks",
+      "pixels": 376,
+      "components": 91,
+      "note": "Detached faint cream traces and black dots sat below the reconstructed thigh backing."
+    },
+    {
+      "shot": "09",
+      "layer": "shot09-torso.png",
+      "action": "seal semi-transparent jacket hem to opaque black",
+      "pixels": 154,
+      "note": "The hem sat above the carton with alpha below 250, so magenta showed through the join."
+    },
+    {
+      "shot": "09",
+      "layer": "shot09-torso.png",
+      "action": "extend black jacket hem down to the carton top",
+      "pixels": 225,
+      "bbox": [
+        1098,
+        538,
+        1159,
+        544
+      ],
+      "note": "The hem stopped 4-5px above the carton. Raising carton cream left visible tabs, so the hem is extended instead and the carton edge stays unchanged."
+    },
+    {
+      "shot": "09",
+      "layer": "shot09-leg-screen-left.png",
+      "action": "remove rectangular hip stub",
+      "pixels": 1700,
+      "bbox": [
+        805,
+        618,
+        852,
+        681
+      ],
+      "note": "Stub is covered at the locked pose and would show when the screen-left hip rotates."
+    },
+    {
+      "shot": "09",
+      "layer": "shot09-carton.png",
+      "action": "seal weak carton-edge pixels without raising the carton top",
+      "pixels": 168,
+      "note": "Weak lip pixels under the jacket are made opaque cream. The carton silhouette is not raised.",
+      "join_hole_pixels": 0
+    },
+    {
+      "shot": "08",
+      "layer": "shot08-body.png",
+      "action": "fill the jacket-back slit from the clean character",
+      "pixels": 266,
+      "bbox": [
+        842,
+        458,
+        875,
+        547
+      ],
+      "note": "The clean pose is solid there. The slit stayed visible on the rest composite as a dashed seam."
+    },
+    {
+      "shot": "08",
+      "layer": "shot08-body.png",
+      "action": "clear detached raised-arm outline fragments from the body",
+      "pixels": 827,
+      "note": "Faint diagonal traces of the raised-arm outline remained on the body layer and were not part of the torso."
+    },
+    {
+      "shot": "08",
+      "layer": "shot08-body.png",
+      "action": "add shoulder-root overlap under the raised arm",
+      "pixels": 5177,
+      "bbox": [
+        950,
+        240,
+        1059,
+        429
+      ],
+      "note": "Overlap stays at the shoulder root and is copied from the clean pose. The +6 degree test had opened a wedge between the collar and the sleeve."
+    },
+    {
+      "shot": "08",
+      "layer": "shot08-body.png",
+      "action": "fill the bounded chest seam from the clean character",
+      "pixels": 355,
+      "bbox": [
+        910,
+        250,
+        1069,
+        469
+      ],
+      "note": "The seam stayed visible on the rest composite and opened further on the +6 degree shoulder test. Fill copies the clean pose and stays inside the torso."
+    },
+    {
+      "shot": "08",
+      "layer": "shot08-forearm-hand.png",
+      "action": "extend forearm overlap back across the upper-arm cut",
+      "pixels": 1843,
+      "note": "Copied from the upper arm so the rest pose stays the same. The -8 degree elbow test had separated the forearm outline."
+    }
+  ]
+}

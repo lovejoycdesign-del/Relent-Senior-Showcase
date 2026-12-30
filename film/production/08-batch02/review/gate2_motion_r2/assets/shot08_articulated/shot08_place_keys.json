@@ -1,0 +1,106 @@
+[
+  {
+    "t": 0.0,
+    "shoulder": 12,
+    "elbow": 10,
+    "tdx": -6,
+    "tdy": 8,
+    "carton": [
+      1299.38,
+      235.94,
+      22
+    ],
+    "follow": true
+  },
+  {
+    "t": 0.35,
+    "shoulder": 15,
+    "elbow": 12,
+    "tdx": -6,
+    "tdy": 11,
+    "carton": [
+      1304.05,
+      263.33,
+      27
+    ],
+    "follow": true
+  },
+  {
+    "t": 1.1,
+    "shoulder": 6,
+    "elbow": 5,
+    "tdx": 2,
+    "tdy": 2,
+    "carton": [
+      1291.4,
+      178.64,
+      11
+    ],
+    "follow": true
+  },
+  {
+    "t": 1.8,
+    "shoulder": 0,
+    "elbow": 0,
+    "tdx": 8,
+    "tdy": -2,
+    "carton": [
+      1273.5,
+      126.5,
+      0
+    ],
+    "follow": true
+  },
+  {
+    "t": 2.3,
+    "shoulder": 1,
+    "elbow": 2,
+    "tdx": 8,
+    "tdy": 1,
+    "carton": [
+      1280.32,
+      151.7,
+      3
+    ],
+    "follow": true
+  },
+  {
+    "t": 2.7,
+    "shoulder": 1,
+    "elbow": 2,
+    "tdx": 7,
+    "tdy": 1,
+    "carton": [
+      1280.32,
+      151.7,
+      3
+    ],
+    "follow": false
+  },
+  {
+    "t": 3.3,
+    "shoulder": 5,
+    "elbow": 8,
+    "tdx": 4,
+    "tdy": 2,
+    "carton": [
+      1280.32,
+      151.7,
+      3
+    ],
+    "follow": false
+  },
+  {
+    "t": 4.0,
+    "shoulder": 4,
+    "elbow": 6,
+    "tdx": 4,
+    "tdy": 2,
+    "carton": [
+      1280.32,
+      151.7,
+      3
+    ],
+    "follow": false
+  }
+]

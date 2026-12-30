@@ -1,0 +1,33 @@
+shot12-a-left-foot.png: x=407-588 y=854-1024 px=16908
+shot12-a-left-shin.png: x=447-630 y=782-877 px=11963
+shot12-a-left-thigh.png: x=480-688 y=571-833 px=33757
+shot12-a-right-foot.png: x=619-788 y=842-996 px=14760
+shot12-a-right-shin.png: x=609-716 y=802-865 px=5511
+shot12-a-right-thigh.png: x=524-710 y=571-853 px=32427
+shot12-a-underlap.png: x=480-728 y=578-916 px=11718
+shot12-b-left-foot.png: x=412-581 y=842-996 px=14760
+shot12-b-left-shin.png: x=484-591 y=802-865 px=5511
+shot12-b-left-thigh.png: x=490-676 y=571-853 px=32427
+shot12-b-legs-full.png: x=412-793 y=571-1024 px=75389
+shot12-b-right-foot.png: x=612-793 y=854-1024 px=16908
+shot12-b-right-shin.png: x=570-753 y=782-877 px=11963
+shot12-b-right-thigh.png: x=512-720 y=571-833 px=33757
+shot12-b-underlap.png: x=472-720 y=578-916 px=11718
+shot12-backpack.png: x=471-653 y=197-509 px=48276
+shot12-cross-foot.png: x=407-579 y=874-1024 px=14270
+shot12-cross-full.png: x=407-688 y=571-1024 px=53157
+shot12-cross-shin.png: x=407-631 y=780-931 px=18965
+shot12-cross-thigh.png: x=470-688 y=571-843 px=34980
+shot12-far-foot.png: x=627-788 y=874-996 px=11920
+shot12-far-full.png: x=524-788 y=571-996 px=46157
+shot12-far-shin.png: x=606-781 y=796-931 px=12403
+shot12-far-thigh.png: x=524-716 y=571-859 px=32967
+shot12-joint-underlap.png: x=480-728 y=580-920 px=11486
+shot12-legs-opposite.png: x=412-793 y=571-1024 px=75389
+shot12-shadow.png: x=388-803 y=980-1025 px=7889
+shot12-torso-approved.png: x=435-769 y=57-617 px=132590
+shot12-torso-body.png: x=435-769 y=57-617 px=134555
+shot12-torso.png: x=435-769 y=57-617 px=132590
+A left cream: x=407-558 y=854-1018
+A left shin bottom band: x=447-584 y=865-877
+A left foot top band: x=452-588 y=854-869

@@ -1,0 +1,7 @@
+shot08-contact-shadow.png (470, 1005, 1209, 1035)
+shot08-body.png (527, 174, 1129, 1031)
+shot08-raised-arm.png (864, 100, 1187, 547)
+shot08-upper-arm.png (864, 236, 1096, 547)
+shot08-forearm-hand.png (990, 100, 1187, 379)
+shot08-carton.png (1152, 25, 1379, 232)
+official_vs_elbow_diff_px 198
