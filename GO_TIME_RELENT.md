@@ -1,6 +1,17 @@
 # Relent_Go_Time / Go_Time_Relent
 
-## Current checkpoint — Gate 2 R3 submitted Wednesday, Dec 30, 2026, 5:15 PM ET
+## Current checkpoint — Batch 2 paused Wednesday, Dec 30, 2026, 5:19 PM ET
+
+Lovejoy asked to save changes and close the background, and will continue later. Resume from here. Do not restart production. Do not begin Gate 3 until Lovejoy gives explicit approval.
+
+On resume, remind Lovejoy to copy the Gate 2 R3 review and send it to ChatGPT with `RELENT_Batch02_Gate2_R3_ChatGPT_Review.zip`.
+
+Gate 2 R3 remains submitted and waiting for explicit visual approval. Shots 07, 08, and 12 were revised. Shots 09, 10, and 11 stay byte copies of the approved R2 previews. Gate 2 is not fully approved. Gate 3 remains locked.
+
+Review ZIP:
+`C:\Users\LJ Chirombo\Development\RELENT Senior Showcase\RELENT_Batch02_Gate2_R3_ChatGPT_Review.zip`
+
+## Previous checkpoint — Gate 2 R3 submitted Wednesday, Dec 30, 2026, 5:15 PM ET
 
 Gate 2 R3 is submitted and waiting for Lovejoy's explicit visual approval. Gate 2 is not fully approved. Gate 3 and Batch 3 remain locked. Do not start full animation, open Premiere, or begin Gate 3 until Lovejoy gives explicit approval.
 
