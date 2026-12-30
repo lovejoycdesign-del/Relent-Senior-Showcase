@@ -1,0 +1,41 @@
+{
+  "joints": {
+    "screen_right": {
+      "hip": [
+        780,
+        916
+      ],
+      "knee": [
+        779,
+        955
+      ],
+      "ankle": [
+        787,
+        976
+      ],
+      "sole": [
+        788,
+        993
+      ]
+    },
+    "screen_left": {
+      "hip": [
+        777,
+        916
+      ],
+      "knee": [
+        780,
+        947
+      ],
+      "ankle": [
+        767,
+        976
+      ],
+      "sole": [
+        766,
+        996
+      ]
+    }
+  },
+  "source": "repaired shot07 candidates, unmirrored recut with extra overlap"
+}
