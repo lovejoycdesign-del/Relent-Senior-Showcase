@@ -1,0 +1,41 @@
+{
+  "joints": {
+    "screen_right": {
+      "hip": [
+        652,
+        608
+      ],
+      "knee": [
+        662,
+        822
+      ],
+      "ankle": [
+        688,
+        908
+      ],
+      "sole": [
+        720,
+        980
+      ]
+    },
+    "screen_left": {
+      "hip": [
+        548,
+        612
+      ],
+      "knee": [
+        538,
+        818
+      ],
+      "ankle": [
+        492,
+        908
+      ],
+      "sole": [
+        500,
+        1005
+      ]
+    }
+  },
+  "source": "gate1_articulation_r2 shot12 layers, unmirrored recut with extra overlap"
+}

@@ -1,6 +1,38 @@
 # Relent_Go_Time / Go_Time_Relent
 
-## Current checkpoint — Batch 2 paused Wednesday, Dec 30, 2026, 2:58 AM ET
+## Current checkpoint — Batch 2 paused Wednesday, Dec 30, 2026, 5:19 PM ET
+
+Lovejoy asked to save changes and close the background, and will continue later. Resume from here. Do not restart production. Do not begin Gate 3 until Lovejoy gives explicit approval.
+
+On resume, remind Lovejoy to copy the Gate 2 R3 review and send it to ChatGPT with `RELENT_Batch02_Gate2_R3_ChatGPT_Review.zip`.
+
+Gate 2 R3 remains submitted and waiting for explicit visual approval. Shots 07, 08, and 12 were revised. Shots 09, 10, and 11 stay byte copies of the approved R2 previews. Gate 2 is not fully approved. Gate 3 remains locked.
+
+Review ZIP:
+`C:\Users\LJ Chirombo\Development\RELENT Senior Showcase\RELENT_Batch02_Gate2_R3_ChatGPT_Review.zip`
+
+## Previous checkpoint — Gate 2 R3 submitted Wednesday, Dec 30, 2026, 5:15 PM ET
+
+Gate 2 R3 is submitted and waiting for Lovejoy's explicit visual approval. Gate 2 is not fully approved. Gate 3 and Batch 3 remain locked. Do not start full animation, open Premiere, or begin Gate 3 until Lovejoy gives explicit approval.
+
+On resume, remind Lovejoy to copy this Gate 2 R3 response and send it to ChatGPT.
+
+Review ZIP:
+`C:\Users\LJ Chirombo\Development\RELENT Senior Showcase\RELENT_Batch02_Gate2_R3_ChatGPT_Review.zip`
+
+Review folder:
+`film/production/08-batch02/review/gate2_motion_r3/`
+
+Report: `film/production/08-batch02/review/gate2_motion_r3/GATE2_R3_REPORT.md`
+
+Working After Effects project:
+`film/production/08-batch02/ae/RELENT_Batch02_Gate2_R3_preview.aep`
+
+Gate 2 R3 revised Shots 07, 08, and 12. Shot 12 uses one unmirrored walk cycle so the 0.458 s to 0.500 s shoe-direction pop is gone. Shot 07 uses the same walk mechanics on the distant arrival figure. Shot 08 seats the carton on the shelf, then shows settle, release, and a slight arm withdrawal with both feet planted. Shots 09, 10, and 11 are byte copies of the approved R2 previews. Approved backgrounds, locked plates, Gate 1 folders, `gate2_motion`, `gate2_motion_r2`, `RELENT_Batch02.aep`, and `RELENT_Batch02_Gate2_R2_preview.aep` were unchanged. The v22 walk rig stayed reference only.
+
+Remaining review notes: Shot 12 left shoe still keeps a lifted heel on some contact frames, and a small right-ankle gap can appear on a passing pose. Shot 07 steps stay small at distance. Shot 08 withdrawn hand still sits near the carton.
+
+## Previous checkpoint — Batch 2 paused Wednesday, Dec 30, 2026, 2:58 AM ET
 
 Lovejoy asked to save changes and close the background, and will continue later. Resume from here. Do not restart production. Do not begin Gate 3 until Lovejoy gives explicit approval.
 

@@ -1,0 +1,6 @@
+file 'C:/Users/LJ Chirombo/Development/RELENT Senior Showcase/film/production/08-batch02/review/gate2_motion_r3/_concat_norm/shot07_gate2_r3.mp4'
+file 'C:/Users/LJ Chirombo/Development/RELENT Senior Showcase/film/production/08-batch02/review/gate2_motion_r3/_concat_norm/shot08_gate2_r3.mp4'
+file 'C:/Users/LJ Chirombo/Development/RELENT Senior Showcase/film/production/08-batch02/review/gate2_motion_r3/_concat_norm/shot09_gate2_r3.mp4'
+file 'C:/Users/LJ Chirombo/Development/RELENT Senior Showcase/film/production/08-batch02/review/gate2_motion_r3/_concat_norm/shot10_gate2_r3.mp4'
+file 'C:/Users/LJ Chirombo/Development/RELENT Senior Showcase/film/production/08-batch02/review/gate2_motion_r3/_concat_norm/shot11_gate2_r3.mp4'
+file 'C:/Users/LJ Chirombo/Development/RELENT Senior Showcase/film/production/08-batch02/review/gate2_motion_r3/_concat_norm/shot12_gate2_r3.mp4'
